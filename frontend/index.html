@@ -1154,7 +1154,7 @@
     async function loadBooks() {
       showSkeletons(true);
       try {
-        const res = await fetchWithTimeout(`${API_BASE}/books`, { method: "GET" }, 6000);
+        const res = await fetchWithTimeout(`${API_BASE}/books`, { method: "GET" }, 30000);
         if (!res.ok) throw new Error("Offline");
         const data = await res.json();
         const list = Array.isArray(data) ? data : (data.books || []);
@@ -1629,9 +1629,9 @@
       const firstId = myBooks[0].id;
       const exp = state.reservationTimers[firstId] || (Date.now() + 7200000);
       const diff = Math.max(0, exp - Date.now());
-      const hrs = String(Math.floor(diff / 3600000)).padStart(2, "0");
-      const mins = String(Math.floor((diff % 3600000) / 60000)).padStart(2, "0");
-      const secs = String(Math.floor((diff % 60000) / 1000)).padStart(2, "0");
+      const hrs = String(Math.floor(diff / 33000000)).padStart(2, "0");
+      const mins = String(Math.floor((diff % 33000000) / 300000)).padStart(2, "0");
+      const secs = String(Math.floor((diff % 300000) / 1000)).padStart(2, "0");
       const formatted = `${hrs}:${mins}:${secs}`;
 
       document.getElementById("widget-timer-badge").textContent = formatted;
