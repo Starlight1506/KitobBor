@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KitobBor — Kutubxonachi Paneli (Admin)</title>
+  <script src="https://unpkg.com/html5-qrcode"></script>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --gold: #a8863d;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); }
+    header {
+      background: var(--card); border-bottom: 1px solid var(--border);
+      padding: 14px 24px; display: flex; justify-content: space-between; align-items: center;
+    }
+    .brand { font-size: 20px; font-weight: 800; color: var(--navy); }
+    .brand span { color: var(--gold); }
+    .badge {
+      background: var(--navy); color: #fff; padding: 5px 12px;
+      border-radius: 999px; font-size: 12px; font-weight: 600;
+    }
+    .container { max-width: 960px; margin: 24px auto; padding: 0 16px; display: grid; grid-template-columns: 1fr 340px; gap: 20px; }
+    @media (max-width: 820px) { .container { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px; box-shadow: 0 4px 16px rgba(15,23,42,0.04);
+    }
+    .tabs { display: flex; gap: 8px; margin-bottom: 18px; }
+    .tab-btn {
+      flex: 1; padding: 10px; border: 1px solid var(--border); background: #fff;
+      border-radius: 10px; font-weight: 600; cursor: pointer; color: var(--muted);
+    }
+    .tab-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    label { display: block; font-size: 13px; font-weight: 600; margin: 12px 0 6px; color: var(--navy); }
+    input {
+      width: 100%; padding: 10px 12px; border: 1px solid var(--border);
+      border-radius: 10px; font-size: 14px; outline: none;
+    }
+    input:focus { border-color: var(--gold); }
+    .btn {
+      width: 100%; margin-top: 14px; padding: 11px; border: none; border-radius: 10px;
+      font-weight: 700; font-size: 14px; cursor: pointer;
+    }
+    .btn-primary { background: var(--navy); color: #fff; }
+    .btn-gold { background: var(--gold); color: #fff; }
+    .btn-danger { background: #ef4444; color: #fff; }
+    .btn-row { display: flex; gap: 8px; margin-top: 10px; }
+    #reader { width: 100%; border-radius: 12px; overflow: hidden; background: #0f172a; min-height: 180px; }
+    .status {
+      margin-top: 14px; padding: 12px; border-radius: 10px; font-size: 13px;
+      background: #f1f5f9; border-left: 4px solid var(--gold);
+    }
+    .status.ok { background: #ecfdf5; border-color: #10b981; color: #065f46; }
+    .status.err { background: #fef2f2; border-color: #ef4444; color: #991b1b; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Kitob<span>Bor</span> <small style="font-weight:500;color:#64748b;">/ Admin</small></div>
+    <div class="badge">Kutubxonachi Paneli</div>
+  </header>
+
+  <main class="container">
+    <!-- Chap qism: Amallar -->
+    <section class="card">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('checkout', this)">📤 Kitob berish</button>
+        <button class="tab-btn" onclick="switchTab('return', this)">📥 Qaytarib olish</button>
+        <button class="tab-btn" onclick="switchTab('add', this)">➕ Yangi kitob</button>
+      </div>
+
+      <!-- 1. Kitob berish -->
+      <div id="tab-checkout" class="panel active">
+        <label>Talaba ID (yoki NFC sessiya ID)</label>
+        <input id="co-student" type="number" placeholder="Masalan: 1" />
+        <label>Kitob shtrix-kodi (ISBN / Barcode)</label>
+        <input id="co-barcode" type="text" placeholder="Skanerlang yoki kiriting..." />
+        <button class="btn btn-primary" onclick="doCheckout()">Kitobni rasmiylashtirish</button>
+      </div>
+
+      <!-- 2. Qaytarib olish -->
+      <div id="tab-return" class="panel">
+        <label>Qaytarilayotgan kitob shtrix-kodi</label>
+        <input id="ret-barcode" type="text" placeholder="Skanerlang yoki kiriting..." />
+        <button class="btn btn-gold" onclick="doReturn()">Qaytarilganini tasdiqlash</button>
+      </div>
+
+      <!-- 3. Yangi kitob qo'shish -->
+      <div id="tab-add" class="panel">
+        <label>ISBN / Shtrix-kod</label>
+        <div class="btn-row" style="margin-top:0;">
+          <input id="add-barcode" type="text" placeholder="978..." />
+          <button class="btn btn-gold" style="width:auto;margin:0;padding:0 14px;" onclick="autoFillISBN()">Auto-Fill</button>
+        </div>
+        <label>Kitob nomi</label>
+        <input id="add-title" type="text" placeholder="Kitob nomi..." />
+        <label>Muallif</label>
+        <input id="add-author" type="text" placeholder="Muallif ismi..." />
+        <button class="btn btn-primary" onclick="doAddBook()">Bazaga qo'shish</button>
+      </div>
+
+      <div id="status-box" class="status">Holat: Ishlashga tayyor.</div>
+    </section>
+
+    <!-- O'ng qism: Doimiy Kamera Skaneri -->
+    <aside class="card">
+      <h3 style="margin:0 0 10px;font-size:16px;">📷 Shtrix-kod Skaneri</h3>
+      <div id="reader"></div>
+      <div class="btn-row">
+        <button class="btn btn-primary" style="margin:0;" onclick="startScanner()">Yoqish</button>
+        <button class="btn btn-danger" style="margin:0;" onclick="stopScanner()">To'xtatish</button>
+      </div>
+      <p style="font-size:12px;color:var(--muted);margin-top:10px;">
+        Skanerlangan kod avtomatik ravishda hozir ochiq turgan bo'limning shtrix-kod maydoniga tushadi.
+      </p>
+    </aside>
+  </main>
+
+  <script>
+    const API_BASE = "https://kitobbor.onrender.com";
+    let activeTab = "checkout";
+    let scanner = null, lastCode = "", lastTime = 0;
+
+    function switchTab(name, btn) {
+      activeTab = name;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("tab-" + name).classList.add("active");
+    }
+
+    function setStatus(msg, type = "") {
+      const el = document.getElementById("status-box");
+      el.className = "status " + type;
+      el.innerText = msg;
+    }
+
+    function playBeep() {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      osc.type = "sine"; osc.frequency.setValueAtTime(1000, ctx.currentTime);
+      osc.connect(ctx.destination); osc.start(); osc.stop(ctx.currentTime + 0.1);
+    }
+
+    async function startScanner() {
+      if (!scanner) {
+        scanner = new Html5Qrcode("reader", {
+          formatsToSupport: [
+            Html5QrcodeSupportedFormats.EAN_13,
+            Html5QrcodeSupportedFormats.EAN_8,
+            Html5QrcodeSupportedFormats.CODE_128,
+            Html5QrcodeSupportedFormats.QR_CODE
+          ]
+        });
+      }
+      try {
+        await scanner.start(
+          { facingMode: "environment" },
+          { fps: 12, qrbox: { width: 240, height: 110 } },
+          (code) => {
+            const now = Date.now();
+            if (code === lastCode && now - lastTime < 2200) return;
+            lastCode = code; lastTime = now;
+            playBeep();
+            if (activeTab === "checkout") document.getElementById("co-barcode").value = code;
+            else if (activeTab === "return") document.getElementById("ret-barcode").value = code;
+            else if (activeTab === "add") {
+              document.getElementById("add-barcode").value = code;
+              autoFillISBN();
+            }
+            setStatus("📷 Skanerlandi: " + code, "ok");
+          }
+        );
+        setStatus("Kamera yoqildi. Shtrix-kodni tuting.");
+      } catch (e) {
+        setStatus("❌ Kamera xatosi: " + e, "err");
+      }
+    }
+
+    async function stopScanner() {
+      if (scanner && scanner.isScanning) {
+        await scanner.stop();
+        setStatus("Kamera to'xtatildi.");
+      }
+    }
+
+    async function doCheckout() {
+      const student_id = Number(document.getElementById("co-student").value);
+      const barcode = document.getElementById("co-barcode").value.trim();
+      if (!student_id || !barcode) return setStatus("⚠️ Talaba ID va shtrix-kodni kiriting.", "err");
+      setStatus("⏳ Rasmiylashtirilmoqda...");
+      try {
+        const res = await fetch(`${API_BASE}/api/loans/checkout`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ student_id, barcode, mode: "admin" })
+        });
+        const data = await res.json();
+        if (!res.ok) return setStatus("❌ " + (data.detail || "Xatolik"), "err");
+        setStatus("✅ " + (data.message || "Kitob berildi!"), "ok");
+      } catch (e) {
+        setStatus("❌ Tarmoq xatosi: " + e.message, "err");
+      }
+    }
+
+    async function doReturn() {
+      const barcode = document.getElementById("ret-barcode").value.trim();
+      if (!barcode) return setStatus("⚠️ Shtrix-kodni kiriting.", "err");
+      setStatus("⏳ Qaytarish tasdiqlanmoqda...");
+      try {
+        const res = await fetch(`${API_BASE}/api/loans/return`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ barcode })
+        });
+        const data = await res.json();
+        if (!res.ok) return setStatus("❌ " + (data.detail || "Return endpoint hali ulanmagan"), "err");
+        setStatus("✅ " + (data.message || "Kitob qaytarib olindi!"), "ok");
+      } catch (e) {
+        setStatus("❌ Tarmoq xatosi: " + e.message, "err");
+      }
+    }
+
+    async function autoFillISBN() {
+      const code = document.getElementById("add-barcode").value.trim();
+      if (!code) return;
+      setStatus("🔍 OpenLibrary'dan qidirilmoqda...");
+      try {
+        const res = await fetch(`https://openlibrary.org/api/books?bibkeys=ISBN:${encodeURIComponent(code)}&format=json&jscmd=data`);
+        const data = await res.json();
+        const book = data["ISBN:" + code];
+        if (!book) return setStatus("⚠️ OpenLibrary'da topilmadi, qo'lda kiriting.", "err");
+        document.getElementById("add-title").value = book.title || "";
+        document.getElementById("add-author").value = (book.authors && book.authors[0]?.name) || "";
+        setStatus("✅ Ma'lumotlar avtomatik to'ldirildi!", "ok");
+      } catch (e) {
+        setStatus("❌ Auto-fill xatosi: " + e.message, "err");
+      }
+    }
+
+    async function doAddBook() {
+      const barcode = document.getElementById("add-barcode").value.trim();
+      const title = document.getElementById("add-title").value.trim();
+      const author = document.getElementById("add-author").value.trim();
+      if (!barcode || !title) return setStatus("⚠️ Shtrix-kod va kitob nomi shart.", "err");
+      setStatus("⏳ Bazaga saqlanmoqda...");
+      try {
+        const res = await fetch(`${API_BASE}/api/books`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ barcode, title, author })
+        });
+        const data = await res.json();
+        if (!res.ok) return setStatus("❌ " + (data.detail || "Xatolik"), "err");
+        setStatus("✅ Yangi kitob bazaga qo'shildi!", "ok");
+      } catch (e) {
+        setStatus("❌ Tarmoq xatosi: " + e.message, "err");
+      }
+    }
+  </script>
+</body>
+</html>
