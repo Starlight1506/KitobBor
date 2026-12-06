@@ -19,7 +19,23 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+from fastapi import APIRouter, HTTPException
 
+router = APIRouter(prefix="/api/books", tags=["Barcode"])
+
+@router.get("/barcode/{code}")
+async def get_book_by_barcode(code: str):
+    clean_code = code.strip()
+    # Supabase client orqali qidirish (o'zingizdagi db/supabase obyektini ishlating)
+    res = supabase.table("books").select("*").eq("barcode", clean_code).execute()
+
+    if not res.data:
+        raise HTTPException(
+            status_code=404,
+            detail=f"Shtrix-kod ({clean_code}) bazada topilmadi"
+        )
+
+    return {"status": "ok", "book": res.data[0]}
 # ================= PYDANTIC MODELLAR =================
 class LoginRequest(BaseModel):
     username: str
