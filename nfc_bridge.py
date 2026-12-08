@@ -1,4 +1,3 @@
-API_URL = os.getenv("KITOBBOR_API_URL", "https://kitobbor.vercel.app/api/nfc/confirm")
 import os
 import time
 import glob
