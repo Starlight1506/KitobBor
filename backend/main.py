@@ -190,3 +190,25 @@ def confirm_nfc_pickup(data: ReserveRequest, current_user: dict = Depends(get_cu
     cur.close()
     conn.close()
     return {"message": "NFC orqali kitob topshirildi"}
+# FastAPI backend misoli
+@app.post("/api/nfc/confirm")
+async def confirm_nfc(payload: dict):
+    uid = payload.get("uid")
+    
+    # 1. Bazadan UID orqali talabani topish
+    student = database.get_student_by_nfc(uid)
+    
+    if not student:
+        return {"status": "error", "message": "Bunday karta topilmadi"}
+    
+    # 2. Talaba uchun vaqtinchalik login token yaratish (masalan, JWT yoki oddiy string)
+    # Bu token frontendga "men bu odamman" deb isbotlash uchun kerak
+    temp_token = generate_temp_token(student.id) 
+    
+    # 3. Python skripti tushunadigan formatda qaytarish
+    return {
+        "status": "success",
+        "token": temp_token,          # <<< BRAUZERNI OCHISH UCHUN SHU KERAK
+        "name": student.full_name,    # <<< PYTHON TERMINALDA CHIQISHI UCHUN
+        "message": f"Xush kelibsiz, {student.full_name.split()[0]}!" # <<< OLED DA CHIQISHI UCHUN
+    }
