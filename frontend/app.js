@@ -10,16 +10,17 @@
     ? "http://127.0.0.1:8000/api"
     : "https://kitobbor.onrender.com/api";
 
-  // ================= YORDAMCHI: Global funksiyalarni xavfsiz chaqirish =================
+  // ================= YORDAMCHI: Global state'ga kirish =================
+  function getState() {
+    return window.state || null;
+  }
+
+  // ================= YORDAMCHI: Global funksiyalarni chaqirish =================
   function callGlobal(fnName, ...args) {
     if (typeof window[fnName] === "function") {
       return window[fnName](...args);
     }
     return null;
-  }
-
-  function getState() {
-    return window.state || null;
   }
 
   // ================= NFC AVTOMATIK LOGIN =================
@@ -45,7 +46,7 @@
 
         callGlobal("finishLogin", user, token);
 
-        if (!window.state) {
+        if (!getState()) {
           localStorage.setItem("kb_user", JSON.stringify(user));
           localStorage.setItem("kb_token", token);
         }
@@ -98,32 +99,31 @@
 
   window.handleRegisterSubmit = async function (e) {
     e.preventDefault();
-    
+
     const fullname = document.getElementById("reg-fullname").value.trim();
     const username = document.getElementById("reg-username").value.trim().toLowerCase();
     const email = document.getElementById("reg-email").value.trim().toLowerCase();
     const studentId = document.getElementById("reg-student-id").value.trim();
     const password = document.getElementById("reg-password").value;
     const passwordConfirm = document.getElementById("reg-password-confirm").value;
-    
+
     const errBox = document.getElementById("register-error");
     const successBox = document.getElementById("register-success");
     const btn = document.getElementById("register-submit-btn");
-    
+
     if (errBox) errBox.classList.add("hidden");
     if (successBox) successBox.classList.add("hidden");
-    
-    // Validatsiya
+
     if (password.length < 6) {
       if (errBox) { errBox.textContent = "Parol kamida 6 belgidan iborat bo'lishi kerak!"; errBox.classList.remove("hidden"); }
       return;
     }
-    
+
     if (password !== passwordConfirm) {
       if (errBox) { errBox.textContent = "Parollar mos kelmadi!"; errBox.classList.remove("hidden"); }
       return;
     }
-    
+
     if (!/^[a-zA-Z0-9_]+$/.test(username)) {
       if (errBox) { errBox.textContent = "Username faqat harf, raqam va _ belgisidan iborat bo'lishi kerak!"; errBox.classList.remove("hidden"); }
       return;
@@ -133,12 +133,12 @@
       if (errBox) { errBox.textContent = "Email formati noto'g'ri!"; errBox.classList.remove("hidden"); }
       return;
     }
-    
+
     if (btn) {
       btn.disabled = true;
       btn.innerHTML = `<span class="w-4 h-4 border-2 border-white/40 border-t-white rounded-full animate-spin inline-block"></span><span class="ml-2">Yaratilmoqda...</span>`;
     }
-    
+
     try {
       const res = await fetch(`${API_BASE}/register`, {
         method: "POST",
@@ -151,25 +151,25 @@
           password: password
         })
       });
-      
+
       const data = await res.json();
-      
+
       if (!res.ok) {
         throw new Error(data.detail || "Ro'yxatdan o'tishda xatolik");
       }
-      
+
       if (successBox) {
-        successBox.textContent = "✅ Muvaffaqiyatli ro'yxatdan o'tdingiz! Endi tizimga kirishingiz mumkin.";
+        successBox.textContent = "✅ Muvaffaqiyatli ro'yxatdan o'tdingiz!";
         successBox.classList.remove("hidden");
       }
-      
+
       setTimeout(() => {
         window.closeRegisterModal();
         callGlobal("openLoginModal", "Ro'yxatdan o'tdingiz! Endi login va parolingiz bilan kiring.");
         const loginUsername = document.getElementById("login-username");
         if (loginUsername) loginUsername.value = username;
       }, 2000);
-      
+
     } catch (err) {
       if (errBox) { errBox.textContent = "❌ " + err.message; errBox.classList.remove("hidden"); }
     } finally {
@@ -197,15 +197,15 @@
     try {
       const res = await fetch(`${API_BASE}/queue/join`, {
         method: "POST",
-        headers: { 
-          "Content-Type": "application/json", 
-          "Authorization": `Bearer ${state.token}` 
+        headers: {
+          "Content-Type": "application/json",
+          "Authorization": `Bearer ${state.token}`
         },
         body: JSON.stringify({ book_id: bookId })
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.detail || "Xatolik");
-      
+
       callGlobal("showToast", `✅ Navbatga yozildingiz! O'rningiz: ${data.position}`, "success");
       callGlobal("loadBooks");
     } catch (err) {
@@ -223,7 +223,7 @@
         headers: { "Authorization": `Bearer ${state.token}` }
       });
       if (!res.ok) throw new Error("Navbatdan chiqishda xatolik");
-      
+
       callGlobal("showToast", "Navbatdan chiqdingiz.", "info");
       callGlobal("loadBooks");
     } catch (err) {
@@ -247,14 +247,14 @@
   // ================= BRON QILISH (AC-04.3: Bron limiti) =================
   window.reserveBook = async function (bookId) {
     const state = getState();
-    
-    // Mehmon bron qila olmaydi
+
+    // MUHIM: state yo'q yoki user yo'q bo'lsa → login so'rash
     if (!state || !state.user) {
       if (state) state.pendingBookId = bookId;
       callGlobal("openLoginModal", "Kitob bron qilish uchun universitet tomonidan berilgan akkauntga kirishingiz talab qilinadi.");
       return;
     }
-    
+
     // Rol tekshiruvi
     const role = state.user.role;
     if (!["user", "admin", "super_admin"].includes(role)) {
@@ -278,13 +278,13 @@
       try {
         const res = await fetch(`${API_BASE}/reserve`, {
           method: "POST",
-          headers: { 
-            "Content-Type": "application/json", 
-            "Authorization": `Bearer ${state.token}` 
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Bearer ${state.token}`
           },
           body: JSON.stringify({ book_id: bookId })
         });
-        
+
         if (!res.ok) {
           const err = await res.json();
           callGlobal("showToast", err.detail || "Bron qilishda xatolik", "error");
@@ -311,26 +311,26 @@
   window.openBookReader = function (bookId) {
     const state = getState();
     const book = state?.books?.find(b => b.id === bookId);
-    
+
     if (!book) {
       callGlobal("showToast", "Kitob topilmadi.", "error");
       return;
     }
-    
+
     if (!state || !state.user) {
       callGlobal("openLoginModal", "Kitobni o'qish uchun tizimga kiring.");
       return;
     }
-    
+
     const role = state.user.role;
     if (!["user", "admin", "super_admin"].includes(role)) {
       callGlobal("showToast", "Sizning rolingiz kitob o'qishga ruxsat bermaydi.", "error");
       return;
     }
-    
+
     const pdfUrl = book.pdf_url || `/pdfs/${book.isbn || book.id}.pdf`;
     callGlobal("showToast", `"${book.title}" ochilmoqda...`, "info");
-    
+
     const newTab = window.open(pdfUrl, "_blank");
     if (!newTab || newTab.closed) {
       callGlobal("showToast", "Brauzer yangi tabni blokladi. Pop-up ruxsatini bering.", "error");
