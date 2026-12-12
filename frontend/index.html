@@ -971,15 +971,7 @@
     }
 
     function closeBookDetailModal() { document.getElementById("book-detail-modal").classList.add("hidden"); }
-
-    // AC-04.3: Bron limiti tekshiruvi bilan
-    async function reserveBook(bookId) {
-      if (!state.user) { state.pendingBookId = bookId; openLoginModal("Kitob bron qilish uchun universitet tomonidan berilgan akkauntga kirishingiz talab qilinadi."); return; }
-      const role = state.user.role;
-      if (!["user", "admin", "super_admin"].includes(role)) { showToast("Sizning rolingiz bron qilishga ruxsat bermaydi.", "error"); return; }
-      const book = state.books.find(b => b.id === bookId);
-      if (!book || !book.is_available) return;
-
+    
       // AC-04.3: Faol bron borligini tekshirish (faqat user uchun)
       if (role === "user") {
         const hasActive = state.books.some(b => b.reserved_by === state.user.username && !b.is_available);
