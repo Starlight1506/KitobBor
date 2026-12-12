@@ -972,12 +972,40 @@
 
     function closeBookDetailModal() { document.getElementById("book-detail-modal").classList.add("hidden"); }
 
+    // AC-04.3: Bron limiti tekshiruvi bilan
     async function reserveBook(bookId) {
       if (!state.user) { state.pendingBookId = bookId; openLoginModal("Kitob bron qilish uchun universitet tomonidan berilgan akkauntga kirishingiz talab qilinadi."); return; }
       const role = state.user.role;
       if (!["user", "admin", "super_admin"].includes(role)) { showToast("Sizning rolingiz bron qilishga ruxsat bermaydi.", "error"); return; }
       const book = state.books.find(b => b.id === bookId);
       if (!book || !book.is_available) return;
+
+      // AC-04.3: Faol bron borligini tekshirish (faqat user uchun)
+      if (role === "user") {
+        const hasActive = state.books.some(b => b.reserved_by === state.user.username && !b.is_available);
+        if (hasActive) {
+          showToast("Sizda faol bron mavjud. Bir vaqtda faqat 1 ta kitobni bron qilish mumkin.", "error");
+          return;
+        }
+      }
+
+      if (state.isOnline && state.token) {
+        try {
+          const res = await fetchWithTimeout(`${API_BASE}/reserve`, { method: "POST", headers: { "Content-Type": "application/json", "Authorization": `Bearer ${state.token}` }, body: JSON.stringify({ book_id: bookId }) }, 5000);
+          if (!res.ok) {
+            const err = await res.json();
+            showToast(err.detail || "Bron qilishda xatolik", "error");
+            return;
+          }
+        } catch (err) { showToast("Server bilan aloqa yo'q", "error"); return; }
+      }
+
+      book.is_available = false; book.reserved_by = state.user.username;
+      state.reservationTimers[bookId] = Date.now() + 2 * 60 * 60 * 1000;
+      localStorage.setItem("kb_timers", JSON.stringify(state.reservationTimers));
+      renderBooks(); renderDailyRecommendation(); updateWidgetsAndBadges();
+      showToast(`"${book.title}" 2 soatga bron qilindi! NFC terminalda olib keting.`, "success");
+    }
       // AC-04.3: Faol bron borligini tekshirish (faqat user uchun)
       if (role === "user") {
         const hasActive = state.books.some(b => b.reserved_by === state.user.username && !b.is_available);
