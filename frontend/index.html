@@ -621,8 +621,9 @@
           <input type="text" id="add-author" required placeholder="Masalan: Stuart Russell" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm outline-none"/>
         </div>
         <div>
-          <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Shtrix-kod (Barcode)</label>
-          <input type="text" id="add-barcode" placeholder="Masalan: 9789943123456" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm outline-none"/>
+          <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Shtrix-kod (Barcode) *</label>
+          <input type="text" id="add-barcode" required minlength="8" placeholder="Masalan: 9789943123456" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm font-mono outline-none"/>
+          <p class="text-[10px] text-slate-400 mt-1">Kamida 8 belgi. Duplikat tekshiriladi.</p>
         </div>
         <div>
           <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Kategoriya (Fan)</label>
@@ -667,7 +668,7 @@
   <!-- ==================== TOAST CONTAINER ==================== -->
   <div id="toast-container" class="fixed bottom-5 right-5 z-[60] flex flex-col gap-3 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
 
-   <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
   <script>
     const API_BASE = (window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost")
       ? "http://127.0.0.1:8000/api"
@@ -775,6 +776,7 @@
         location: raw.location || raw.shelf || `Zal: 1 | Javon: A | Tokcha: ${10 + i}`,
         barcode: raw.barcode || `BC-${1000 + i}`,
         pdf_url: raw.pdf_url || null,
+        pickup_status: raw.pickup_status || null,
         pages: raw.pages || 320,
         is_available: avail,
         reserved_by: raw.reserved_by || null,
@@ -1002,12 +1004,43 @@
       showToast(`"${book.title}" 2 soatga bron qilindi! NFC terminalda olib keting.`, "success");
     }
 
+    // ✅ YANGI: Kitobni olib ketish (AC-07.1)
+    async function pickupBook(bookId) {
+      if (!state.user) return;
+      const book = state.books.find(b => b.id === bookId);
+      if (!book) return;
+
+      if (state.isOnline && state.token) {
+        try {
+          const res = await fetchWithTimeout(`${API_BASE}/nfc/confirm`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Authorization": `Bearer ${state.token}` },
+            body: JSON.stringify({ book_id: bookId })
+          }, 5000);
+          if (!res.ok) {
+            const err = await res.json();
+            showToast(err.detail || "Olib ketishda xatolik", "error");
+            return;
+          }
+        } catch (err) { showToast("Server bilan aloqa yo'q", "error"); return; }
+      }
+
+      book.pickup_status = "picked_up";
+      book.is_available = false;
+      delete state.reservationTimers[bookId];
+      localStorage.setItem("kb_timers", JSON.stringify(state.reservationTimers));
+
+      renderCabinetView();
+      updateWidgetsAndBadges();
+      showToast(`"${book.title}" muvaffaqiyatli olindi! 10 kun ichida qaytaring.`, "success");
+    }
+
     async function cancelReservation(bookId) {
       if (!state.user) return;
       const book = state.books.find(b => b.id === bookId);
       if (!book) return;
       if (state.isOnline && state.token) { try { await fetchWithTimeout(`${API_BASE}/reserve/${bookId}`, { method: "DELETE", headers: { "Authorization": `Bearer ${state.token}` } }, 5000); } catch (_) {} }
-      book.is_available = true; book.reserved_by = null;
+      book.is_available = true; book.reserved_by = null; book.pickup_status = null;
       delete state.reservationTimers[bookId];
       localStorage.setItem("kb_timers", JSON.stringify(state.reservationTimers));
       renderBooks(); renderDailyRecommendation(); updateWidgetsAndBadges();
@@ -1150,7 +1183,22 @@
       document.getElementById("cabinet-res-count").textContent = `${myBooks.length} ta`;
       const list = document.getElementById("cabinet-res-list");
       if (myBooks.length === 0) { list.innerHTML = `<div class="p-8 rounded-2xl bg-slate-50 border border-slate-200/70 text-center"><p class="font-bold text-navy">Hozircha faol bronlar yo'q</p><p class="text-xs text-slate-500 mt-1">Katalogdan istalgan mavjud kitobni tanlab 2 soatga bron qiling.</p></div>`; }
-      else { list.innerHTML = myBooks.map(b => `<div class="p-4 rounded-2xl border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-gold/50 transition-colors"><div><h4 class="font-bold text-navy">${escapeHtml(b.title)}</h4><p class="text-xs text-slate-500 mt-0.5">${escapeHtml(b.author)} · 📍 <span class="font-bold text-gold-dark">${escapeHtml(b.location)}</span></p></div><button type="button" onclick="cancelReservation(${b.id})" class="px-4 py-2 rounded-full border border-rose-300 text-rose-600 hover:bg-rose-500 hover:text-white text-xs font-bold transition-colors shrink-0">Bronni bekor qilish</button></div>`).join(""); }
+      else {
+        // ✅ YANGI: 2 ta tugma — "Olib ketish" + "Bekor qilish"
+        list.innerHTML = myBooks.map(b => `
+          <div class="p-4 rounded-2xl border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-gold/50 transition-colors">
+            <div>
+              <h4 class="font-bold text-navy">${escapeHtml(b.title)}</h4>
+              <p class="text-xs text-slate-500 mt-0.5">${escapeHtml(b.author)} · 📍 <span class="font-bold text-gold-dark">${escapeHtml(b.location)}</span></p>
+              ${b.pickup_status === 'picked_up' ? '<p class="text-xs text-emerald-600 font-bold mt-1">✅ Olingan · 10 kun ichida qaytaring</p>' : ''}
+            </div>
+            <div class="flex gap-2 shrink-0">
+              ${b.pickup_status !== 'picked_up' ? `<button type="button" onclick="pickupBook(${b.id})" class="px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold transition-colors">📥 Olib ketish</button>` : ''}
+              <button type="button" onclick="cancelReservation(${b.id})" class="px-4 py-2 rounded-full border border-rose-300 text-rose-600 hover:bg-rose-500 hover:text-white text-xs font-bold transition-colors">Bekor qilish</button>
+            </div>
+          </div>
+        `).join("");
+      }
       const queueSection = document.getElementById("cabinet-queue-section");
       if (queueSection) {
         if (state.myQueue && state.myQueue.length > 0) {
@@ -1200,16 +1248,37 @@
       const shelf = document.getElementById("add-shelf").value.trim();
       const barcode = document.getElementById("add-barcode").value.trim();
       const location = `Zal: ${hall} | Javon: ${rack} | Tokcha: ${shelf}`;
-      let newBook = normalizeBook({ id: Math.max(0, ...state.books.map(b => b.id)) + 1, title, author, category, shelf: `${hall}-${rack}-${shelf}`, location, barcode: barcode || `BC-${Date.now()}`, is_available: true }, state.books.length);
+      
+      // ✅ YANGI: Barcode validatsiyasi
+      if (!barcode || barcode.length < 8) {
+        showToast("Shtrix-kod kamida 8 belgidan iborat bo'lishi kerak!", "error");
+        return;
+      }
+      
+      // ✅ YANGI: Duplikat tekshiruvi
+      if (state.books.some(b => b.barcode === barcode)) {
+        showToast("Bu shtrix-kod allaqachon mavjud!", "error");
+        return;
+      }
+      
+      let newBook = normalizeBook({ id: Math.max(0, ...state.books.map(b => b.id)) + 1, title, author, category, shelf: `${hall}-${rack}-${shelf}`, location, barcode, is_available: true }, state.books.length);
       if (state.isOnline && state.token) {
         try {
           const res = await fetchWithTimeout(`${API_BASE}/books`, { method: "POST", headers: { "Content-Type": "application/json", "Authorization": `Bearer ${state.token}` }, body: JSON.stringify({ title, author, category, location, barcode }) }, 5000);
           if (res.ok) { const created = await res.json(); if (created.id) newBook = normalizeBook(created, state.books.length); }
-        } catch (_) {}
+          else {
+            const err = await res.json();
+            showToast(err.detail || "Kitob qo'shishda xatolik", "error");
+            return;
+          }
+        } catch (err) {
+          showToast("Server bilan aloqa yo'q", "error");
+          return;
+        }
       }
       state.books.unshift(newBook); e.target.reset(); closeAddBookModal();
       renderAdminView(); renderCategories(); renderBooks();
-      showToast(`"${title}" kutubxona fondiga qo'shildi!`, "success");
+      showToast(`"${title}" kutubxona fondiga qo'shildi! (Shtrix: ${barcode})`, "success");
     }
 
     async function handleNfcConfirmSubmit(e) {
@@ -1320,6 +1389,81 @@
         if (res.ok) state.myQueue = await res.json();
       } catch (_) {}
     }
+  </script>
+
+  <!-- ==================== BARCODE SCANNER ==================== -->
+  <button id="kb-fab-scanner" onclick="openBarcodeModal({ mode: 'student', studentId: localStorage.getItem('student_id') || 1 })" style="position:fixed;bottom:24px;right:24px;z-index:9990;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;border:1px solid #a8863d;background:#0f172a;color:#fff;font-family:sans-serif;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 10px 25px rgba(15,23,42,0.35);transition:transform .15s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+    <span style="font-size:18px;">📷</span><span>Skaner</span>
+  </button>
+
+  <div id="kb-barcode-modal" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(2,6,23,0.85);align-items:center;justify-content:center;padding:16px;font-family:sans-serif;">
+    <div style="width:100%;max-width:440px;background:#0f172a;color:#f8fafc;border:1px solid #334155;border-radius:14px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,0.5);">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 id="kb-modal-title" style="margin:0;font-size:17px;">📷 Kitob shtrix-kodini skanerlang</h3>
+        <button onclick="closeBarcodeModal()" style="background:#334155;color:#fff;border:none;border-radius:6px;padding:6px 10px;cursor:pointer;">✕</button>
+      </div>
+      <div id="kb-barcode-reader" style="width:100%;border-radius:10px;overflow:hidden;background:#000;"></div>
+      <div style="margin-top:12px;display:flex;gap:8px;">
+        <input id="kb-manual-code" type="text" placeholder="ISBN / Shtrix-kod..." style="flex:1;padding:9px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#fff;">
+        <button onclick="submitBarcodeCheckout(document.getElementById('kb-manual-code').value)" style="padding:9px 14px;background:#22c55e;color:#000;font-weight:bold;border:none;border-radius:8px;cursor:pointer;">Tasdiqlash</button>
+      </div>
+      <div id="kb-scan-status" style="margin-top:12px;padding:10px;border-radius:8px;background:#1e293b;font-size:13px;">Kamerani kitob shtrix-kodiga tuting...</div>
+    </div>
+  </div>
+
+  <script>
+  (() => {
+    const API_BASE = (window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost")
+      ? "http://127.0.0.1:8000"
+      : "https://kitobbor.onrender.com";
+    let kbScanner = null, currentOpts = { mode: "student", studentId: null }, lastCode = "", lastTime = 0;
+
+    function playBeep() {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      osc.type = "sine"; osc.frequency.setValueAtTime(1000, ctx.currentTime);
+      osc.connect(ctx.destination); osc.start(); osc.stop(ctx.currentTime + 0.12);
+    }
+
+    window.openBarcodeModal = async function (opts = {}) {
+      currentOpts = { mode: opts.mode || "student", studentId: opts.studentId || null };
+      document.getElementById("kb-modal-title").innerText = currentOpts.mode === "admin" ? "📷 Kutubxonachi Skaneri" : "📷 Kitobni rasmiylashtirish";
+      document.getElementById("kb-barcode-modal").style.display = "flex";
+      document.getElementById("kb-scan-status").innerText = "📷 Kamera ishga tushmoqda...";
+      if (!kbScanner) {
+        kbScanner = new Html5Qrcode("kb-barcode-reader", { formatsToSupport: [Html5QrcodeSupportedFormats.EAN_13, Html5QrcodeSupportedFormats.EAN_8, Html5QrcodeSupportedFormats.CODE_128, Html5QrcodeSupportedFormats.QR_CODE] });
+      }
+      try {
+        await kbScanner.start({ facingMode: "environment" }, { fps: 12, qrbox: { width: 280, height: 120 }, aspectRatio: 1.5 }, (code) => {
+          const now = Date.now();
+          if (code === lastCode && now - lastTime < 2500) return;
+          lastCode = code; lastTime = now; playBeep();
+          document.getElementById("kb-manual-code").value = code;
+          submitBarcodeCheckout(code);
+        });
+        document.getElementById("kb-scan-status").innerText = "Shtrix-kodni ramkaga tuting...";
+      } catch (e) { document.getElementById("kb-scan-status").innerText = "❌ Kamera xatosi: " + e; }
+    };
+
+    window.closeBarcodeModal = async function () {
+      if (kbScanner && kbScanner.isScanning) await kbScanner.stop();
+      document.getElementById("kb-barcode-modal").style.display = "none";
+    };
+
+    window.submitBarcodeCheckout = async function (code) {
+      const clean = (code || "").trim();
+      const box = document.getElementById("kb-scan-status");
+      if (!clean) return;
+      if (!currentOpts.studentId) { box.innerText = "⚠️ Avval talaba akkauntiga kiring (NFC orqali)."; return; }
+      box.innerText = "⏳ Rasmiylashtirilmoqda: " + clean + "...";
+      try {
+        const res = await fetch(`${API_BASE}/api/loans/checkout`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ barcode: clean, student_id: Number(currentOpts.studentId), mode: currentOpts.mode }) });
+        const data = await res.json();
+        if (!res.ok) { box.innerText = "❌ " + (data.detail || "Xatolik yuz berdi"); return; }
+        box.innerText = "✅ " + data.message;
+      } catch (e) { box.innerText = "❌ Tarmoq xatosi: " + e.message; }
+    };
+  })();
   </script>
 
   <script src="app.js"></script>
