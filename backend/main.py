@@ -238,40 +238,51 @@ def register(data: RegisterRequest):
 # ============================================================
 # 6. NFC ORQALI LOGIN
 # ============================================================
-@app.post("/api/nfc/login", tags=["Auth"])
-def nfc_login(data: NFCLoginRequest):
-    """NFC karta UID orqali avtomatik login"""
-    uid = (data.uid or data.nfc_uid).strip().upper()
+@app.post("/api/nfc/confirm", tags=["NFC"])
+def confirm_nfc_pickup(data: ReserveRequest, current_user: dict = Depends(get_current_user)):
+    """Kitobni olib ketish tasdiqlash (AC-07.1)"""
+    user_id = int(current_user["sub"])
     
     conn = get_db_connection()
     cur = conn.cursor(cursor_factory=RealDictCursor)
+    
+    # Bronni topish
     cur.execute(
-        "SELECT id, username, role, full_name, nfc_uid FROM users WHERE nfc_uid = %s",
-        (uid,)
+        "SELECT id FROM reservations WHERE book_id = %s AND user_id = %s AND status = 'active'",
+        (data.book_id, user_id)
     )
-    user = cur.fetchone()
+    res = cur.fetchone()
+    if not res:
+        cur.close()
+        conn.close()
+        raise HTTPException(status_code=404, detail="Faol bron topilmadi")
+    
+    # Bronni completed qilish
+    cur.execute(
+        "UPDATE reservations SET status = 'completed' WHERE id = %s",
+        (res["id"],)
+    )
+    
+    # Loans jadvaliga yozish (10 kun muddat)
+    cur.execute(
+        """
+        INSERT INTO loans (book_id, student_id, checkout_date, due_date, status)
+        VALUES (%s, %s, NOW(), NOW() + INTERVAL '10 days', 'active')
+        RETURNING id
+        """,
+        (data.book_id, user_id)
+    )
+    loan = cur.fetchone()
+    
+    conn.commit()
     cur.close()
     conn.close()
     
-    if not user:
-        return {"status": "error", "message": "Bunday NFC karta ro'yxatdan o'tmagan"}
-    
-    token = create_access_token({
-        "sub": str(user["id"]),
-        "username": user["username"],
-        "role": user["role"],
-        "full_name": user["full_name"],
-        "nfc_uid": uid
-    })
-    
     return {
-        "status": "success",
-        "token": token,
-        "name": user["full_name"],
-        "message": f"Xush kelibsiz, {user['full_name'].split()[0]}!"
+        "message": "Kitob muvaffaqiyatli olindi! 10 kun ichida qaytaring.",
+        "loan_id": loan["id"]
     }
-
-# ============================================================
+==============================================================
 # 7. TOKEN ORQALI FOYDALANUVCHI
 # ============================================================
 @app.get("/api/auth/me", tags=["Auth"])
@@ -288,105 +299,62 @@ def get_me(current_user: dict = Depends(get_current_user)):
 # 8. KITOBLAR (KATALOG)
 # ============================================================
 @app.get("/api/books", tags=["Books"])
-def get_books():
-    """FR-03: Kitoblar ro'yxati (TTL cleanup bilan)"""
+def get_books(
+    limit: int = 1000,
+    offset: int = 0,
+    category: str = None,
+    search: str = None
+):
+    """Kitoblar ro'yxati + bron holati (availability)"""
     conn = get_db_connection()
     cur = conn.cursor(cursor_factory=RealDictCursor)
-    
-    cur.execute("""
-        SELECT b.*, r.expires_at, r.user_id AS reserved_by
+
+    # Faol bronlar sonini hisoblash (subquery)
+    query = """
+        SELECT
+            b.*,
+            COALESCE(b.copies, 1) AS total_copies,
+            (
+                SELECT COUNT(*) FROM reservations r
+                WHERE r.book_id = b.id
+                  AND r.status = 'reserved'
+                  AND r.expires_at > NOW()
+            ) AS active_reservations,
+            (
+                SELECT COUNT(*) FROM loans l
+                WHERE l.book_id = b.id
+                  AND l.returned_at IS NULL
+            ) AS active_loans
         FROM books b
-        LEFT JOIN reservations r ON b.id = r.book_id AND r.status = 'active'
-        ORDER BY b.id DESC
-    """)
+        WHERE 1=1
+    """
+    params = []
+
+    if category:
+        query += " AND b.category = %s"
+        params.append(category)
+
+    if search:
+        query += " AND (b.title ILIKE %s OR b.author ILIKE %s)"
+        params.extend([f"%{search}%", f"%{search}%"])
+
+    query += " ORDER BY b.id LIMIT %s OFFSET %s"
+    params.extend([limit, offset])
+
+    cur.execute(query, params)
     books = cur.fetchall()
+
+    # available hisoblash
+    for b in books:
+        total = b.get("total_copies") or 1
+        reserved = b.get("active_reservations") or 0
+        loaned = b.get("active_loans") or 0
+        b["available_copies"] = max(0, total - reserved - loaned)
+        b["is_available"] = b["available_copies"] > 0
+
     cur.close()
     conn.close()
-    return books
-
-@app.get("/api/books/search", tags=["Books"])
-def search_books(q: str = ""):
-    """FR-02: Fuzzy search (pg_trgm bilan)"""
-    if not q.strip():
-        return []
-    
-    conn = get_db_connection()
-    cur = conn.cursor(cursor_factory=RealDictCursor)
-    
-    # pg_trgm similarity search
-    cur.execute("""
-        SELECT b.*, 
-               GREATEST(
-                   similarity(b.title, %s),
-                   similarity(b.author, %s),
-                   similarity(b.category, %s)
-               ) as score
-        FROM books b
-        WHERE b.title % %s OR b.author % %s OR b.category % %s
-        ORDER BY score DESC
-        LIMIT 20
-    """, (q, q, q, q, q, q))
-    
-    books = cur.fetchall()
-    cur.close()
-    conn.close()
-    return books
-
-@app.post("/api/books", tags=["Books"])
-def add_book(data: BookCreateRequest, admin: dict = Depends(require_admin)):
-    """FR-10: Yangi kitob qo'shish"""
-    conn = get_db_connection()
-    cur = conn.cursor(cursor_factory=RealDictCursor)
-    cur.execute(
-        """
-        INSERT INTO books (title, author, category, location, available, barcode, pdf_url)
-        VALUES (%s, %s, %s, %s, TRUE, %s, %s)
-        RETURNING *
-        """,
-        (data.title, data.author, data.category, data.location, data.barcode, data.pdf_url)
-    )
-    new_book = cur.fetchone()
-    conn.commit()
-    cur.close()
-    conn.close()
-    return new_book
-
-@app.patch("/api/books/{book_id}/toggle", tags=["Books"])
-def toggle_book_status(book_id: int, admin: dict = Depends(require_admin)):
-    conn = get_db_connection()
-    cur = conn.cursor(cursor_factory=RealDictCursor)
-    cur.execute("SELECT available FROM books WHERE id = %s", (book_id,))
-    book = cur.fetchone()
-    if not book:
-        cur.close()
-        conn.close()
-        raise HTTPException(status_code=404, detail="Kitob topilmadi")
-
-    new_status = not book["available"]
-    cur.execute("UPDATE books SET available = %s WHERE id = %s RETURNING *", (new_status, book_id))
-    updated = cur.fetchone()
-
-    if new_status:
-        cur.execute("UPDATE reservations SET status = 'cancelled' WHERE book_id = %s AND status = 'active'", (book_id,))
-
-    conn.commit()
-    cur.close()
-    conn.close()
-    return updated
-
-@app.get("/api/books/barcode/{code}", tags=["Books"])
-def get_book_by_barcode(code: str):
-    conn = get_db_connection()
-    cur = conn.cursor(cursor_factory=RealDictCursor)
-    cur.execute("SELECT * FROM books WHERE barcode = %s", (code.strip(),))
-    book = cur.fetchone()
-    cur.close()
-    conn.close()
-    
-    if not book:
-        raise HTTPException(status_code=404, detail=f"Shtrix-kod ({code}) bazada topilmadi")
-    
-    return {"status": "ok", "book": book}
+    return {"books": books, "count": len(books)}
 
 # ============================================================
 # 9. BRON QILISH (RACE CONDITION BILAN)
