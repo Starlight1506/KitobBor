@@ -743,29 +743,36 @@ pill.className = "hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded
 }
 }
 function normalizeBook(raw, i) {
-const avail = raw.is_available !== undefined ? Boolean(raw.is_available) : (raw.available !== undefined ? Boolean(raw.available) : true);
+// Backend 'available' qaytaradi, 'is_available' emas
+const avail = raw.available !== undefined 
+    ? Boolean(raw.available) 
+    : (raw.is_available !== undefined ? Boolean(raw.is_available) : true);
+
 const cats = ["Axborot texnologiyalari", "Matematika", "Fizika", "Kimyo", "Biologiya", "Jahon iqtisodiyoti", "Huquqshunoslik", "Pedagogika", "Ona tili va adabiyot", "Ingliz tili", "Tarix", "Falsafa", "Badiiy adabiyot"];
+
 return {
-id: raw.id ?? (i + 1),
-title: raw.title || raw.name || "Nomsiz kitob",
-author: raw.author || "Universitet nashriyoti",
-category: raw.category || raw.genre || cats[i % cats.length],
-rating: Number(raw.rating || (4.7 + (i % 4) * 0.1).toFixed(1)),
-isbn: raw.isbn || `978-9943-10-${String(100 + i).padStart(3, "0")}-1`,
-shelf: raw.shelf || raw.location || `1-A-${10 + i}`,
-location: raw.location || raw.shelf || `Zal: 1 | Javon: A | Tokcha: ${10 + i}`,
-barcode: raw.barcode || `BC-${1000 + i}`,
-pdf_url: raw.pdf_url || null,
-pickup_status: raw.pickup_status || null,
-pages: raw.pages || 320,
-is_available: avail,
-reserved_by: raw.reserved_by || null,
-description: raw.description || "Universitet kutubxona fondi.",
-// ✅ YANGI: Backend'dan kelgan bron holati ma'lumotlari
-total_copies: Number(raw.total_copies || raw.copies || 1),
-active_reservations: Number(raw.active_reservations || 0),
-active_loans: Number(raw.active_loans || 0),
-available_copies: raw.available_copies !== undefined ? Number(raw.available_copies) : null
+    id: raw.id ?? (i + 1),
+    title: raw.title || raw.name || "Nomsiz kitob",
+    author: raw.author || "Universitet nashriyoti",
+    category: raw.category || raw.genre || cats[i % cats.length],
+    rating: Number(raw.rating || (4.7 + (i % 4) * 0.1).toFixed(1)),
+    isbn: raw.isbn || `978-9943-10-${String(100 + i).padStart(3, "0")}-1`,
+    shelf: raw.shelf || raw.location || `1-A-${10 + i}`,
+    location: raw.location || raw.shelf || `Zal: 1 | Javon: A | Tokcha: ${10 + i}`,
+    barcode: raw.barcode || `BC-${1000 + i}`,
+    pdf_url: raw.pdf_url || null,
+    pickup_status: raw.pickup_status || null,
+    pages: raw.pages || 320,
+    is_available: avail,  // ← Backend'dan 'available' ni o'qib, 'is_available' ga yozamiz
+    reserved_by: raw.reserved_by || null,
+    description: raw.description || "Universitet kutubxona fondi.",
+    // Backend'dan kelgan nusxa ma'lumotlari
+    total_copies: Number(raw.copies || raw.total_copies || 1),
+    active_reservations: Number(raw.active_reservations || 0),
+    active_loans: Number(raw.active_loans || 0),
+    available_copies: raw.available_copies !== undefined 
+        ? Number(raw.available_copies) 
+        : Math.max(0, Number(raw.copies || 1) - Number(raw.active_reservations || 0) - Number(raw.active_loans || 0))
 };
 }
 async function loadBooks() {
