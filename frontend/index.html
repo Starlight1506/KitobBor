@@ -621,8 +621,9 @@
           <input type="text" id="add-author" required placeholder="Masalan: Stuart Russell" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm outline-none"/>
         </div>
         <div>
-          <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Shtrix-kod (Barcode)</label>
-          <input type="text" id="add-barcode" placeholder="Masalan: 9789943123456" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm outline-none"/>
+          <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Shtrix-kod (Barcode) *</label>
+          <input type="text" id="add-barcode" required minlength="8" placeholder="Masalan: 9789943123456" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm font-mono outline-none"/>
+          <p class="text-[10px] text-slate-400 mt-1">Kamida 8 belgi. Duplikat tekshiriladi.</p>
         </div>
         <div>
           <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Kategoriya (Fan)</label>
@@ -675,19 +676,18 @@
 
     const DEMO_BOOKS = [
       { id: 1, title: "Python va Sun'iy Intellekt Asoslari", author: "A. Karimov", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-9943-12-001-4", shelf: "1-A-04", pages: 342, is_available: true, reserved_by: null, description: "Zamonaviy Python dasturlash tili, ma'lumotlar tahlili va mashinali o'qitish algoritmlari bo'yicha universitet qo'llanmasi." },
-      { id: 2, title: "O'tkan Kunlar", author: "Abdulla Qodiriy", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-01-412-9", shelf: "2-BD-01", pages: 416, is_available: true, reserved_by: null, description: "O'zbek romanchiligining ilk durdonasi — Otabek va Kumush muhabbati hamda XIX asr tarixiy muhiti." },
-      { id: 3, title: "Temur Tuzuklari", author: "Amir Temur", category: "Tarix", rating: 4.9, isbn: "978-9943-22-118-3", shelf: "3-TR-02", pages: 288, is_available: true, reserved_by: null, description: "Sohibqiron Amir Temurning davlat boshqaruvi, adolat va harbiy strategiya haqidagi bebaho asari." },
-      { id: 4, title: "Clean Code: Toza Kod Yozish San'ati", author: "Robert C. Martin", category: "Axborot texnologiyalari", rating: 4.8, isbn: "978-0132-35-088-4", shelf: "1-IT-09", pages: 464, is_available: true, reserved_by: null, description: "Professional dasturchilar uchun barqaror, o'qishga oson va sifatli kod yozish tamoyillari." },
-      { id: 5, title: "Algoritmlar va Ma'lumotlar Tuzilmasi", author: "T. Cormen", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-0262-03-384-8", shelf: "1-IL-12", pages: 540, is_available: false, reserved_by: "other_student", description: "Kompyuter fanlari bo'yicha eng nufuzli akademik darslik." },
-      { id: 6, title: "Yulduzli Tunlar", author: "Pirimqul Qodirov", category: "Tarix", rating: 4.9, isbn: "978-9943-08-774-1", shelf: "3-TR-07", pages: 492, is_available: true, reserved_by: null, description: "Zahiriddin Muhammad Boburning hayoti, ijodi va davlat arbobi sifatidagi faoliyati haqida tarixiy roman." },
-      { id: 7, title: "Kiberxavfsizlik va Tarmoq Himoyasi", author: "S. Nurmatov", category: "Axborot texnologiyalari", rating: 4.7, isbn: "978-9943-55-204-6", shelf: "1-IT-15", pages: 310, is_available: true, reserved_by: null, description: "Zamonaviy tarmoqlar, kriptografiya, JWT autentifikatsiya va penetrasion test asoslari." },
-      { id: 8, title: "Dunyoning Ishlari", author: "O'tkir Hoshimov", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-19-331-2", shelf: "2-BD-11", pages: 320, is_available: true, reserved_by: null, description: "Ona mehri, insoniylik va hayotiy hikmatlarga boy o'zbek adabiyotining sevimli qissasi." },
-      { id: 9, title: "Oliy Matematika: Chiziqli Algebra", author: "M. Toshmatov", category: "Matematika", rating: 4.6, isbn: "978-9943-30-881-5", shelf: "4-MT-03", pages: 398, is_available: true, reserved_by: null, description: "Texnika va IT yo'nalishi talabalari uchun matritsalar, vektor fazolari va amaliy misollar to'plami." },
-      { id: 10, title: "Kvant Fizikasi va Zamonaviy Fan", author: "R. Feynman", category: "Fizika", rating: 4.8, isbn: "978-0465-02-414-8", shelf: "5-FZ-06", pages: 368, is_available: true, reserved_by: null, description: "Kvant mexanikasining murakkab qonuniyatlarini sodda va ilmiy aniqlikda tushuntiruvchi ma'ruzalar." },
-      { id: 11, title: "Ingliz Tili Akademik Yozuv (IELTS)", author: "D. Yusupova", category: "Ingliz tili", rating: 4.8, isbn: "978-9943-44-910-0", shelf: "6-EN-08", pages: 274, is_available: true, reserved_by: null, description: "Xalqaro ilmiy maqolalar va akademik insholar yozish bo'yicha amaliy qo'llanma." }
+      { id: 2, title: "O'tkan Kunlar", author: "Abdulla Qodiriy", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-01-412-9", shelf: "2-BD-01", pages: 416, is_available: true, reserved_by: null, description: "O'zbek romanchiligining ilk durdonasi." },
+      { id: 3, title: "Temur Tuzuklari", author: "Amir Temur", category: "Tarix", rating: 4.9, isbn: "978-9943-22-118-3", shelf: "3-TR-02", pages: 288, is_available: true, reserved_by: null, description: "Sohibqiron Amir Temurning bebaho asari." },
+      { id: 4, title: "Clean Code", author: "Robert C. Martin", category: "Axborot texnologiyalari", rating: 4.8, isbn: "978-0132-35-088-4", shelf: "1-IT-09", pages: 464, is_available: true, reserved_by: null, description: "Professional dasturchilar uchun qo'llanma." },
+      { id: 5, title: "Algoritmlar va Ma'lumotlar Tuzilmasi", author: "T. Cormen", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-0262-03-384-8", shelf: "1-IL-12", pages: 540, is_available: false, reserved_by: "other_student", description: "Kompyuter fanlari bo'yicha darslik." },
+      { id: 6, title: "Yulduzli Tunlar", author: "Pirimqul Qodirov", category: "Tarix", rating: 4.9, isbn: "978-9943-08-774-1", shelf: "3-TR-07", pages: 492, is_available: true, reserved_by: null, description: "Bobur haqida tarixiy roman." },
+      { id: 7, title: "Kiberxavfsizlik", author: "S. Nurmatov", category: "Axborot texnologiyalari", rating: 4.7, isbn: "978-9943-55-204-6", shelf: "1-IT-15", pages: 310, is_available: true, reserved_by: null, description: "Zamonaviy tarmoqlar va kriptografiya." },
+      { id: 8, title: "Dunyoning Ishlari", author: "O'tkir Hoshimov", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-19-331-2", shelf: "2-BD-11", pages: 320, is_available: true, reserved_by: null, description: "Ona mehri haqida qissa." },
+      { id: 9, title: "Oliy Matematika", author: "M. Toshmatov", category: "Matematika", rating: 4.6, isbn: "978-9943-30-881-5", shelf: "4-MT-03", pages: 398, is_available: true, reserved_by: null, description: "Chiziqli algebra." },
+      { id: 10, title: "Kvant Fizikasi", author: "R. Feynman", category: "Fizika", rating: 4.8, isbn: "978-0465-02-414-8", shelf: "5-FZ-06", pages: 368, is_available: true, reserved_by: null, description: "Kvant mexanikasi." },
+      { id: 11, title: "IELTS Ingliz Tili", author: "D. Yusupova", category: "Ingliz tili", rating: 4.8, isbn: "978-9943-44-910-0", shelf: "6-EN-08", pages: 274, is_available: true, reserved_by: null, description: "Akademik yozuv." }
     ];
 
-    // FR-02: Yangilangan kategoriyalar (fan nomlari bilan)
     const CATEGORIES = [
       { id: "Barchasi", label: "Barchasi", icon: "M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" },
       { id: "Axborot texnologiyalari", label: "IT va Dasturlash", icon: "M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" },
@@ -719,6 +719,7 @@
       reservationTimers: {},
       myQueue: []
     };
+    window.state = state;
 
     document.addEventListener("DOMContentLoaded", () => {
       restoreSession();
@@ -775,10 +776,11 @@
         location: raw.location || raw.shelf || `Zal: 1 | Javon: A | Tokcha: ${10 + i}`,
         barcode: raw.barcode || `BC-${1000 + i}`,
         pdf_url: raw.pdf_url || null,
+        pickup_status: raw.pickup_status || null,
         pages: raw.pages || 320,
         is_available: avail,
         reserved_by: raw.reserved_by || null,
-        description: raw.description || "Universitet kutubxona fondi tarkibidagi rasmiy o'quv va ilmiy adabiyot."
+        description: raw.description || "Universitet kutubxona fondi."
       };
     }
 
@@ -815,7 +817,6 @@
     function triggerFilteredRender() { showSkeletons(true); setTimeout(() => { showSkeletons(false); renderBooks(); }, 180); }
 
     function switchView(view) {
-      // FR-11: Super Admin ham admin panelga kira oladi
       if (view === "admin" && (!state.user || !["admin", "super_admin"].includes(state.user.role))) {
         showToast("Admin paneli faqat kutubxonachi va super admin uchun ochiq.", "error");
         return;
@@ -836,7 +837,7 @@
     }
 
     function scrollToCatalog() { document.getElementById("catalog-section").scrollIntoView({ behavior: "smooth" }); }
-    function handleCabinetNav() { if (!state.user) { openLoginModal("Mening kabinetim bo'limiga kirish uchun universitet hisobingiz bilan tizimga kiring."); return; } switchView("cabinet"); }
+    function handleCabinetNav() { if (!state.user) { openLoginModal("Mening kabinetim bo'limiga kirish uchun tizimga kiring."); return; } switchView("cabinet"); }
 
     function renderCategories() {
       document.getElementById("category-list").innerHTML = CATEGORIES.map(cat => {
@@ -906,7 +907,6 @@
             actionBtn = `<button type="button" onclick="joinQueue(${book.id})" class="w-full py-2.5 rounded-full bg-blue-100 hover:bg-blue-200 text-blue-800 text-xs sm:text-sm font-bold transition-colors">📋 Navbatga yozilish</button>`;
           }
         }
-        // FR-10 (A): PDF "Read" tugmasi
         const readBtn = `<button type="button" onclick="openBookReader(${book.id})" class="w-full mt-2 py-2 rounded-full bg-white border-2 border-navy text-navy hover:bg-navy hover:text-white text-xs sm:text-sm font-bold transition-all">📖 Read</button>`;
 
         if (state.layout === "list") {
@@ -925,7 +925,6 @@
       }).join("");
     }
 
-    // FR-10 (A): PDF ni yangi tabda ochish
     function openBookReader(bookId) {
       const book = state.books.find(b => b.id === bookId);
       if (!book) { showToast("Kitob topilmadi.", "error"); return; }
@@ -972,7 +971,6 @@
 
     function closeBookDetailModal() { document.getElementById("book-detail-modal").classList.add("hidden"); }
 
-    // AC-04.3: Bron limiti tekshiruvi bilan
     async function reserveBook(bookId) {
       if (!state.user) { state.pendingBookId = bookId; openLoginModal("Kitob bron qilish uchun universitet tomonidan berilgan akkauntga kirishingiz talab qilinadi."); return; }
       const role = state.user.role;
@@ -980,7 +978,6 @@
       const book = state.books.find(b => b.id === bookId);
       if (!book || !book.is_available) return;
 
-      // AC-04.3: Faol bron borligini tekshirish (faqat user uchun)
       if (role === "user") {
         const hasActive = state.books.some(b => b.reserved_by === state.user.username && !b.is_available);
         if (hasActive) {
@@ -1007,12 +1004,43 @@
       showToast(`"${book.title}" 2 soatga bron qilindi! NFC terminalda olib keting.`, "success");
     }
 
+    // ✅ YANGI: Kitobni olib ketish (AC-07.1)
+    async function pickupBook(bookId) {
+      if (!state.user) return;
+      const book = state.books.find(b => b.id === bookId);
+      if (!book) return;
+
+      if (state.isOnline && state.token) {
+        try {
+          const res = await fetchWithTimeout(`${API_BASE}/nfc/confirm`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Authorization": `Bearer ${state.token}` },
+            body: JSON.stringify({ book_id: bookId })
+          }, 5000);
+          if (!res.ok) {
+            const err = await res.json();
+            showToast(err.detail || "Olib ketishda xatolik", "error");
+            return;
+          }
+        } catch (err) { showToast("Server bilan aloqa yo'q", "error"); return; }
+      }
+
+      book.pickup_status = "picked_up";
+      book.is_available = false;
+      delete state.reservationTimers[bookId];
+      localStorage.setItem("kb_timers", JSON.stringify(state.reservationTimers));
+
+      renderCabinetView();
+      updateWidgetsAndBadges();
+      showToast(`"${book.title}" muvaffaqiyatli olindi! 10 kun ichida qaytaring.`, "success");
+    }
+
     async function cancelReservation(bookId) {
       if (!state.user) return;
       const book = state.books.find(b => b.id === bookId);
       if (!book) return;
       if (state.isOnline && state.token) { try { await fetchWithTimeout(`${API_BASE}/reserve/${bookId}`, { method: "DELETE", headers: { "Authorization": `Bearer ${state.token}` } }, 5000); } catch (_) {} }
-      book.is_available = true; book.reserved_by = null;
+      book.is_available = true; book.reserved_by = null; book.pickup_status = null;
       delete state.reservationTimers[bookId];
       localStorage.setItem("kb_timers", JSON.stringify(state.reservationTimers));
       renderBooks(); renderDailyRecommendation(); updateWidgetsAndBadges();
@@ -1155,7 +1183,22 @@
       document.getElementById("cabinet-res-count").textContent = `${myBooks.length} ta`;
       const list = document.getElementById("cabinet-res-list");
       if (myBooks.length === 0) { list.innerHTML = `<div class="p-8 rounded-2xl bg-slate-50 border border-slate-200/70 text-center"><p class="font-bold text-navy">Hozircha faol bronlar yo'q</p><p class="text-xs text-slate-500 mt-1">Katalogdan istalgan mavjud kitobni tanlab 2 soatga bron qiling.</p></div>`; }
-      else { list.innerHTML = myBooks.map(b => `<div class="p-4 rounded-2xl border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-gold/50 transition-colors"><div><h4 class="font-bold text-navy">${escapeHtml(b.title)}</h4><p class="text-xs text-slate-500 mt-0.5">${escapeHtml(b.author)} · 📍 <span class="font-bold text-gold-dark">${escapeHtml(b.location)}</span></p></div><button type="button" onclick="cancelReservation(${b.id})" class="px-4 py-2 rounded-full border border-rose-300 text-rose-600 hover:bg-rose-500 hover:text-white text-xs font-bold transition-colors shrink-0">Bronni bekor qilish</button></div>`).join(""); }
+      else {
+        // ✅ YANGI: 2 ta tugma — "Olib ketish" + "Bekor qilish"
+        list.innerHTML = myBooks.map(b => `
+          <div class="p-4 rounded-2xl border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-gold/50 transition-colors">
+            <div>
+              <h4 class="font-bold text-navy">${escapeHtml(b.title)}</h4>
+              <p class="text-xs text-slate-500 mt-0.5">${escapeHtml(b.author)} · 📍 <span class="font-bold text-gold-dark">${escapeHtml(b.location)}</span></p>
+              ${b.pickup_status === 'picked_up' ? '<p class="text-xs text-emerald-600 font-bold mt-1">✅ Olingan · 10 kun ichida qaytaring</p>' : ''}
+            </div>
+            <div class="flex gap-2 shrink-0">
+              ${b.pickup_status !== 'picked_up' ? `<button type="button" onclick="pickupBook(${b.id})" class="px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold transition-colors">📥 Olib ketish</button>` : ''}
+              <button type="button" onclick="cancelReservation(${b.id})" class="px-4 py-2 rounded-full border border-rose-300 text-rose-600 hover:bg-rose-500 hover:text-white text-xs font-bold transition-colors">Bekor qilish</button>
+            </div>
+          </div>
+        `).join("");
+      }
       const queueSection = document.getElementById("cabinet-queue-section");
       if (queueSection) {
         if (state.myQueue && state.myQueue.length > 0) {
@@ -1195,7 +1238,6 @@
     function openAddBookModal() { document.getElementById("add-book-modal").classList.remove("hidden"); }
     function closeAddBookModal() { document.getElementById("add-book-modal").classList.add("hidden"); }
 
-    // FR-03: Zal/Javon/Tokcha formatida location yuborish
     async function handleAddBookSubmit(e) {
       e.preventDefault();
       const title = document.getElementById("add-title").value.trim();
@@ -1206,16 +1248,37 @@
       const shelf = document.getElementById("add-shelf").value.trim();
       const barcode = document.getElementById("add-barcode").value.trim();
       const location = `Zal: ${hall} | Javon: ${rack} | Tokcha: ${shelf}`;
-      let newBook = normalizeBook({ id: Math.max(0, ...state.books.map(b => b.id)) + 1, title, author, category, shelf: `${hall}-${rack}-${shelf}`, location, barcode: barcode || `BC-${Date.now()}`, is_available: true }, state.books.length);
+      
+      // ✅ YANGI: Barcode validatsiyasi
+      if (!barcode || barcode.length < 8) {
+        showToast("Shtrix-kod kamida 8 belgidan iborat bo'lishi kerak!", "error");
+        return;
+      }
+      
+      // ✅ YANGI: Duplikat tekshiruvi
+      if (state.books.some(b => b.barcode === barcode)) {
+        showToast("Bu shtrix-kod allaqachon mavjud!", "error");
+        return;
+      }
+      
+      let newBook = normalizeBook({ id: Math.max(0, ...state.books.map(b => b.id)) + 1, title, author, category, shelf: `${hall}-${rack}-${shelf}`, location, barcode, is_available: true }, state.books.length);
       if (state.isOnline && state.token) {
         try {
           const res = await fetchWithTimeout(`${API_BASE}/books`, { method: "POST", headers: { "Content-Type": "application/json", "Authorization": `Bearer ${state.token}` }, body: JSON.stringify({ title, author, category, location, barcode }) }, 5000);
           if (res.ok) { const created = await res.json(); if (created.id) newBook = normalizeBook(created, state.books.length); }
-        } catch (_) {}
+          else {
+            const err = await res.json();
+            showToast(err.detail || "Kitob qo'shishda xatolik", "error");
+            return;
+          }
+        } catch (err) {
+          showToast("Server bilan aloqa yo'q", "error");
+          return;
+        }
       }
       state.books.unshift(newBook); e.target.reset(); closeAddBookModal();
       renderAdminView(); renderCategories(); renderBooks();
-      showToast(`"${title}" kutubxona fondiga qo'shildi!`, "success");
+      showToast(`"${title}" kutubxona fondiga qo'shildi! (Shtrix: ${barcode})`, "success");
     }
 
     async function handleNfcConfirmSubmit(e) {
@@ -1261,7 +1324,6 @@
       }
     });
 
-    // ================= RO'YXATDAN O'TISH =================
     function openRegisterModal() {
       document.getElementById("register-error").classList.add("hidden");
       document.getElementById("register-success").classList.add("hidden");
@@ -1298,7 +1360,6 @@
       finally { btn.disabled = false; btn.innerHTML = `<span>Ro'yxatdan o'tish</span>`; }
     }
 
-    // ================= FR-06: SMART QUEUE =================
     async function joinQueue(bookId) {
       if (!state.user) { openLoginModal("Navbatga yozilish uchun tizimga kiring."); return; }
       const role = state.user.role;
