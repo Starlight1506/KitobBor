@@ -17,8 +17,8 @@ import hashlib
 import logging
 from typing import Optional, List
 
-from backend.database import get_db_connection
-from backend.security import (
+from database import get_db_connection
+from security import (
     verify_password,
     create_access_token,
     get_current_user,
