@@ -17,8 +17,9 @@ import hashlib
 import logging
 from typing import Optional, List
 
-from database import get_db_connection
-from security import (
+# ✅ TO'G'RI (backend paket ichidan import):
+from backend.database import get_db_connection
+from backend.security import (
     verify_password,
     create_access_token,
     get_current_user,
