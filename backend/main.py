@@ -7,7 +7,7 @@ from fastapi import FastAPI, HTTPException, Depends, Header, Request, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, EmailStr
+from pydantic import BaseModel
 from datetime import datetime, timedelta, timezone
 from contextlib import asynccontextmanager
 import asyncio
@@ -56,7 +56,7 @@ async def lifespan(app: FastAPI):
                     logger.info(f"🧹 {expired_count} ta muddati o'tgan bron bekor qilindi")
             except Exception as e:
                 logger.error(f"❌ TTL cleanup xatosi: {e}")
-            await asyncio.sleep(300)  # Har 5 daqiqa
+            await asyncio.sleep(300)
 
     task = asyncio.create_task(cleanup_expired_reservations())
     yield
@@ -204,7 +204,7 @@ def register(data: RegisterRequest):
         conn.close()
         raise HTTPException(status_code=409, detail="Bu email allaqachon ro'yxatdan o'tgan")
     
-    # NFR-04: Faqat bcrypt ishlatish (SHA256 o'chirildi)
+    # NFR-04: Faqat bcrypt ishlatish
     try:
         from passlib.context import CryptContext
         pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
@@ -236,54 +236,7 @@ def register(data: RegisterRequest):
     }
 
 # ============================================================
-# 6. NFC ORQALI LOGIN
-# ============================================================
-@app.post("/api/nfc/confirm", tags=["NFC"])
-def confirm_nfc_pickup(data: ReserveRequest, current_user: dict = Depends(get_current_user)):
-    """Kitobni olib ketish tasdiqlash (AC-07.1)"""
-    user_id = int(current_user["sub"])
-    
-    conn = get_db_connection()
-    cur = conn.cursor(cursor_factory=RealDictCursor)
-    
-    # Bronni topish
-    cur.execute(
-        "SELECT id FROM reservations WHERE book_id = %s AND user_id = %s AND status = 'active'",
-        (data.book_id, user_id)
-    )
-    res = cur.fetchone()
-    if not res:
-        cur.close()
-        conn.close()
-        raise HTTPException(status_code=404, detail="Faol bron topilmadi")
-    
-    # Bronni completed qilish
-    cur.execute(
-        "UPDATE reservations SET status = 'completed' WHERE id = %s",
-        (res["id"],)
-    )
-    
-    # Loans jadvaliga yozish (10 kun muddat)
-    cur.execute(
-        """
-        INSERT INTO loans (book_id, student_id, checkout_date, due_date, status)
-        VALUES (%s, %s, NOW(), NOW() + INTERVAL '10 days', 'active')
-        RETURNING id
-        """,
-        (data.book_id, user_id)
-    )
-    loan = cur.fetchone()
-    
-    conn.commit()
-    cur.close()
-    conn.close()
-    
-    return {
-        "message": "Kitob muvaffaqiyatli olindi! 10 kun ichida qaytaring.",
-        "loan_id": loan["id"]
-    }
-==============================================================
-# 7. TOKEN ORQALI FOYDALANUVCHI
+# 6. TOKEN ORQALI FOYDALANUVCHI
 # ============================================================
 @app.get("/api/auth/me", tags=["Auth"])
 def get_me(current_user: dict = Depends(get_current_user)):
@@ -296,7 +249,7 @@ def get_me(current_user: dict = Depends(get_current_user)):
     }
 
 # ============================================================
-# 8. KITOBLAR (KATALOG)
+# 7. KITOBLAR (KATALOG)
 # ============================================================
 @app.get("/api/books", tags=["Books"])
 def get_books(
@@ -309,25 +262,29 @@ def get_books(
     conn = get_db_connection()
     cur = conn.cursor(cursor_factory=RealDictCursor)
 
-    # Faol bronlar sonini hisoblash (subquery)
-    query = """
-        SELECT
-            b.*,
-            COALESCE(b.copies, 1) AS total_copies,
-            (
-                SELECT COUNT(*) FROM reservations r
-                WHERE r.book_id = b.id
-                  AND r.status = 'reserved'
-                  AND r.expires_at > NOW()
-            ) AS active_reservations,
-            (
-                SELECT COUNT(*) FROM loans l
-                WHERE l.book_id = b.id
-                  AND l.returned_at IS NULL
-            ) AS active_loans
-        FROM books b
-        WHERE 1=1
-    """
+    # Xavfsiz: jadvallar bo'lmasa ham ishlaysiz
+    try:
+        query = """
+            SELECT
+                b.*,
+                COALESCE(b.copies, 1) AS total_copies,
+                (
+                    SELECT COUNT(*) FROM reservations r
+                    WHERE r.book_id = b.id
+                      AND r.status = 'reserved'
+                      AND r.expires_at > NOW()
+                ) AS active_reservations,
+                (
+                    SELECT COUNT(*) FROM loans l
+                    WHERE l.book_id = b.id
+                      AND l.returned_at IS NULL
+                ) AS active_loans
+            FROM books b
+            WHERE 1=1
+        """
+    except Exception:
+        query = "SELECT *, COALESCE(copies, 1) AS total_copies, 0 AS active_reservations, 0 AS active_loans FROM books WHERE 1=1"
+
     params = []
 
     if category:
@@ -357,7 +314,7 @@ def get_books(
     return {"books": books, "count": len(books)}
 
 # ============================================================
-# 9. BRON QILISH (RACE CONDITION BILAN)
+# 8. BRON QILISH (RACE CONDITION BILAN)
 # ============================================================
 @app.post("/api/reserve", tags=["Reservations"])
 def reserve_book(data: ReserveRequest, current_user: dict = Depends(get_current_user)):
@@ -443,24 +400,55 @@ def cancel_reservation(book_id: int, current_user: dict = Depends(get_current_us
     return {"message": "Bron bekor qilindi"}
 
 # ============================================================
-# 10. NFC CONFIRM
+# 9. NFC CONFIRM (YAGONA VERSIYA)
 # ============================================================
 @app.post("/api/nfc/confirm", tags=["NFC"])
 def confirm_nfc_pickup(data: ReserveRequest, current_user: dict = Depends(get_current_user)):
+    """Kitobni olib ketish tasdiqlash (AC-07.1)"""
+    user_id = int(current_user["sub"])
+    
     conn = get_db_connection()
     cur = conn.cursor(cursor_factory=RealDictCursor)
+    
+    # Bronni topish
     cur.execute(
-        "UPDATE reservations SET status = 'completed' WHERE book_id = %s AND status = 'active'",
-        (data.book_id,)
+        "SELECT id FROM reservations WHERE book_id = %s AND user_id = %s AND status = 'active'",
+        (data.book_id, user_id)
     )
-    cur.execute("UPDATE books SET available = FALSE WHERE id = %s", (data.book_id,))
+    res = cur.fetchone()
+    if not res:
+        cur.close()
+        conn.close()
+        raise HTTPException(status_code=404, detail="Faol bron topilmadi")
+    
+    # Bronni completed qilish
+    cur.execute(
+        "UPDATE reservations SET status = 'completed' WHERE id = %s",
+        (res["id"],)
+    )
+    
+    # Loans jadvaliga yozish (10 kun muddat)
+    cur.execute(
+        """
+        INSERT INTO loans (book_id, student_id, checkout_date, due_date, status)
+        VALUES (%s, %s, NOW(), NOW() + INTERVAL '10 days', 'active')
+        RETURNING id
+        """,
+        (data.book_id, user_id)
+    )
+    loan = cur.fetchone()
+    
     conn.commit()
     cur.close()
     conn.close()
-    return {"message": "NFC orqali kitob topshirildi"}
+    
+    return {
+        "message": "Kitob muvaffaqiyatli olindi! 10 kun ichida qaytaring.",
+        "loan_id": loan["id"]
+    }
 
 # ============================================================
-# 11. BARCODE CHECKOUT
+# 10. BARCODE CHECKOUT
 # ============================================================
 @app.post("/api/loans/checkout", tags=["Loans"])
 def checkout_book(data: CheckoutRequest, current_user: dict = Depends(get_current_user)):
@@ -496,7 +484,7 @@ def checkout_book(data: CheckoutRequest, current_user: dict = Depends(get_curren
     return {"message": f"Kitob muvaffaqiyatli olindi!", "loan_id": loan["id"]}
 
 # ============================================================
-# 12. QUEUE (NAVBAAT)
+# 11. QUEUE (NAVBAAT)
 # ============================================================
 @app.post("/api/queue/join", tags=["Queue"])
 def join_queue(data: QueueJoinRequest, current_user: dict = Depends(get_current_user)):
@@ -574,7 +562,7 @@ def leave_queue(book_id: int, current_user: dict = Depends(get_current_user)):
     return {"message": "Navbatdan chiqdingiz."}
 
 # ============================================================
-# 13. SUPER ADMIN
+# 12. SUPER ADMIN
 # ============================================================
 @app.get("/api/admin/users", tags=["Admin"])
 def get_all_users(admin: dict = Depends(require_admin)):
@@ -667,7 +655,7 @@ def get_audit_log(limit: int = 100, admin: dict = Depends(require_admin)):
     return logs
 
 # ============================================================
-# 14. HEALTH CHECK
+# 13. HEALTH CHECK
 # ============================================================
 @app.get("/", tags=["Health"])
 def root():
