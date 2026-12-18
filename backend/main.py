@@ -117,9 +117,9 @@ class BookCreateRequest(BaseModel):
 class ReserveRequest(BaseModel):
     book_id: int
 
+# ✅ TO'G'RI (faqat nfc_uid kerak):
 class NFCLoginRequest(BaseModel):
-    uid: str
-    nfc_uid: str = ""
+    nfc_uid: str
 
 class QueueJoinRequest(BaseModel):
     book_id: int
