@@ -1424,13 +1424,46 @@ window.submitBarcodeCheckout = async function (code) {
 const clean = (code || "").trim();
 const box = document.getElementById("kb-scan-status");
 if (!clean) return;
-if (!currentOpts.studentId) { box.innerText = "⚠️ Avval talaba akkauntiga kiring (NFC orqali)."; return; }
+
+// ✅ TOKEN olish (localStorage yoki state'dan)
+let token = localStorage.getItem("kb_token");
+let studentId = currentOpts.studentId;
+try {
+    const u = JSON.parse(localStorage.getItem("kb_user"));
+    if (u && u.id) studentId = u.id;
+} catch (_) {}
+
+if (!token) {
+    box.innerText = "⚠️ Avval tizimga kiring (Login)!";
+    if (typeof openLoginModal === "function") {
+        setTimeout(() => openLoginModal("Kitobni rasmiylashtirish uchun tizimga kiring."), 800);
+    }
+    return;
+}
+if (!studentId) { box.innerText = "⚠️ Talaba ID topilmadi. Qayta login qiling."; return; }
+
 box.innerText = "⏳ Rasmiylashtirilmoqda: " + clean + "...";
 try {
-const res = await fetch(`${API_BASE}/api/loans/checkout`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ barcode: clean, student_id: Number(currentOpts.studentId), mode: currentOpts.mode }) });
-const data = await res.json();
-if (!res.ok) { box.innerText = "❌ " + (data.detail || "Xatolik yuz berdi"); return; }
-box.innerText = "✅ " + data.message;
+    const res = await fetch(`${API_BASE}/api/loans/checkout`, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer " + token   // ✅ MUHIM: TOKEN QO'SHILDI!
+        },
+        body: JSON.stringify({ barcode: clean, student_id: Number(studentId), mode: currentOpts.mode })
+    });
+    const data = await res.json();
+    if (res.status === 401) {
+        box.innerText = "⏰ Token eskirgan — qayta kiring!";
+        localStorage.removeItem("kb_token");
+        localStorage.removeItem("kb_user");
+        setTimeout(() => { if (typeof openLoginModal === "function") openLoginModal("Token eskirdi. Qaytadan kiring."); }, 800);
+        return;
+    }
+    if (!res.ok) { box.innerText = "❌ " + (data.detail || "Xatolik yuz berdi"); return; }
+    box.innerText = "✅ " + data.message;
+    // ✅ Muvaffaqiyatdan keyin katalogni yangilash
+    if (typeof loadBooks === "function") setTimeout(loadBooks, 1000);
 } catch (e) { box.innerText = "❌ Tarmoq xatosi: " + e.message; }
 };
 })();
