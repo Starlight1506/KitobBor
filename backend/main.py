@@ -665,3 +665,48 @@ def root():
 @app.get("/api/health", tags=["Health"])
 def health_check():
     return {"status": "healthy", "timestamp": datetime.now(timezone.utc).isoformat()}
+# ============================================================
+# NFC ORQALI LOGIN
+# ============================================================
+@app.post("/api/nfc/login", tags=["NFC"])
+def nfc_login(data: NFCLoginRequest):
+    """NFC UID orqali avtomatik login"""
+    conn = get_db_connection()
+    cur = conn.cursor(cursor_factory=RealDictCursor)
+    
+    # NFC UID bo'yicha foydalanuvchini qidirish
+    cur.execute(
+        "SELECT id, username, password, role, full_name, nfc_uid FROM users WHERE nfc_uid = %s",
+        (data.nfc_uid.strip(),)
+    )
+    user = cur.fetchone()
+    
+    if not user:
+        cur.close()
+        conn.close()
+        raise HTTPException(status_code=404, detail="Bu NFC karta tizimda topilmadi")
+    
+    # JWT token yaratish
+    token = create_access_token({
+        "sub": str(user["id"]),
+        "username": user["username"],
+        "role": user["role"],
+        "full_name": user["full_name"],
+        "nfc_uid": user.get("nfc_uid", "")
+    })
+    
+    cur.close()
+    conn.close()
+    
+    return {
+        "message": "NFC orqali muvaffaqiyatli kirdingiz",
+        "access_token": token,
+        "token_type": "bearer",
+        "user": {
+            "id": user["id"],
+            "username": user["username"],
+            "role": user["role"],
+            "full_name": user["full_name"],
+            "nfc_uid": user.get("nfc_uid", "")
+        }
+    }
