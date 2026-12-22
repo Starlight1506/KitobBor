@@ -786,8 +786,13 @@ setServerStatus(true);
 state.books = list.length > 0 ? list.map((b, i) => normalizeBook(b, i)) : structuredClone(DEMO_BOOKS);
 } catch (_) { setServerStatus(false); state.books = structuredClone(DEMO_BOOKS); }
 await loadMyQueue();
-setTimeout(() => { showSkeletons(false); renderCategories(); renderBooks(); renderDailyRecommendation(); updateWidgetsAndBadges(); }, 280);
-}
+setTimeout(() => { 
+    showSkeletons(false); 
+    renderCategories(); 
+    renderBooks(); 
+    if (typeof renderDailyRecommendation === 'function') renderDailyRecommendation(); 
+    updateWidgetsAndBadges(); 
+}, 280);
 function renderSkeletons() {
 document.getElementById("skeleton-grid").innerHTML = Array.from({ length: 6 }).map(() => `
 <div class="bg-white rounded-2xl p-4 shadow-soft border border-slate-100 space-y-3">
