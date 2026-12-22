@@ -222,3 +222,5 @@ __marimo__/
 .env
 venv/
 __pycache__/
+.env
+.env.backup
