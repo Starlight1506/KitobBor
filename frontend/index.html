@@ -943,21 +943,74 @@ ${availabilityHtml}
 }).join("");
 }
 function openBookReader(bookId) {
-const book = state.books.find(b => b.id === bookId);
-if (!book) { showToast("Kitob topilmadi.", "error"); return; }
-if (!state.user) { openLoginModal("Kitobni o'qish uchun tizimga kiring."); return; }
-const role = state.user.role;
-if (!["user", "admin", "super_admin"].includes(role)) { showToast("Sizning rolingiz kitob o'qishga ruxsat bermaydi.", "error"); return; }
-const pdfUrl = book.pdf_url || `/pdfs/${book.isbn || book.id}.pdf`;
-showToast(`"${book.title}" ochilmoqda...`, "info");
-const newTab = window.open(pdfUrl, "_blank");
-if (!newTab || newTab.closed) { showToast("Brauzer yangi tabni blokladi. Pop-up ruxsatini bering.", "error"); }
+    const book = state.books.find(b => b.id === bookId);
+    if (!book) { showToast("Kitob topilmadi.", "error"); return; }
+    if (!state.user) { openLoginModal("Kitobni o'qish uchun tizimga kiring."); return; }
+    const role = state.user.role;
+    if (!["user", "admin", "super_admin"].includes(role)) { showToast("Sizning rolingiz kitob o'qishga ruxsat bermaydi.", "error"); return; }
+    
+    // ✅ Supabase Storage URL
+    const SUPABASE_URL = 'https://jazqfcftmoncisigezeq.supabase.co';
+    const pdfUrl = book.pdf_url || `${SUPABASE_URL}/storage/v1/object/public/book-previews/book_${bookId}.pdf`;
+    
+    // ✅ Modal yaratish
+    const modal = document.createElement('div');
+    modal.id = 'pdf-reader-modal';
+    modal.className = 'fixed inset-0 z-[70] bg-navy/80 backdrop-blur-sm flex items-center justify-center p-4';
+    modal.onclick = (e) => { if (e.target === modal) closePdfReader(); };
+    
+    modal.innerHTML = `
+        <div class="bg-white rounded-3xl w-full max-w-5xl max-h-[90vh] overflow-hidden flex flex-col shadow-2xl border border-gold/30">
+            <!-- Header -->
+            <div class="flex items-center justify-between px-6 py-4 bg-gradient-to-r from-navy to-navy-dark border-b border-gold/30">
+                <div class="flex items-center gap-3 flex-1 min-w-0">
+                    <div class="w-10 h-10 rounded-xl bg-gold/20 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5 text-gold-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+                        </svg>
+                    </div>
+                    <div class="min-w-0">
+                        <h3 class="font-bold text-lg text-white truncate">${escapeHtml(book.title)}</h3>
+                        <p class="text-xs text-slate-300 truncate">${escapeHtml(book.author)}</p>
+                    </div>
+                </div>
+                <button onclick="closePdfReader()" class="p-2 rounded-full hover:bg-white/10 text-white/80 hover:text-white transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- PDF Viewer -->
+            <div class="flex-1 overflow-auto bg-gray-100 p-4">
+                <iframe 
+                    src="${pdfUrl}" 
+                    class="w-full h-[70vh] border-0 rounded-xl shadow-lg bg-white"
+                    type="application/pdf"
+                    title="${escapeHtml(book.title)}"
+                ></iframe>
+            </div>
+            
+            <!-- Footer -->
+            <div class="px-6 py-3 bg-amber-50 border-t border-amber-200 flex items-center justify-between">
+                <p class="text-amber-800 text-sm flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"/>
+                    </svg>
+                    Bu kitobning birinchi 15% sahifasi (preview). To'liq kitobni kutubxonadan olishingiz mumkin.
+                </p>
+                <button onclick="closePdfReader()" class="px-4 py-2 rounded-full bg-navy hover:bg-navy-dark text-white text-xs font-bold transition-colors">Yopish</button>
+            </div>
+        </div>
+    `;
+    
+    document.body.appendChild(modal);
+    showToast(`"${book.title}" ochilmoqda...`, "info");
 }
-function renderDailyRecommendation() {
-const box = document.getElementById("daily-rec-box");
-const book = state.books.find(b => b.is_available && b.rating >= 4.9) || state.books[0];
-if (!book) return;
-box.innerHTML = `<div class="flex gap-3.5 items-start"><div onclick="openBookDetailById(${book.id})" class="cursor-pointer hardcover-book w-[76px] h-[110px] p-1.5 shrink-0"><div class="hardcover-inner-frame h-full rounded p-1 flex flex-col items-center justify-center text-center"><span class="font-serif text-[10px] font-bold text-white leading-tight line-clamp-3">${escapeHtml(book.title)}</span></div></div><div class="flex-1 min-w-0"><h4 onclick="openBookDetailById(${book.id})" class="cursor-pointer font-bold text-sm text-navy hover:text-gold-dark line-clamp-2">${escapeHtml(book.title)}</h4><p class="text-xs text-slate-500 mt-0.5 truncate">${escapeHtml(book.author)}</p><div class="text-xs font-bold text-gold-dark mt-1">★★★★★ ${book.rating.toFixed(1)}</div><button type="button" onclick="openBookDetailById(${book.id})" class="mt-3 w-full py-2 rounded-full bg-navy/5 hover:bg-navy hover:text-white text-navy text-xs font-bold transition-colors">Batafsil ko'rish</button></div></div>`;
+
+function closePdfReader() {
+    const modal = document.getElementById('pdf-reader-modal');
+    if (modal) modal.remove();
 }
 function openBookDetailById(bookId) {
 const book = state.books.find(b => b.id === bookId);
