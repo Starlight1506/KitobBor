@@ -259,61 +259,66 @@ def get_books(
     category: str = None,
     search: str = None
 ):
-    """Kitoblar ro'yxati + bron holati (availability)"""
+    """Kitoblar ro'yxati — xavfsiz versiya (jadval yo'q bo'lsa ham ishlaydi)"""
     conn = get_db_connection()
     cur = conn.cursor(cursor_factory=RealDictCursor)
 
-    # Xavfsiz: jadvallar bo'lmasa ham ishlaysiz
-    try:
-        query = """
-            SELECT
-                b.*,
-                COALESCE(b.copies, 1) AS total_copies,
-                (
-                    SELECT COUNT(*) FROM reservations r
-                    WHERE r.book_id = b.id
-                      AND r.status = 'reserved'
-                      AND r.expires_at > NOW()
-                ) AS active_reservations,
-                (
-                    SELECT COUNT(*) FROM loans l
-                    WHERE l.book_id = b.id
-                      AND l.returned_at IS NULL
-                ) AS active_loans
-            FROM books b
-            WHERE 1=1
-        """
-    except Exception:
-        query = "SELECT *, COALESCE(copies, 1) AS total_copies, 0 AS active_reservations, 0 AS active_loans FROM books WHERE 1=1"
-
+    where = "WHERE 1=1"
     params = []
-
     if category:
-        query += " AND b.category = %s"
+        where += " AND b.category = %s"
         params.append(category)
-
     if search:
-        query += " AND (b.title ILIKE %s OR b.author ILIKE %s)"
+        where += " AND (b.title ILIKE %s OR b.author ILIKE %s)"
         params.extend([f"%{search}%", f"%{search}%"])
 
-    query += " ORDER BY b.id LIMIT %s OFFSET %s"
-    params.extend([limit, offset])
-
-    cur.execute(query, params)
+    # Asosiy so'rov — faqat books jadvalidan
+    base_sql = f"""
+        SELECT b.*, COALESCE(b.copies, 1) AS total_copies
+        FROM books b {where}
+        ORDER BY b.id LIMIT %s OFFSET %s
+    """
+    cur.execute(base_sql, params + [limit, offset])
     books = cur.fetchall()
+
+    # Faol bronlar — alohida so'rov (xato bo'lsa 0 qoladi)
+    res_map = {}
+    try:
+        cur.execute("""
+            SELECT book_id, COUNT(*) as cnt FROM reservations
+            WHERE status = 'active' AND expires_at > NOW()
+            GROUP BY book_id
+        """)
+        res_map = {r["book_id"]: r["cnt"] for r in cur.fetchall()}
+    except Exception:
+        conn.rollback()
+
+    # Faol olishlar — alohida so'rov
+    loan_map = {}
+    try:
+        cur.execute("""
+            SELECT book_id, COUNT(*) as cnt FROM loans
+            WHERE returned_at IS NULL
+            GROUP BY book_id
+        """)
+        loan_map = {r["book_id"]: r["cnt"] for r in cur.fetchall()}
+    except Exception:
+        conn.rollback()
 
     # available hisoblash
     for b in books:
         total = b.get("total_copies") or 1
-        reserved = b.get("active_reservations") or 0
-        loaned = b.get("active_loans") or 0
+        reserved = res_map.get(b["id"], 0)
+        loaned = loan_map.get(b["id"], 0)
+        b["active_reservations"] = reserved
+        b["active_loans"] = loaned
         b["available_copies"] = max(0, total - reserved - loaned)
         b["is_available"] = b["available_copies"] > 0
+        b["available"] = b["is_available"]  # Frontend uchun
 
     cur.close()
     conn.close()
     return {"books": books, "count": len(books)}
-
 # ============================================================
 # 8. BRON QILISH (RACE CONDITION BILAN)
 # ============================================================
