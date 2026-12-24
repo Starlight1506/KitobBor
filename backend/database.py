@@ -7,14 +7,11 @@ load_dotenv()
 
 def get_db_connection():
     db_url = os.getenv("DATABASE_URL")
-    if db_url:
-        return psycopg2.connect(db_url, cursor_factory=RealDictCursor)
+    if not db_url:
+        raise RuntimeError("DATABASE_URL o'rnatilmagan! Render Environment'da tekshiring.")
     
-    return psycopg2.connect(
-        dbname=os.getenv("DB_NAME", "kitobbor"),
-        user=os.getenv("DB_USER", "postgres"),
-        password=os.getenv("DB_PASSWORD"),
-        host=os.getenv("DB_HOST", "localhost"),
-        port=os.getenv("DB_PORT", "5433"),
-        cursor_factory=RealDictCursor
-    )
+    # Render'da postgresql:// ni postgresql:// ga o'zgartirish (ba'zan kerak)
+    if db_url.startswith("postgres://"):
+        db_url = db_url.replace("postgres://", "postgresql://", 1)
+    
+    return psycopg2.connect(db_url, cursor_factory=RealDictCursor)
