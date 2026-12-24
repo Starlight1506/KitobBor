@@ -56,17 +56,16 @@ async def lifespan(app: FastAPI):
 # ============================================================
 app = FastAPI(title="KitobBor API", version="2.0", lifespan=lifespan)
 
-ALLOWED_ORIGINS = os.getenv(
-    "ALLOWED_ORIGINS",
-    "https://kitobbor.vercel.app,http://localhost:5500,http://127.0.0.1:5500"
-).split(",")
-
+# ============================================================
+# CORS — barcha vercel subdomain + localhost ga ruxsat
+# ============================================================
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=ALLOWED_ORIGINS,
+    allow_origin_regex=r"https://.*\.vercel\.app|http://localhost:\d+|http://127\.0\.0\.1:\d+",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
+    expose_headers=["*"],
 )
 
 # ============================================================
