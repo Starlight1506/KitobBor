@@ -793,6 +793,7 @@ setTimeout(() => {
     if (typeof renderDailyRecommendation === 'function') renderDailyRecommendation(); 
     updateWidgetsAndBadges(); 
 }, 280);
+}
 function renderSkeletons() {
 document.getElementById("skeleton-grid").innerHTML = Array.from({ length: 6 }).map(() => `
 <div class="bg-white rounded-2xl p-4 shadow-soft border border-slate-100 space-y-3">
@@ -947,76 +948,15 @@ ${availabilityHtml}
 <div class="mt-auto">${actionBtn}${readBtn}</div></article>`;
 }).join("");
 }
-function openBookReader(bookId) {
-    const book = state.books.find(b => b.id === bookId);
-    if (!book) { showToast("Kitob topilmadi.", "error"); return; }
-    if (!state.user) { openLoginModal("Kitobni o'qish uchun tizimga kiring."); return; }
-    const role = state.user.role;
-    if (!["user", "admin", "super_admin"].includes(role)) { showToast("Sizning rolingiz kitob o'qishga ruxsat bermaydi.", "error"); return; }
-    
-    // ✅ Supabase Storage URL
-    const SUPABASE_URL = 'https://jazqfcftmoncisigezeq.supabase.co';
-    const pdfUrl = book.pdf_url || `${SUPABASE_URL}/storage/v1/object/public/book-previews/book_${bookId}.pdf`;
-    
-    // ✅ Modal yaratish
-    const modal = document.createElement('div');
-    modal.id = 'pdf-reader-modal';
-    modal.className = 'fixed inset-0 z-[70] bg-navy/80 backdrop-blur-sm flex items-center justify-center p-4';
-    modal.onclick = (e) => { if (e.target === modal) closePdfReader(); };
-    
-    modal.innerHTML = `
-        <div class="bg-white rounded-3xl w-full max-w-5xl max-h-[90vh] overflow-hidden flex flex-col shadow-2xl border border-gold/30">
-            <!-- Header -->
-            <div class="flex items-center justify-between px-6 py-4 bg-gradient-to-r from-navy to-navy-dark border-b border-gold/30">
-                <div class="flex items-center gap-3 flex-1 min-w-0">
-                    <div class="w-10 h-10 rounded-xl bg-gold/20 flex items-center justify-center shrink-0">
-                        <svg class="w-5 h-5 text-gold-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
-                        </svg>
-                    </div>
-                    <div class="min-w-0">
-                        <h3 class="font-bold text-lg text-white truncate">${escapeHtml(book.title)}</h3>
-                        <p class="text-xs text-slate-300 truncate">${escapeHtml(book.author)}</p>
-                    </div>
-                </div>
-                <button onclick="closePdfReader()" class="p-2 rounded-full hover:bg-white/10 text-white/80 hover:text-white transition-colors">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                </button>
-            </div>
-            
-            <!-- PDF Viewer -->
-            <div class="flex-1 overflow-auto bg-gray-100 p-4">
-                <iframe 
-                    src="${pdfUrl}" 
-                    class="w-full h-[70vh] border-0 rounded-xl shadow-lg bg-white"
-                    type="application/pdf"
-                    title="${escapeHtml(book.title)}"
-                ></iframe>
-            </div>
-            
-            <!-- Footer -->
-            <div class="px-6 py-3 bg-amber-50 border-t border-amber-200 flex items-center justify-between">
-                <p class="text-amber-800 text-sm flex items-center gap-2">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"/>
-                    </svg>
-                    Bu kitobning birinchi 15% sahifasi (preview). To'liq kitobni kutubxonadan olishingiz mumkin.
-                </p>
-                <button onclick="closePdfReader()" class="px-4 py-2 rounded-full bg-navy hover:bg-navy-dark text-white text-xs font-bold transition-colors">Yopish</button>
-            </div>
-        </div>
-    `;
-    
-    document.body.appendChild(modal);
-    showToast(`"${book.title}" ochilmoqda...`, "info");
+
+function renderDailyRecommendation() {
+const box = document.getElementById("daily-rec-box");
+if (!box) return;
+const book = state.books.find(b => b.is_available && b.rating >= 4.9) || state.books[0];
+if (!book) return;
+box.innerHTML = `<div class="flex gap-3.5 items-start"><div onclick="openBookDetailById(${book.id})" class="cursor-pointer hardcover-book w-[76px] h-[110px] p-1.5 shrink-0"><div class="hardcover-inner-frame h-full rounded p-1 flex flex-col items-center justify-center text-center"><span class="font-serif text-[10px] font-bold text-white leading-tight line-clamp-3">${escapeHtml(book.title)}</span></div></div><div class="flex-1 min-w-0"><h4 onclick="openBookDetailById(${book.id})" class="cursor-pointer font-bold text-sm text-navy hover:text-gold-dark line-clamp-2">${escapeHtml(book.title)}</h4><p class="text-xs text-slate-500 mt-0.5 truncate">${escapeHtml(book.author)}</p><div class="text-xs font-bold text-gold-dark mt-1">★★★★★ ${book.rating.toFixed(1)}</div><button type="button" onclick="openBookDetailById(${book.id})" class="mt-3 w-full py-2 rounded-full bg-navy/5 hover:bg-navy hover:text-white text-navy text-xs font-bold transition-colors">Batafsil korish</button></div></div>`;
 }
 
-function closePdfReader() {
-    const modal = document.getElementById('pdf-reader-modal');
-    if (modal) modal.remove();
-}
 function openBookDetailById(bookId) {
 const book = state.books.find(b => b.id === bookId);
 if (!book) return;
@@ -1353,6 +1293,59 @@ el.innerHTML = `${cfg.icon}<span class="text-xs sm:text-sm font-medium flex-1 le
 container.appendChild(el);
 setTimeout(() => { el.classList.replace("toast-in", "toast-out"); setTimeout(() => el.remove(), 250); }, 4200);
 }
+function openBookReader(bookId) {
+    const book = state.books.find(b => b.id === bookId);
+    if (!book) { showToast("Kitob topilmadi.", "error"); return; }
+    if (!state.user) { openLoginModal("Kitobni oqish uchun tizimga kiring."); return; }
+    const SUPABASE_URL = "https://jazqfcftmoncisigezeq.supabase.co";
+    const pdfUrl = book.pdf_url || (SUPABASE_URL + "/storage/v1/object/public/book-previews/book_" + bookId + ".pdf");
+    const modal = document.createElement("div");
+    modal.id = "pdf-reader-modal";
+    modal.style.cssText = "position:fixed;inset:0;z-index:70;background:rgba(22,48,75,0.8);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:16px;";
+    const container = document.createElement("div");
+    container.style.cssText = "background:white;border-radius:24px;width:100%;max-width:64rem;max-height:90vh;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 25px 50px rgba(0,0,0,0.25);";
+    const header = document.createElement("div");
+    header.style.cssText = "display:flex;align-items:center;justify-content:space-between;padding:16px 24px;background:linear-gradient(to right,#16304b,#0f2236);";
+    const titleEl = document.createElement("h3");
+    titleEl.textContent = book.title;
+    titleEl.style.cssText = "font-weight:700;font-size:1.125rem;color:white;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:0;";
+    const authorEl = document.createElement("p");
+    authorEl.textContent = book.author;
+    authorEl.style.cssText = "font-size:0.75rem;color:#cbd5e1;margin:4px 0 0 0;";
+    header.appendChild(titleEl);
+    header.appendChild(authorEl);
+    const closeBtn = document.createElement("button");
+    closeBtn.textContent = "x";
+    closeBtn.onclick = closePdfReader;
+    closeBtn.style.cssText = "padding:8px;border-radius:9999px;background:transparent;border:none;color:white;font-size:1.5rem;cursor:pointer;";
+    header.appendChild(closeBtn);
+    const viewer = document.createElement("div");
+    viewer.style.cssText = "flex:1;overflow:auto;background:#f3f4f6;padding:16px;";
+    const iframe = document.createElement("iframe");
+    iframe.src = pdfUrl;
+    iframe.type = "application/pdf";
+    iframe.style.cssText = "width:100%;height:70vh;border:0;border-radius:12px;background:white;";
+    viewer.appendChild(iframe);
+    const footer = document.createElement("div");
+    footer.style.cssText = "padding:12px 24px;background:#fffbeb;border-top:1px solid #fde68a;";
+    const footerText = document.createElement("p");
+    footerText.textContent = "Bu kitobning birinchi 15% sahifasi (preview). Barcha kitobni kutubxonadan oling.";
+    footerText.style.cssText = "color:#92400e;font-size:0.875rem;margin:0;";
+    footer.appendChild(footerText);
+    container.appendChild(header);
+    container.appendChild(viewer);
+    container.appendChild(footer);
+    modal.appendChild(container);
+    modal.onclick = function(e) { if (e.target === modal) closePdfReader(); };
+    document.body.appendChild(modal);
+    showToast(book.title + " ochilmoqda...", "info");
+}
+
+function closePdfReader() {
+    const m = document.getElementById("pdf-reader-modal");
+    if (m) m.remove();
+}
+
 function escapeHtml(str) { return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;"); }
 document.addEventListener("keydown", (e) => {
 if (e.key === "Escape") {
@@ -1426,14 +1419,14 @@ if (res.ok) state.myQueue = await res.json();
 }
 </script>
 <!-- ==================== BARCODE SCANNER ==================== -->
-<button id="kb-fab-scanner" onclick="openBarcodeModal({ mode: 'student', studentId: localStorage.getItem('student_id') || 1 })" style="position:fixed;bottom:24px;right:24px;z-index:9990;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;border:1px solid #a8863d;background:#0f172a;color:#fff;font-family:sans-serif;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 10px 25px rgba(15,23,42,0.35);transition:transform .15s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+<button id="kb-fab-scanner" onclick="openBarcodeModal({ mode: 'student', studentId: localStorage.getItem('student_id') || 1 })" style="position:fixed;bottom:24px;right:24px;z-index:9990;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;border:1px solid #a8863d;background:#0f172a;color:#fff;font-family:sans-serif;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 10px 25px rgba(15,23,42,0.35);">
 <span style="font-size:18px;">📷</span><span>Skaner</span>
 </button>
 <div id="kb-barcode-modal" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(2,6,23,0.85);align-items:center;justify-content:center;padding:16px;font-family:sans-serif;">
 <div style="width:100%;max-width:440px;background:#0f172a;color:#f8fafc;border:1px solid #334155;border-radius:14px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,0.5);">
 <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
 <h3 id="kb-modal-title" style="margin:0;font-size:17px;">📷 Kitob shtrix-kodini skanerlang</h3>
-<button onclick="closeBarcodeModal()" style="background:#334155;color:#fff;border:none;border-radius:6px;padding:6px 10px;cursor:pointer;">✕</button>
+<button onclick="closeBarcodeModal()" style="background:#334155;color:#fff;border:none;border-radius:6px;padding:6px 10px;cursor:pointer;">X</button>
 </div>
 <div id="kb-barcode-reader" style="width:100%;border-radius:10px;overflow:hidden;background:#000;"></div>
 <div style="margin-top:12px;display:flex;gap:8px;">
@@ -1444,87 +1437,102 @@ if (res.ok) state.myQueue = await res.json();
 </div>
 </div>
 <script>
-(() => {
-const API_BASE = (window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost")
-? "http://127.0.0.1:8000"
-: "https://kitobbor.onrender.com";
-let kbScanner = null, currentOpts = { mode: "student", studentId: null }, lastCode = "", lastTime = 0;
+var kbScanner = null;
+var currentOpts = { mode: "student", studentId: null };
+var lastCode = "";
+var lastTime = 0;
+
 function playBeep() {
-const ctx = new (window.AudioContext || window.webkitAudioContext)();
-const osc = ctx.createOscillator();
-osc.type = "sine"; osc.frequency.setValueAtTime(1000, ctx.currentTime);
-osc.connect(ctx.destination); osc.start(); osc.stop(ctx.currentTime + 0.12);
+    try {
+        var ctx = new (window.AudioContext || window.webkitAudioContext)();
+        var osc = ctx.createOscillator();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(1000, ctx.currentTime);
+        osc.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.12);
+    } catch(e) {}
 }
-window.openBarcodeModal = async function (opts = {}) {
-currentOpts = { mode: opts.mode || "student", studentId: opts.studentId || null };
-document.getElementById("kb-modal-title").innerText = currentOpts.mode === "admin" ? "📷 Kutubxonachi Skaneri" : "📷 Kitobni rasmiylashtirish";
-document.getElementById("kb-barcode-modal").style.display = "flex";
-document.getElementById("kb-scan-status").innerText = "📷 Kamera ishga tushmoqda...";
-if (!kbScanner) {
-kbScanner = new Html5Qrcode("kb-barcode-reader", { formatsToSupport: [Html5QrcodeSupportedFormats.EAN_13, Html5QrcodeSupportedFormats.EAN_8, Html5QrcodeSupportedFormats.CODE_128, Html5QrcodeSupportedFormats.QR_CODE] });
-}
-try {
-await kbScanner.start({ facingMode: "environment" }, { fps: 12, qrbox: { width: 280, height: 120 }, aspectRatio: 1.5 }, (code) => {
-const now = Date.now();
-if (code === lastCode && now - lastTime < 2500) return;
-lastCode = code; lastTime = now; playBeep();
-document.getElementById("kb-manual-code").value = code;
-submitBarcodeCheckout(code);
-});
-document.getElementById("kb-scan-status").innerText = "Shtrix-kodni ramkaga tuting...";
-} catch (e) { document.getElementById("kb-scan-status").innerText = "❌ Kamera xatosi: " + e; }
-};
-window.closeBarcodeModal = async function () {
-if (kbScanner && kbScanner.isScanning) await kbScanner.stop();
-document.getElementById("kb-barcode-modal").style.display = "none";
-};
-window.submitBarcodeCheckout = async function (code) {
-const clean = (code || "").trim();
-const box = document.getElementById("kb-scan-status");
-if (!clean) return;
 
-// ✅ TOKEN olish (localStorage yoki state'dan)
-let token = localStorage.getItem("kb_token");
-let studentId = currentOpts.studentId;
-try {
-    const u = JSON.parse(localStorage.getItem("kb_user"));
-    if (u && u.id) studentId = u.id;
-} catch (_) {}
-
-if (!token) {
-    box.innerText = "⚠️ Avval tizimga kiring (Login)!";
-    if (typeof openLoginModal === "function") {
-        setTimeout(() => openLoginModal("Kitobni rasmiylashtirish uchun tizimga kiring."), 800);
+window.openBarcodeModal = async function(opts) {
+    opts = opts || {};
+    currentOpts.mode = opts.mode || "student";
+    currentOpts.studentId = opts.studentId || null;
+    document.getElementById("kb-modal-title").innerText = currentOpts.mode === "admin" ? "📷 Kutubxonachi Skaneri" : "📷 Kitobni rasmiylashtirish";
+    document.getElementById("kb-barcode-modal").style.display = "flex";
+    document.getElementById("kb-scan-status").innerText = "📷 Kamera ishga tushmoqda...";
+    if (!kbScanner) {
+        kbScanner = new Html5Qrcode("kb-barcode-reader", { formatsToSupport: [Html5QrcodeSupportedFormats.EAN_13, Html5QrcodeSupportedFormats.EAN_8, Html5QrcodeSupportedFormats.CODE_128, Html5QrcodeSupportedFormats.QR_CODE] });
     }
-    return;
-}
-if (!studentId) { box.innerText = "⚠️ Talaba ID topilmadi. Qayta login qiling."; return; }
+    try {
+        await kbScanner.start(
+            { facingMode: "environment" },
+            { fps: 12, qrbox: { width: 280, height: 120 }, aspectRatio: 1.5 },
+            function(code) {
+                var now = Date.now();
+                if (code === lastCode && now - lastTime < 2500) return;
+                lastCode = code;
+                lastTime = now;
+                playBeep();
+                document.getElementById("kb-manual-code").value = code;
+                submitBarcodeCheckout(code);
+            }
+        );
+        document.getElementById("kb-scan-status").innerText = "Shtrix-kodni ramkaga tuting...";
+    } catch (e) {
+        document.getElementById("kb-scan-status").innerText = "❌ Kamera xatosi: " + e;
+    }
+};
 
-box.innerText = "⏳ Rasmiylashtirilmoqda: " + clean + "...";
-try {
-    const res = await fetch(`${API_BASE}/api/loans/checkout`, {
-        method: "POST",
-        headers: {
-            "Content-Type": "application/json",
-            "Authorization": "Bearer " + token   // ✅ MUHIM: TOKEN QO'SHILDI!
-        },
-        body: JSON.stringify({ barcode: clean, student_id: Number(studentId), mode: currentOpts.mode })
-    });
-    const data = await res.json();
-    if (res.status === 401) {
-        box.innerText = "⏰ Token eskirgan — qayta kiring!";
-        localStorage.removeItem("kb_token");
-        localStorage.removeItem("kb_user");
-        setTimeout(() => { if (typeof openLoginModal === "function") openLoginModal("Token eskirdi. Qaytadan kiring."); }, 800);
+window.closeBarcodeModal = async function() {
+    if (kbScanner && kbScanner.isScanning) {
+        try { await kbScanner.stop(); } catch(e) {}
+    }
+    document.getElementById("kb-barcode-modal").style.display = "none";
+};
+
+window.submitBarcodeCheckout = async function(code) {
+    var clean = (code || "").trim();
+    var box = document.getElementById("kb-scan-status");
+    if (!clean) return;
+    var token = localStorage.getItem("kb_token");
+    var studentId = currentOpts.studentId;
+    try {
+        var u = JSON.parse(localStorage.getItem("kb_user"));
+        if (u && u.id) studentId = u.id;
+    } catch(e) {}
+    if (!token) {
+        box.innerText = "⚠️ Avval tizimga kiring (Login)!";
+        if (typeof openLoginModal === "function") {
+            setTimeout(function() { openLoginModal("Kitobni rasmiylashtirish uchun tizimga kiring."); }, 800);
+        }
         return;
     }
-    if (!res.ok) { box.innerText = "❌ " + (data.detail || "Xatolik yuz berdi"); return; }
-    box.innerText = "✅ " + data.message;
-    // ✅ Muvaffaqiyatdan keyin katalogni yangilash
-    if (typeof loadBooks === "function") setTimeout(loadBooks, 1000);
-} catch (e) { box.innerText = "❌ Tarmoq xatosi: " + e.message; }
+    if (!studentId) { box.innerText = "⚠️ Talaba ID topilmadi. Qayta login qiling."; return; }
+    box.innerText = "⏳ Rasmiylashtirilmoqda: " + clean + "...";
+    try {
+        var API_BASE = (window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost") ? "http://127.0.0.1:8000" : "https://kitobbor.onrender.com";
+        var res = await fetch(API_BASE + "/api/loans/checkout", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "Authorization": "Bearer " + token
+            },
+            body: JSON.stringify({ barcode: clean, student_id: Number(studentId), mode: currentOpts.mode })
+        });
+        var data = await res.json();
+        if (res.status === 401) {
+            box.innerText = "⏰ Token eskirgan — qayta kiring!";
+            localStorage.removeItem("kb_token");
+            localStorage.removeItem("kb_user");
+            setTimeout(function() { if (typeof openLoginModal === "function") openLoginModal("Token eskirdi. Qaytadan kiring."); }, 800);
+            return;
+        }
+        if (!res.ok) { box.innerText = "❌ " + (data.detail || "Xatolik yuz berdi"); return; }
+        box.innerText = "✅ " + data.message;
+        if (typeof loadBooks === "function") setTimeout(loadBooks, 1000);
+    } catch (e) { box.innerText = "❌ Tarmoq xatosi: " + e.message; }
 };
-})();
 </script>
 <script src="app.js"></script>
 </body>
