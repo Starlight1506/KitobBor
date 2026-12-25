@@ -8,10 +8,11 @@ from datetime import datetime, timedelta, timezone
 from contextlib import asynccontextmanager
 import asyncio
 import os
+import json
+import urllib.request
 import re
 import logging
 from typing import Optional
-import httpx
 
 from backend.database import get_db_connection
 from backend.security import (
@@ -680,16 +681,17 @@ def return_loan(loan_id: int, current_user: dict = Depends(get_current_user)):
 # ============================================================
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 
-async def send_telegram_message(chat_id: str, text: str) -> bool:
-    """Telegram bot orqali xabar yuborish"""
+def send_telegram_message(chat_id: str, text: str) -> bool:
+    """Telegram bot orqali xabar yuborish (urllib - dependency yo'q)"""
     if not TELEGRAM_BOT_TOKEN:
         logger.warning("TELEGRAM_BOT_TOKEN o'rnatilmagan")
         return False
     try:
         url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-        async with httpx.AsyncClient() as client:
-            res = await client.post(url, json={"chat_id": chat_id, "text": text, "parse_mode": "HTML"}, timeout=10)
-        return res.status_code == 200
+        payload = json.dumps({"chat_id": chat_id, "text": text, "parse_mode": "HTML"}).encode("utf-8")
+        req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            return resp.status == 200
     except Exception as e:
         logger.error(f"Telegram xatosi: {e}")
         return False
@@ -710,7 +712,7 @@ def bind_telegram(data: dict, current_user: dict = Depends(get_current_user)):
     return {"message": "Telegram ulandi!", "chat_id": chat_id}
 
 @app.get("/api/profile/telegram/test", tags=["Profile"])
-async def test_telegram(current_user: dict = Depends(get_current_user)):
+def test_telegram(current_user: dict = Depends(get_current_user)):
     """Telegram ulanishini test qilish"""
     user_id = int(current_user["sub"])
     conn = get_db_connection()
@@ -721,7 +723,7 @@ async def test_telegram(current_user: dict = Depends(get_current_user)):
     conn.close()
     if not row or not row["telegram_chat_id"]:
         raise HTTPException(400, "Avval Telegram chat_id ni bog'lang")
-    success = await send_telegram_message(
+    success = send_telegram_message(
         row["telegram_chat_id"],
         "✅ <b>KitobBor</b> tizimiga muvaffaqiyatli ulandingiz!"
     )
