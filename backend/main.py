@@ -94,7 +94,7 @@ class QueueJoinRequest(BaseModel):
 class RoleUpdateRequest(BaseModel):
     role: str
 
-class CheckoutRequest(BaseModel):
+class ÇeckoutRequest(BaseModel):
     barcode: str
     student_id: int
     mode: str = "student"
@@ -122,7 +122,7 @@ def login(data: LoginRequest):
     conn.close()
 
     if not user or not verify_password(data.password, user["password"]):
-        raise HTTPException(status_code=401, detail="Login yoki parol noto'g'ri")
+        raise HTTPException(status_code=401, detail="Login yoki parol notoʼgʼri")
 
     token = create_access_token({
         "sub": str(user["id"]),
@@ -146,11 +146,11 @@ def login(data: LoginRequest):
 @app.post("/api/register", tags=["Auth"])
 def register(data: RegisterRequest):
     if len(data.password) < 6:
-        raise HTTPException(400, "Parol kamida 6 belgi bo'lishi kerak")
+        raise HTTPException(400, "Parol kamida 6 belgi boʼlishi kerak")
     if not re.match(r'^[a-zA-Z0-9_]+$', data.username):
-        raise HTTPException(400, "Username faqat harf, raqam va _ bo'lishi kerak")
+        raise HTTPException(400, "Username faqat harf, raqam va _ boʼlishi kerak")
     if not re.match(r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$', data.email):
-        raise HTTPException(400, "Email formati noto'g'ri")
+        raise HTTPException(400, "Email formati notoʼgʼri")
 
     conn = get_db_connection()
     cur = conn.cursor(cursor_factory=RealDictCursor)
@@ -161,7 +161,7 @@ def register(data: RegisterRequest):
     cur.execute("SELECT id FROM users WHERE email = %s", (data.email.lower(),))
     if cur.fetchone():
         cur.close(); conn.close()
-        raise HTTPException(409, "Bu email allaqachon ro'yxatdan o'tgan")
+        raise HTTPException(409, "Bu email allaqachon roʼyxatdan oʼtgan")
 
     hashed = hash_password(data.password)
     cur.execute(
@@ -174,7 +174,7 @@ def register(data: RegisterRequest):
     conn.commit()
     cur.close()
     conn.close()
-    return {"message": "Muvaffaqiyatli ro'yxatdan o'tdingiz!", "user": new_user}
+    return {"message": "Muvaffaqiyatli roʼyxatdan oʼtdingiz!", "user": new_user}
 
 @app.get("/api/auth/me", tags=["Auth"])
 def get_me(current_user: dict = Depends(get_current_user)):
@@ -264,7 +264,7 @@ def create_book(data: BookCreateRequest, admin: dict = Depends(require_admin)):
     conn.commit()
     cur.close()
     conn.close()
-    return {"message": "Kitob qo'shildi", "book": book}
+    return {"message": "Kitob qoʼshildi", "book": book}
 
 @app.patch("/api/books/{book_id}/toggle", tags=["Books"])
 def toggle_book(book_id: int, admin: dict = Depends(require_admin)):
@@ -277,7 +277,7 @@ def toggle_book(book_id: int, admin: dict = Depends(require_admin)):
     conn.close()
     if not book:
         raise HTTPException(404, "Kitob topilmadi")
-    return {"message": "Holat o'zgartirildi", "book": book}
+    return {"message": "Holat oʼzgartirildi", "book": book}
 
 # ============================================================
 # BRON
@@ -401,7 +401,7 @@ def confirm_nfc_pickup(data: ReserveRequest, current_user: dict = Depends(get_cu
 # LOANS / BARCODE
 # ============================================================
 @app.post("/api/loans/checkout", tags=["Loans"])
-def checkout_book(data: CheckoutRequest, current_user: dict = Depends(get_current_user)):
+def checkout_book(data: ÇeckoutRequest, current_user: dict = Depends(get_current_user)):
     conn = get_db_connection()
     cur = conn.cursor(cursor_factory=RealDictCursor)
     cur.execute("SELECT id, title, available FROM books WHERE barcode = %s", (data.barcode.strip(),))
@@ -517,7 +517,7 @@ class ProfileUpdateRequest(BaseModel):
     email: Optional[str] = None
     student_id: Optional[str] = None
 
-class PasswordChangeRequest(BaseModel):
+class PasswordÇangeRequest(BaseModel):
     old_password: str
     new_password: str
 
@@ -550,7 +550,7 @@ def update_profile(data: ProfileUpdateRequest, current_user: dict = Depends(get_
     if data.email is not None:
         if not re.match(r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$', data.email):
             cur.close(); conn.close()
-            raise HTTPException(400, "Email formati noto'g'ri")
+            raise HTTPException(400, "Email formati notoʼgʼri")
         cur.execute("UPDATE users SET email = %s WHERE id = %s", (data.email.lower(), user_id))
     if data.student_id is not None:
         cur.execute("UPDATE users SET student_id = %s WHERE id = %s", (data.student_id, user_id))
@@ -565,10 +565,10 @@ def update_profile(data: ProfileUpdateRequest, current_user: dict = Depends(get_
     return {"message": "Profil yangilandi", "profile": profile}
 
 @app.put("/api/profile/password", tags=["Profile"])
-def change_password(data: PasswordChangeRequest, current_user: dict = Depends(get_current_user)):
+def change_password(data: PasswordÇangeRequest, current_user: dict = Depends(get_current_user)):
     user_id = int(current_user["sub"])
     if len(data.new_password) < 6:
-        raise HTTPException(400, "Yangi parol kamida 6 belgi bo'lishi kerak")
+        raise HTTPException(400, "Yangi parol kamida 6 belgi boʼlishi kerak")
     conn = get_db_connection()
     cur = conn.cursor(cursor_factory=RealDictCursor)
     cur.execute("SELECT password FROM users WHERE id = %s", (user_id,))
@@ -578,20 +578,20 @@ def change_password(data: PasswordChangeRequest, current_user: dict = Depends(ge
         raise HTTPException(404, "Foydalanuvchi topilmadi")
     if not verify_password(data.old_password, row["password"]):
         cur.close(); conn.close()
-        raise HTTPException(401, "Eski parol noto'g'ri")
+        raise HTTPException(401, "Eski parol notoʼgʼri")
     new_hash = hash_password(data.new_password)
     cur.execute("UPDATE users SET password = %s WHERE id = %s", (new_hash, user_id))
     conn.commit()
     cur.close()
     conn.close()
-    return {"message": "Parol muvaffaqiyatli o'zgartirildi"}
+    return {"message": "Parol muvaffaqiyatli oʼzgartirildi"}
 
 @app.put("/api/profile/nfc", tags=["Profile"])
 def bind_nfc(data: NFCBindRequest, current_user: dict = Depends(get_current_user)):
     user_id = int(current_user["sub"])
     uid = data.nfc_uid.strip()
     if not uid:
-        raise HTTPException(400, "NFC UID bo'sh bo'lishi mumkin emas")
+        raise HTTPException(400, "NFC UID boʼsh boʼlishi mumkin emas")
     conn = get_db_connection()
     cur = conn.cursor(cursor_factory=RealDictCursor)
     cur.execute("SELECT id FROM users WHERE nfc_uid = %s AND id != %s", (uid, user_id))
@@ -603,6 +603,74 @@ def bind_nfc(data: NFCBindRequest, current_user: dict = Depends(get_current_user
     cur.close()
     conn.close()
     return {"message": "NFC karta muvaffaqiyatli biriktirildi", "nfc_uid": uid}
+
+
+# ============================================================
+# FR-13: KITOB QAYTARISH + SMART QUEUE
+# ============================================================
+@app.get("/api/loans/my", tags=["Loans"])
+def get_my_loans(current_user: dict = Depends(get_current_user)):
+    user_id = int(current_user["sub"])
+    conn = get_db_connection()
+    cur = conn.cursor(cursor_factory=RealDictCursor)
+    cur.execute(
+        """SELECT l.*, b.title, b.author, b.location,
+           (l.due_date IS NOT NULL AND l.due_date < NOW()::timestamp) AS is_overdue
+           FROM loans l JOIN books b ON l.book_id = b.id
+           WHERE l.student_id = %s ORDER BY l.checkout_date DESC""",
+        (user_id,)
+    )
+    loans = cur.fetchall()
+    cur.close()
+    conn.close()
+    return loans
+
+@app.post("/api/loans/{loan_id}/return", tags=["Loans"])
+def return_loan(loan_id: int, current_user: dict = Depends(get_current_user)):
+    user_id = int(current_user["sub"])
+    conn = get_db_connection()
+    cur = conn.cursor(cursor_factory=RealDictCursor)
+    cur.execute("SELECT * FROM loans WHERE id = %s", (loan_id,))
+    loan = cur.fetchone()
+    if not loan:
+        cur.close(); conn.close()
+        raise HTTPException(404, "Olish topilmadi")
+    if loan["returned_at"] is not None:
+        cur.close(); conn.close()
+        raise HTTPException(400, "Kitob allaqachon qaytarilgan")
+    if current_user["role"] not in ["admin", "super_admin"] and loan["student_id"] != user_id:
+        cur.close(); conn.close()
+        raise HTTPException(403, "Sizda ruxsat yoʼq")
+    cur.execute(
+        "UPDATE loans SET returned_at = NOW(), return_date = NOW(), status = 'returned' WHERE id = %s",
+        (loan_id,)
+    )
+    book_id = loan["book_id"]
+    cur.execute("UPDATE books SET available = TRUE WHERE id = %s", (book_id,))
+    next_user = None
+    try:
+        cur.execute(
+            "SELECT id, user_id FROM queue WHERE book_id = %s ORDER BY created_at ASC LIMIT 1",
+            (book_id,)
+        )
+        nxt = cur.fetchone()
+        if nxt:
+            expires = datetime.now(timezone.utc) + timedelta(hours=2)
+            cur.execute(
+                "INSERT INTO reservations (user_id, book_id, expires_at, status) VALUES (%s, %s, %s, 'active')",
+                (nxt["user_id"], book_id, expires)
+            )
+            cur.execute("DELETE FROM queue WHERE id = %s", (nxt["id"],))
+            next_user = nxt["user_id"]
+    except Exception:
+        conn.rollback()
+    conn.commit()
+    cur.close()
+    conn.close()
+    msg = "Kitob muvaffaqiyatli qaytarildi!"
+    if next_user:
+        msg += " Navbatdagi talabaga avtomatik 2 soatlik bron berildi."
+    return {"message": msg, "auto_reserved_user": next_user}
 
 # ============================================================
 # HEALTH

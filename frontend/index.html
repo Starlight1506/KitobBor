@@ -24,7 +24,7 @@ fontFamily: {
 sans: ['"Plus Jakarta Sans"', 'sans-serif'],
 serif: ['"Playfair Display"', 'Georgia', 'serif']
 },
-boxShadow: {
+boxŞadow: {
 soft: '0 4px 20px -2px rgba(22, 48, 75, 0.06), 0 2px 6px -1px rgba(22, 48, 75, 0.04)',
 elevated: '0 16px 36px -8px rgba(22, 48, 75, 0.14), 0 4px 12px -2px rgba(184, 148, 68, 0.10)',
 floating: '0 18px 34px -8px rgba(22, 48, 75, 0.18), 0 4px 10px -2px rgba(22, 48, 75, 0.06)'
@@ -157,7 +157,7 @@ Admin Panel
 <div class="my-1 border-t border-slate-100"></div>
 <button type="button" onclick="logout()" class="w-full px-4 py-2.5 text-left text-sm font-semibold text-rose-600 hover:bg-rose-50 flex items-center gap-2.5">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0013.5 3h-6a2.25 2.25 0 00-2.25 2.25v13.5A2.25 2.25 0 007.5 21h6a2.25 2.25 0 002.25-2.25V15m3 0l3-3m0 0l-3-3m3 3H9"/></svg>
-Chiqish
+Çiqish
 </button>
 </div>
 </div>
@@ -212,7 +212,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </div>
 </form>
 <div class="flex flex-wrap items-center gap-3.5 pt-1">
-<button type="button" onclick="scrollToCatalog()" class="px-7 py-3.5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm sm:text-[15px] font-bold shadow-soft hover:shadow-elevated transition-all active:scale-95">Katalogni ko'rish</button>
+<button type="button" onclick="scrollToCatalog()" class="px-7 py-3.5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm sm:text-[15px] font-bold shadow-soft hover:shadow-elevated transition-all active:scale-95">Katalogni koʼrish</button>
 <button type="button" id="hero-cta-auth" onclick="handleHeroAuthBtn()" class="px-7 py-3.5 rounded-full bg-white border-2 border-gold text-gold-dark hover:bg-gold hover:text-white text-sm sm:text-[15px] font-bold transition-all active:scale-95">Universitet kirishi</button>
 </div>
 </div>
@@ -234,8 +234,8 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <span class="inline-block mt-1.5 px-2 py-0.5 rounded-full bg-navy text-white text-[9px] font-bold">Ommabop</span>
 </div>
 <div onclick="openBookDetailById(2)" style="--rot: 2.5deg; animation-delay: 1.4s;" class="float-hero-card hidden sm:block cursor-pointer absolute left-2 xl:left-6 bottom-1 z-20 w-[130px] bg-white rounded-2xl p-2.5 shadow-floating border border-slate-100">
-<div class="hardcover-book gold-variant h-[108px] p-2"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center p-1.5 text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">Adabiyot</span><span class="font-serif text-[11px] font-bold text-white leading-tight mt-1">O'tkan Kunlar</span></div></div>
-<p class="mt-2 text-[11px] font-bold text-navy truncate">O'tkan Kunlar</p>
+<div class="hardcover-book gold-variant h-[108px] p-2"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center p-1.5 text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">Adabiyot</span><span class="font-serif text-[11px] font-bold text-white leading-tight mt-1">Ötkan Kunlar</span></div></div>
+<p class="mt-2 text-[11px] font-bold text-navy truncate">Ötkan Kunlar</p>
 <div class="text-gold text-[10px] leading-none mt-0.5">★★★★★ <span class="text-slate-400">5.0</span></div>
 <span class="inline-block mt-1.5 px-2 py-0.5 rounded-full bg-gold text-white text-[9px] font-bold">Ommabop</span>
 </div>
@@ -266,15 +266,15 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <span class="text-xs font-semibold text-slate-400">Saralash:</span>
 <select id="sort-select" onchange="triggerFilteredRender()" class="text-xs sm:text-sm font-bold text-navy bg-transparent focus:outline-none cursor-pointer">
 <option value="popular">Ommabop</option>
-<option value="alpha">Alifbo bo'yicha</option>
+<option value="alpha">Alifbo boʼyicha</option>
 <option value="available">Mavjudlari oldin</option>
 </select>
 </div>
 <div class="inline-flex bg-white p-1 rounded-xl border border-slate-200 shadow-xs">
-<button type="button" id="view-grid-btn" onclick="setCatalogLayout('grid')" title="Katak ko'rinishi" class="p-2 rounded-lg bg-navy text-white transition-colors">
+<button type="button" id="view-grid-btn" onclick="setCatalogLayout('grid')" title="Katak koʼrinishi" class="p-2 rounded-lg bg-navy text-white transition-colors">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>
 </button>
-<button type="button" id="view-list-btn" onclick="setCatalogLayout('list')" title="Ro'yxat ko'rinishi" class="p-2 rounded-lg text-slate-400 hover:text-navy transition-colors">
+<button type="button" id="view-list-btn" onclick="setCatalogLayout('list')" title="Roʼyxat koʼrinishi" class="p-2 rounded-lg text-slate-400 hover:text-navy transition-colors">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 6.75h12M8.25 12h12m-12 5.25h12M3.75 6.75h.007v.008H3.75V6.75zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zM3.75 12h.007v.008H3.75V12zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm-.375 5.25h.007v.008H3.75v-.008zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/></svg>
 </button>
 </div>
@@ -312,8 +312,8 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
 </div>
 <h4 class="font-bold text-lg text-navy">Mos kitob topilmadi</h4>
-<p class="text-sm text-slate-500 mt-1">Boshqa kalit so'z kiriting yoki filtrlarni tozalang.</p>
-<button type="button" onclick="resetFilters()" class="mt-5 px-6 py-2.5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-bold transition-colors">Barcha kitoblarni ko'rsatish</button>
+<p class="text-sm text-slate-500 mt-1">Boshqa kalit soʼz kiriting yoki filtrlarni tozalang.</p>
+<button type="button" onclick="resetFilters()" class="mt-5 px-6 py-2.5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-bold transition-colors">Barcha kitoblarni koʼrsatish</button>
 </div>
 </section>
 <aside class="w-full lg:w-[285px] shrink-0 space-y-6">
@@ -336,10 +336,10 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div id="widget-timer-bar" class="h-full bg-gradient-to-r from-navy to-gold rounded-full transition-all duration-1000" style="width: 100%;"></div>
 </div>
 </div>
-<button type="button" onclick="switchView('cabinet')" class="w-full py-2.5 rounded-full bg-navy hover:bg-navy-dark text-white text-xs font-bold transition-colors">Kabinetda ko'rish</button>
+<button type="button" onclick="switchView('cabinet')" class="w-full py-2.5 rounded-full bg-navy hover:bg-navy-dark text-white text-xs font-bold transition-colors">Kabinetda koʼrish</button>
 </div>
 <div id="widget-no-res" class="space-y-3">
-<p class="text-xs text-slate-500 leading-relaxed">Hozircha faol bron yo'q. Kitobni bron qilganingizda 2 soatlik jonli taymer shu yerda ishga tushadi.</p>
+<p class="text-xs text-slate-500 leading-relaxed">Hozircha faol bron yoʼq. Kitobni bron qilganingizda 2 soatlik jonli taymer shu yerda ishga tushadi.</p>
 <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center gap-2.5">
 <div class="w-8 h-8 rounded-lg bg-navy text-gold-light flex items-center justify-center shrink-0">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg>
@@ -375,7 +375,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <p class="text-sm text-slate-300 max-w-md">Bron qilingan kitobni olish uchun kutubxonadagi Arduino/NFC terminaliga kartangizni tekkizing.</p>
 </div>
 <div class="bg-white/10 backdrop-blur-xs border border-gold/40 rounded-2xl px-6 py-4 text-center shrink-0">
-<div class="text-[11px] uppercase tracking-widest text-gold-light font-bold">Shaxsiy NFC UID</div>
+<div class="text-[11px] uppercase tracking-widest text-gold-light font-bold">Şaxsiy NFC UID</div>
 <div id="cabinet-nfc-uid" class="font-mono font-bold text-xl text-white mt-1 tracking-wider">NFC-KB-2026-01</div>
 </div>
 </div>
@@ -388,12 +388,12 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 
 <div class="bg-white rounded-2xl p-6 shadow-soft border border-slate-200/70">
   <div class="flex items-center justify-between mb-5">
-    <h3 class="font-bold text-lg text-navy">👤 Profil ma'lumotlari</h3>
+    <h3 class="font-bold text-lg text-navy">👤 Profil maʼlumotlari</h3>
     <button type="button" onclick="saveProfile()" class="px-4 py-2 rounded-full bg-navy hover:bg-navy-dark text-white text-xs font-bold transition-colors">💾 Saqlash</button>
   </div>
   <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
     <div>
-      <label class="block text-xs font-bold uppercase text-navy/80 mb-1">To'liq ism</label>
+      <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Toʼliq ism</label>
       <input type="text" id="profile-fullname" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm outline-none"/>
     </div>
     <div>
@@ -405,7 +405,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
       <input type="text" id="profile-student-id" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm outline-none"/>
     </div>
     <div>
-      <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Username (o'zgartirib bo'lmaydi)</label>
+      <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Username (oʼzgartirib boʼlmaydi)</label>
       <input type="text" id="profile-username" disabled class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm text-slate-500 outline-none"/>
     </div>
   </div>
@@ -413,7 +413,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 
 <div class="bg-white rounded-2xl p-6 shadow-soft border border-slate-200/70">
   <div class="flex items-center justify-between mb-5">
-    <h3 class="font-bold text-lg text-navy">🔒 Parolni o'zgartirish</h3>
+    <h3 class="font-bold text-lg text-navy">🔒 Parolni oʼzgartirish</h3>
     <button type="button" onclick="changePassword()" class="px-4 py-2 rounded-full bg-gold hover:bg-gold-dark text-white text-xs font-bold transition-colors">🔑 Yangilash</button>
   </div>
   <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -434,7 +434,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 
 <div class="bg-white rounded-2xl p-6 shadow-soft border border-slate-200/70">
   <div class="flex items-center justify-between mb-5">
-    <h3 class="font-bold text-lg text-navy">📡 NFC karta bog'lash</h3>
+    <h3 class="font-bold text-lg text-navy">📡 NFC karta bogʼlash</h3>
     <button type="button" onclick="bindNFC()" class="px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold transition-colors">🔗 Biriktirish</button>
   </div>
   <div class="flex items-center gap-4">
@@ -443,7 +443,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
       <input type="text" id="profile-nfc-uid" placeholder="Masalan: 912F7716" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm font-mono outline-none"/>
     </div>
     <div class="text-xs text-slate-500 max-w-xs">
-      <p>💡 Arduino NFC o'quvchiga kartangizni tekkizing, UID avtomatik ko'rinadi.</p>
+      <p>💡 Arduino NFC oʼquvchiga kartangizni tekkizing, UID avtomatik koʼrinadi.</p>
     </div>
   </div>
 </div>
@@ -456,6 +456,14 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </div>
 <div id="cabinet-queue-list" class="space-y-3"></div>
 </div>
+
+<div class="bg-white rounded-2xl p-6 shadow-soft border border-slate-200/70">
+  <div class="flex items-center justify-between mb-5">
+    <h3 class="font-bold text-lg text-navy">📚 Oqish tarixim</h3>
+    <button type="button" onclick="loadMyLoans()" class="px-4 py-2 rounded-full bg-navy/10 hover:bg-navy/20 text-navy text-xs font-bold transition-colors">🔄 Yangilash</button>
+  </div>
+  <div id="loans-history-list" class="space-y-3"></div>
+</div>
 </section>
 <!-- ==================== VIEW 3: ADMIN PANEL ==================== -->
 <section id="view-admin" class="hidden flex-1 max-w-[1380px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
@@ -464,7 +472,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <h2 class="font-extrabold text-2xl sm:text-3xl text-navy">Kutubxonachi Admin Paneli</h2>
 <p class="text-sm text-slate-500 mt-1">Fond nazorati, real vaqt statistikasi va NFC tasdiqlash</p>
 </div>
-<button type="button" onclick="openAddBookModal()" class="px-6 py-3 rounded-full bg-gold hover:bg-gold-dark text-white text-sm font-bold shadow-soft transition-all active:scale-95 self-start">+ Yangi kitob qo'shish</button>
+<button type="button" onclick="openAddBookModal()" class="px-6 py-3 rounded-full bg-gold hover:bg-gold-dark text-white text-sm font-bold shadow-soft transition-all active:scale-95 self-start">+ Yangi kitob qoʼshish</button>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
 <div class="bg-white rounded-2xl p-5 shadow-soft border border-slate-200/70">
@@ -480,7 +488,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div class="bg-white rounded-2xl p-5 shadow-soft border border-slate-200/70">
 <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Bron qilingan</p>
 <p id="kpi-reserved" class="text-3xl font-extrabold text-gold-dark mt-2">0</p>
-<p class="text-xs text-slate-500 mt-1">Talabalar qo'lida / navbatda</p>
+<p class="text-xs text-slate-500 mt-1">Talabalar qoʼlida / navbatda</p>
 </div>
 <div class="bg-white rounded-2xl p-5 shadow-soft border border-slate-200/70">
 <p class="text-xs font-bold uppercase tracking-wider text-navy">NFC tasdiqlangan</p>
@@ -578,7 +586,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <label for="login-password" class="block text-xs font-bold uppercase text-navy/80 mb-1.5">Parol</label>
 <div class="relative">
 <input type="password" id="login-password" required autocomplete="current-password" placeholder="••••••••" class="w-full pl-4 pr-11 py-3 rounded-xl border border-slate-200 focus:border-gold text-sm text-navy outline-none"/>
-<button type="button" onclick="togglePasswordVisibility()" aria-label="Parolni ko'rsatish" class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-navy">
+<button type="button" onclick="togglePasswordVisibility()" aria-label="Parolni koʼrsatish" class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-navy">
 <svg id="eye-icon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
 </button>
 </div>
@@ -589,8 +597,8 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </button>
 </form>
 <div class="pt-3 border-t border-slate-100 text-center">
-<p class="text-xs text-slate-500">Akkauntingiz yo'qmi?
-<button type="button" onclick="closeLoginModal(); openRegisterModal()" class="text-gold-dark font-bold hover:underline">Ro'yxatdan o'tish</button>
+<p class="text-xs text-slate-500">Akkauntingiz yoʼqmi?
+<button type="button" onclick="closeLoginModal(); openRegisterModal()" class="text-gold-dark font-bold hover:underline">Roʼyxatdan oʼtish</button>
 </p>
 </div>
 </div>
@@ -601,7 +609,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div class="bg-white rounded-3xl w-full max-w-md shadow-2xl border border-gold/30 overflow-hidden">
 <div class="bg-navy px-6 py-5 text-white flex items-center justify-between">
 <div>
-<h3 class="font-bold text-xl">Universitetga ro'yxatdan o'tish</h3>
+<h3 class="font-bold text-xl">Universitetga roʼyxatdan oʼtish</h3>
 <p class="text-xs text-slate-300 mt-0.5">Yangi akkaunt yaratish</p>
 </div>
 <button type="button" onclick="closeRegisterModal()" class="p-1.5 rounded-full hover:bg-white/10 text-white/80 hover:text-white">
@@ -609,10 +617,10 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </button>
 </div>
 <div class="p-6 space-y-5">
-<div class="p-3.5 rounded-xl bg-blue-50 border border-blue-200 text-xs font-medium text-blue-700 leading-relaxed">💡 Ro'yxatdan o'tish uchun universitet talabasi bo'lishingiz shart.</div>
+<div class="p-3.5 rounded-xl bg-blue-50 border border-blue-200 text-xs font-medium text-blue-700 leading-relaxed">💡 Roʼyxatdan oʼtish uchun universitet talabasi boʼlishingiz shart.</div>
 <form onsubmit="handleRegisterSubmit(event)" class="space-y-4">
 <div>
-<label for="reg-fullname" class="block text-xs font-bold uppercase text-navy/80 mb-1.5">To'liq ism</label>
+<label for="reg-fullname" class="block text-xs font-bold uppercase text-navy/80 mb-1.5">Toʼliq ism</label>
 <input type="text" id="reg-fullname" required placeholder="Masalan: Asadxoja Karimov" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-gold text-sm text-navy outline-none"/>
 </div>
 <div>
@@ -631,11 +639,11 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <label for="reg-password" class="block text-xs font-bold uppercase text-navy/80 mb-1.5">Parol</label>
 <div class="relative">
 <input type="password" id="reg-password" required minlength="6" placeholder="Kamida 6 belgi" class="w-full pl-4 pr-11 py-3 rounded-xl border border-slate-200 focus:border-gold text-sm text-navy outline-none"/>
-<button type="button" onclick="toggleRegPasswordVisibility()" aria-label="Parolni ko'rsatish" class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-navy">
+<button type="button" onclick="toggleRegPasswordVisibility()" aria-label="Parolni koʼrsatish" class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-navy">
 <svg id="reg-eye-icon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
 </button>
 </div>
-<p id="reg-password-hint" class="text-[11px] text-slate-400 mt-1">Kamida 6 belgi, raqam va harf bo'lishi kerak</p>
+<p id="reg-password-hint" class="text-[11px] text-slate-400 mt-1">Kamida 6 belgi, raqam va harf boʼlishi kerak</p>
 </div>
 <div>
 <label for="reg-password-confirm" class="block text-xs font-bold uppercase text-navy/80 mb-1.5">Parolni tasdiqlang</label>
@@ -644,7 +652,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div id="register-error" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-xs font-semibold text-rose-700"></div>
 <div id="register-success" class="hidden p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-700"></div>
 <button type="submit" id="register-submit-btn" class="w-full py-3.5 rounded-full bg-gold hover:bg-gold-dark text-white text-sm font-bold shadow-soft transition-all flex items-center justify-center gap-2">
-<span>Ro'yxatdan o'tish</span>
+<span>Roʼyxatdan oʼtish</span>
 </button>
 </form>
 <div class="pt-3 border-t border-slate-100 text-center">
@@ -659,7 +667,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div id="add-book-modal" onclick="if(event.target===this) closeAddBookModal()" class="hidden fixed inset-0 z-50 bg-navy/60 backdrop-blur-xs flex items-center justify-center p-4">
 <div class="bg-white rounded-3xl w-full max-w-lg shadow-2xl border border-gold/30 overflow-hidden">
 <div class="bg-navy px-6 py-4 text-white flex items-center justify-between">
-<h3 class="font-bold text-lg">Yangi kitob qo'shish</h3>
+<h3 class="font-bold text-lg">Yangi kitob qoʼshish</h3>
 <button type="button" onclick="closeAddBookModal()" class="p-1.5 rounded-full hover:bg-white/10 text-white/80 hover:text-white">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
 </button>
@@ -667,14 +675,14 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <form onsubmit="handleAddBookSubmit(event)" class="p-6 space-y-4">
 <div>
 <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Kitob nomi</label>
-<input type="text" id="add-title" required placeholder="Masalan: Sun'iy Intellekt Asoslari" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm outline-none"/>
+<input type="text" id="add-title" required placeholder="Masalan: Sunʼiy Intellekt Asoslari" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm outline-none"/>
 </div>
 <div>
 <label class="block text-xs font-bold uppercase text-navy/80 mb-1">Muallif</label>
 <input type="text" id="add-author" required placeholder="Masalan: Stuart Russell" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm outline-none"/>
 </div>
 <div>
-<label class="block text-xs font-bold uppercase text-navy/80 mb-1">Shtrix-kod (Barcode) *</label>
+<label class="block text-xs font-bold uppercase text-navy/80 mb-1">Ştrix-kod (Barcode) *</label>
 <input type="text" id="add-barcode" required minlength="8" placeholder="Masalan: 9789943123456" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-gold text-sm font-mono outline-none"/>
 <p class="text-[10px] text-slate-400 mt-1">Kamida 8 belgi. Duplikat tekshiriladi.</p>
 </div>
@@ -725,15 +733,15 @@ const API_BASE = (window.location.hostname === "127.0.0.1" || window.location.ho
 ? "http://127.0.0.1:8000/api"
 : "https://kitobbor.onrender.com/api";
 const DEMO_BOOKS = [
-{ id: 1, title: "Python va Sun'iy Intellekt Asoslari", author: "A. Karimov", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-9943-12-001-4", shelf: "1-A-04", pages: 342, is_available: true, reserved_by: null, description: "Zamonaviy Python dasturlash tili, ma'lumotlar tahlili va mashinali o'qitish algoritmlari bo'yicha universitet qo'llanmasi." },
-{ id: 2, title: "O'tkan Kunlar", author: "Abdulla Qodiriy", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-01-412-9", shelf: "2-BD-01", pages: 416, is_available: true, reserved_by: null, description: "O'zbek romanchiligining ilk durdonasi." },
+{ id: 1, title: "Python va Sunʼiy Intellekt Asoslari", author: "A. Karimov", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-9943-12-001-4", shelf: "1-A-04", pages: 342, is_available: true, reserved_by: null, description: "Zamonaviy Python dasturlash tili, maʼlumotlar tahlili va mashinali oʼqitish algoritmlari boʼyicha universitet qoʼllanmasi." },
+{ id: 2, title: "Ötkan Kunlar", author: "Abdulla Qodiriy", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-01-412-9", shelf: "2-BD-01", pages: 416, is_available: true, reserved_by: null, description: "Özbek romanchiligining ilk durdonasi." },
 { id: 3, title: "Temur Tuzuklari", author: "Amir Temur", category: "Tarix", rating: 4.9, isbn: "978-9943-22-118-3", shelf: "3-TR-02", pages: 288, is_available: true, reserved_by: null, description: "Sohibqiron Amir Temurning bebaho asari." },
-{ id: 4, title: "Clean Code", author: "Robert C. Martin", category: "Axborot texnologiyalari", rating: 4.8, isbn: "978-0132-35-088-4", shelf: "1-IT-09", pages: 464, is_available: true, reserved_by: null, description: "Professional dasturchilar uchun qo'llanma." },
-{ id: 5, title: "Algoritmlar va Ma'lumotlar Tuzilmasi", author: "T. Cormen", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-0262-03-384-8", shelf: "1-IL-12", pages: 540, is_available: false, reserved_by: "other_student", description: "Kompyuter fanlari bo'yicha darslik." },
+{ id: 4, title: "Clean Code", author: "Robert C. Martin", category: "Axborot texnologiyalari", rating: 4.8, isbn: "978-0132-35-088-4", shelf: "1-IT-09", pages: 464, is_available: true, reserved_by: null, description: "Professional dasturchilar uchun qoʼllanma." },
+{ id: 5, title: "Algoritmlar va Maʼlumotlar Tuzilmasi", author: "T. Cormen", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-0262-03-384-8", shelf: "1-IL-12", pages: 540, is_available: false, reserved_by: "other_student", description: "Kompyuter fanlari boʼyicha darslik." },
 { id: 6, title: "Yulduzli Tunlar", author: "Pirimqul Qodirov", category: "Tarix", rating: 4.9, isbn: "978-9943-08-774-1", shelf: "3-TR-07", pages: 492, is_available: true, reserved_by: null, description: "Bobur haqida tarixiy roman." },
 { id: 7, title: "Kiberxavfsizlik", author: "S. Nurmatov", category: "Axborot texnologiyalari", rating: 4.7, isbn: "978-9943-55-204-6", shelf: "1-IT-15", pages: 310, is_available: true, reserved_by: null, description: "Zamonaviy tarmoqlar va kriptografiya." },
-{ id: 8, title: "Dunyoning Ishlari", author: "O'tkir Hoshimov", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-19-331-2", shelf: "2-BD-11", pages: 320, is_available: true, reserved_by: null, description: "Ona mehri haqida qissa." },
-{ id: 9, title: "Oliy Matematika", author: "M. Toshmatov", category: "Matematika", rating: 4.6, isbn: "978-9943-30-881-5", shelf: "4-MT-03", pages: 398, is_available: true, reserved_by: null, description: "Chiziqli algebra." },
+{ id: 8, title: "Dunyoning Ishlari", author: "Ötkir Hoshimov", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-19-331-2", shelf: "2-BD-11", pages: 320, is_available: true, reserved_by: null, description: "Ona mehri haqida qissa." },
+{ id: 9, title: "Oliy Matematika", author: "M. Toshmatov", category: "Matematika", rating: 4.6, isbn: "978-9943-30-881-5", shelf: "4-MT-03", pages: 398, is_available: true, reserved_by: null, description: "Çiziqli algebra." },
 { id: 10, title: "Kvant Fizikasi", author: "R. Feynman", category: "Fizika", rating: 4.8, isbn: "978-0465-02-414-8", shelf: "5-FZ-06", pages: 368, is_available: true, reserved_by: null, description: "Kvant mexanikasi." },
 { id: 11, title: "IELTS Ingliz Tili", author: "D. Yusupova", category: "Ingliz tili", rating: 4.8, isbn: "978-9943-44-910-0", shelf: "6-EN-08", pages: 274, is_available: true, reserved_by: null, description: "Akademik yozuv." }
 ];
@@ -826,10 +834,10 @@ return {
     pdf_url: raw.pdf_url || null,
     pickup_status: raw.pickup_status || null,
     pages: raw.pages || 320,
-    is_available: avail,  // ← Backend'dan 'available' ni o'qib, 'is_available' ga yozamiz
+    is_available: avail,  // ← Backendʼdan 'available' ni oʼqib, 'is_available' ga yozamiz
     reserved_by: raw.reserved_by || null,
     description: raw.description || "Universitet kutubxona fondi.",
-    // Backend'dan kelgan nusxa ma'lumotlari
+    // Backendʼdan kelgan nusxa maʼlumotlari
     total_copies: Number(raw.copies || raw.total_copies || 1),
     active_reservations: Number(raw.active_reservations || 0),
     active_loans: Number(raw.active_loans || 0),
@@ -892,7 +900,7 @@ const activeBtn = document.getElementById(`nav-${view}`);
 if (activeBtn) { activeBtn.classList.add("bg-navy", "text-white", "shadow-xs"); activeBtn.classList.remove("text-slate-600"); }
 }
 function scrollToCatalog() { document.getElementById("catalog-section").scrollIntoView({ behavior: "smooth" }); }
-function handleCabinetNav() { if (!state.user) { openLoginModal("Mening kabinetim bo'limiga kirish uchun tizimga kiring."); return; } switchView("cabinet"); }
+function handleCabinetNav() { if (!state.user) { openLoginModal("Mening kabinetim boʼlimiga kirish uchun tizimga kiring."); return; } switchView("cabinet"); }
 function renderCategories() {
 document.getElementById("category-list").innerHTML = CATEGORIES.map(cat => {
 const count = cat.id === "Barchasi" ? state.books.length : state.books.filter(b => b.category === cat.id).length;
@@ -937,7 +945,7 @@ return `
 <div class="kb-availability-text">
 <span class="kb-avail-count">${reserved}/${totalCopies} band</span>
 ${available > 0 
-? `<span class="kb-avail-ok">🟢 ${available} ta bo'sh</span>` 
+? `<span class="kb-avail-ok">🟢 ${available} ta boʼsh</span>` 
 : `<span class="kb-avail-none">🔴 Hammasi band</span>`}
 </div>
 </div>
@@ -987,7 +995,7 @@ actionBtn = `<button type="button" onclick="cancelReservation(${book.id})" class
 } else {
 const inQueue = state.myQueue.find(q => q.book_id === book.id);
 if (inQueue) {
-actionBtn = `<button type="button" onclick="leaveQueue(${book.id})" class="w-full py-2.5 rounded-full bg-amber-100 hover:bg-amber-200 text-amber-800 text-xs sm:text-sm font-bold transition-colors">🔔 Navbatda (${inQueue.position}) - Chiqish</button>`;
+actionBtn = `<button type="button" onclick="leaveQueue(${book.id})" class="w-full py-2.5 rounded-full bg-amber-100 hover:bg-amber-200 text-amber-800 text-xs sm:text-sm font-bold transition-colors">🔔 Navbatda (${inQueue.position}) - Çiqish</button>`;
 } else {
 actionBtn = `<button type="button" onclick="joinQueue(${book.id})" class="w-full py-2.5 rounded-full bg-blue-100 hover:bg-blue-200 text-blue-800 text-xs sm:text-sm font-bold transition-colors">📋 Navbatga yozilish</button>`;
 }
@@ -1038,7 +1046,7 @@ document.getElementById("book-detail-body").innerHTML = `
 ${getAvailabilityHtml(book)}
 <div class="pt-2 flex flex-wrap gap-3 justify-center sm:justify-start">
 ${book.is_available ? `<button type="button" onclick="closeBookDetailModal(); reserveBook(${book.id})" class="px-7 py-3 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-bold shadow-soft transition-all">2 soatga bron qilish</button>` : (mine ? `<button type="button" onclick="closeBookDetailModal(); cancelReservation(${book.id})" class="px-7 py-3 rounded-full border-2 border-rose-500 text-rose-600 hover:bg-rose-500 hover:text-white text-sm font-bold transition-all">Bronni bekor qilish</button>` : `<span class="px-5 py-2.5 rounded-full bg-rose-50 text-rose-700 text-sm font-bold">Hozirda band qilingan</span>`)}
-<button type="button" onclick="openBookReader(${book.id})" class="px-7 py-3 rounded-full bg-white border-2 border-navy text-navy hover:bg-navy hover:text-white text-sm font-bold transition-all">📖 PDF O'qish</button>
+<button type="button" onclick="openBookReader(${book.id})" class="px-7 py-3 rounded-full bg-white border-2 border-navy text-navy hover:bg-navy hover:text-white text-sm font-bold transition-all">📖 PDF Oqish</button>
 <button type="button" onclick="closeBookDetailModal()" class="px-5 py-3 rounded-full border border-slate-200 text-sm font-semibold text-slate-600 hover:bg-slate-50">Yopish</button>
 </div>
 </div>
@@ -1067,7 +1075,7 @@ const err = await res.json();
 showToast(err.detail || "Bron qilishda xatolik", "error");
 return;
 }
-} catch (err) { showToast("Server bilan aloqa yo'q", "error"); return; }
+} catch (err) { showToast("Server bilan aloqa yoʼq", "error"); return; }
 }
 book.is_available = false; book.reserved_by = state.user.username;
 state.reservationTimers[bookId] = Date.now() + 2 * 60 * 60 * 1000;
@@ -1092,7 +1100,7 @@ const err = await res.json();
 showToast(err.detail || "Olib ketishda xatolik", "error");
 return;
 }
-} catch (err) { showToast("Server bilan aloqa yo'q", "error"); return; }
+} catch (err) { showToast("Server bilan aloqa yoʼq", "error"); return; }
 }
 book.pickup_status = "picked_up";
 book.is_available = false;
@@ -1205,11 +1213,11 @@ const data = await res.json(); setServerStatus(true);
 finishLogin(data.user, data.access_token);
 showToast(`Xush kelibsiz, ${data.user.full_name || data.user.username}!`, "success");
 } catch (err) {
-if (err.message === "INVALID") { errBox.textContent = "Login yoki parol noto'g'ri. Qayta urinib ko'ring."; errBox.classList.remove("hidden"); }
+if (err.message === "INVALID") { errBox.textContent = "Login yoki parol notoʼgʼri. Qayta urinib koʼring."; errBox.classList.remove("hidden"); }
 else {
 if (username === "user" && password === "1234") { setServerStatus(false); finishLogin({ id: 2, username: "user", role: "user", full_name: "Talaba Demo", nfc_uid: "NFC-KB-2026-0412" }, "demo-jwt-user"); showToast("Talaba sifatida kirdingiz (Demo rejim)", "info"); }
 else if (username === "admin" && password === "admin123") { setServerStatus(false); finishLogin({ id: 1, username: "admin", role: "admin", full_name: "Kutubxonachi Admin", nfc_uid: "NFC-ADMIN-001" }, "demo-jwt-admin"); showToast("Admin sifatida kirdingiz (Demo rejim)", "info"); }
-else { errBox.textContent = "Server bilan aloqa yo'q. Demo: user/1234 yoki admin/admin123."; errBox.classList.remove("hidden"); }
+else { errBox.textContent = "Server bilan aloqa yoʼq. Demo: user/1234 yoki admin/admin123."; errBox.classList.remove("hidden"); }
 }
 } finally { btn.disabled = false; btn.innerHTML = `<span>Tizimga kirish</span>`; }
 }
@@ -1233,13 +1241,14 @@ function toggleUserDropdown() { document.getElementById("user-dropdown").classLi
 function renderCabinetView() {
 if (!state.user) return;
 setTimeout(loadProfile, 100);
+  setTimeout(loadMyLoans, 200);
 document.getElementById("cabinet-fullname").textContent = state.user.full_name || state.user.username;
-document.getElementById("cabinet-subtitle").textContent = `@${state.user.username} · Universitet kutubxona a'zosi`;
+document.getElementById("cabinet-subtitle").textContent = `@${state.user.username} · Universitet kutubxona aʼzosi`;
 document.getElementById("cabinet-nfc-uid").textContent = state.user.nfc_uid || `NFC-KB-2026-0${state.user.id || 1}`;
 const myBooks = state.books.filter(b => isMine(b));
 document.getElementById("cabinet-res-count").textContent = `${myBooks.length} ta`;
 const list = document.getElementById("cabinet-res-list");
-if (myBooks.length === 0) { list.innerHTML = `<div class="p-8 rounded-2xl bg-slate-50 border border-slate-200/70 text-center"><p class="font-bold text-navy">Hozircha faol bronlar yo'q</p><p class="text-xs text-slate-500 mt-1">Katalogdan istalgan mavjud kitobni tanlab 2 soatga bron qiling.</p></div>`; }
+if (myBooks.length === 0) { list.innerHTML = `<div class="p-8 rounded-2xl bg-slate-50 border border-slate-200/70 text-center"><p class="font-bold text-navy">Hozircha faol bronlar yoʼq</p><p class="text-xs text-slate-500 mt-1">Katalogdan istalgan mavjud kitobni tanlab 2 soatga bron qiling.</p></div>`; }
 else {
 // ✅ YANGI: 2 ta tugma — "Olib ketish" + "Bekor qilish"
 list.innerHTML = myBooks.map(b => `
@@ -1261,7 +1270,7 @@ if (queueSection) {
 if (state.myQueue && state.myQueue.length > 0) {
 queueSection.classList.remove("hidden");
 document.getElementById("cabinet-queue-count").textContent = `${state.myQueue.length} ta`;
-document.getElementById("cabinet-queue-list").innerHTML = state.myQueue.map(q => `<div class="p-4 rounded-2xl border border-blue-200/80 bg-blue-50/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4"><div><h4 class="font-bold text-navy">${escapeHtml(q.title)}</h4><p class="text-xs text-slate-500 mt-0.5">${escapeHtml(q.author)} · Navbatdagi o'rningiz: <span class="font-bold text-blue-600">${q.position}</span></p></div><button type="button" onclick="leaveQueue(${q.book_id})" class="px-4 py-2 rounded-full border border-blue-300 text-blue-600 hover:bg-blue-500 hover:text-white text-xs font-bold transition-colors shrink-0">Navbatdan chiqish</button></div>`).join("");
+document.getElementById("cabinet-queue-list").innerHTML = state.myQueue.map(q => `<div class="p-4 rounded-2xl border border-blue-200/80 bg-blue-50/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4"><div><h4 class="font-bold text-navy">${escapeHtml(q.title)}</h4><p class="text-xs text-slate-500 mt-0.5">${escapeHtml(q.author)} · Navbatdagi oʼrningiz: <span class="font-bold text-blue-600">${q.position}</span></p></div><button type="button" onclick="leaveQueue(${q.book_id})" class="px-4 py-2 rounded-full border border-blue-300 text-blue-600 hover:bg-blue-500 hover:text-white text-xs font-bold transition-colors shrink-0">Navbatdan chiqish</button></div>`).join("");
 } else { queueSection.classList.add("hidden"); }
 }
 }
@@ -1277,7 +1286,7 @@ renderAdminTable();
 function renderAdminTable() {
 const q = (document.getElementById("admin-search-input").value || "").trim().toLowerCase();
 const rows = state.books.filter(b => !q || b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.shelf.toLowerCase().includes(q));
-document.getElementById("admin-table-body").innerHTML = rows.map(b => `<tr class="hover:bg-slate-50/80 transition-colors"><td class="py-3.5 px-4"><div class="font-bold text-navy">${escapeHtml(b.title)}</div><div class="text-xs text-slate-500">${escapeHtml(b.author)}</div></td><td class="py-3.5 px-4"><span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">${escapeHtml(b.category)}</span></td><td class="py-3.5 px-4 font-mono text-xs text-slate-600">📍 ${escapeHtml(b.location)}</td><td class="py-3.5 px-4">${b.is_available ? '<span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Mavjud</span>' : '<span class="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 text-xs font-bold">Band</span>'}</td><td class="py-3.5 px-4 text-right"><button type="button" onclick="toggleBookAvailability(${b.id})" aria-label="Holatni o'zgartirish" class="toggle-switch inline-block align-middle ${b.is_available ? 'bg-emerald-500' : 'bg-slate-300'}"><span class="toggle-knob" style="transform: translateX(${b.is_available ? '18px' : '0px'});"></span></button></td></tr>`).join("");
+document.getElementById("admin-table-body").innerHTML = rows.map(b => `<tr class="hover:bg-slate-50/80 transition-colors"><td class="py-3.5 px-4"><div class="font-bold text-navy">${escapeHtml(b.title)}</div><div class="text-xs text-slate-500">${escapeHtml(b.author)}</div></td><td class="py-3.5 px-4"><span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">${escapeHtml(b.category)}</span></td><td class="py-3.5 px-4 font-mono text-xs text-slate-600">📍 ${escapeHtml(b.location)}</td><td class="py-3.5 px-4">${b.is_available ? '<span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Mavjud</span>' : '<span class="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 text-xs font-bold">Band</span>'}</td><td class="py-3.5 px-4 text-right"><button type="button" onclick="toggleBookAvailability(${b.id})" aria-label="Holatni oʼzgartirish" class="toggle-switch inline-block align-middle ${b.is_available ? 'bg-emerald-500' : 'bg-slate-300'}"><span class="toggle-knob" style="transform: translateX(${b.is_available ? '18px' : '0px'});"></span></button></td></tr>`).join("");
 }
 async function toggleBookAvailability(bookId) {
 const book = state.books.find(b => b.id === bookId);
@@ -1302,7 +1311,7 @@ const barcode = document.getElementById("add-barcode").value.trim();
 const location = `Zal: ${hall} | Javon: ${rack} | Tokcha: ${shelf}`;
 // ✅ YANGI: Barcode validatsiyasi
 if (!barcode || barcode.length < 8) {
-showToast("Shtrix-kod kamida 8 belgidan iborat bo'lishi kerak!", "error");
+showToast("Ştrix-kod kamida 8 belgidan iborat boʼlishi kerak!", "error");
 return;
 }
 // ✅ YANGI: Duplikat tekshiruvi
@@ -1317,17 +1326,17 @@ const res = await fetchWithTimeout(`${API_BASE}/books`, { method: "POST", header
 if (res.ok) { const created = await res.json(); if (created.id) newBook = normalizeBook(created, state.books.length); }
 else {
 const err = await res.json();
-showToast(err.detail || "Kitob qo'shishda xatolik", "error");
+showToast(err.detail || "Kitob qoʼshishda xatolik", "error");
 return;
 }
 } catch (err) {
-showToast("Server bilan aloqa yo'q", "error");
+showToast("Server bilan aloqa yoʼq", "error");
 return;
 }
 }
 state.books.unshift(newBook); e.target.reset(); closeAddBookModal();
 renderAdminView(); renderCategories(); renderBooks();
-showToast(`"${title}" kutubxona fondiga qo'shildi! (Shtrix: ${barcode})`, "success");
+showToast(`"${title}" kutubxona fondiga qoʼshildi! (Ştrix: ${barcode})`, "success");
 }
 async function handleNfcConfirmSubmit(e) {
 e.preventDefault();
@@ -1354,7 +1363,7 @@ const cfg = map[type] || map.info;
 const el = document.createElement("div");
 el.className = `toast-in pointer-events-auto relative overflow-hidden rounded-2xl ${cfg.bg} text-white shadow-elevated px-4 py-3.5 flex items-center gap-3`;
 el.innerHTML = `${cfg.icon}<span class="text-xs sm:text-sm font-medium flex-1 leading-snug">${escapeHtml(message)}</span><button type="button" onclick="this.parentElement.remove()" class="text-white/60 hover:text-white text-lg leading-none">&times;</button><div class="toast-progress absolute bottom-0 left-0 h-1 ${cfg.bar}"></div>`;
-container.appendChild(el);
+container.appendÇild(el);
 setTimeout(() => { el.classList.replace("toast-in", "toast-out"); setTimeout(() => el.remove(), 250); }, 4200);
 }
 function openBookReader(bookId) {
@@ -1376,32 +1385,32 @@ function openBookReader(bookId) {
     const authorEl = document.createElement("p");
     authorEl.textContent = book.author;
     authorEl.style.cssText = "font-size:0.75rem;color:#cbd5e1;margin:4px 0 0 0;";
-    header.appendChild(titleEl);
-    header.appendChild(authorEl);
+    header.appendÇild(titleEl);
+    header.appendÇild(authorEl);
     const closeBtn = document.createElement("button");
     closeBtn.textContent = "x";
     closeBtn.onclick = closePdfReader;
     closeBtn.style.cssText = "padding:8px;border-radius:9999px;background:transparent;border:none;color:white;font-size:1.5rem;cursor:pointer;";
-    header.appendChild(closeBtn);
+    header.appendÇild(closeBtn);
     const viewer = document.createElement("div");
     viewer.style.cssText = "flex:1;overflow:auto;background:#f3f4f6;padding:16px;";
     const iframe = document.createElement("iframe");
     iframe.src = pdfUrl;
     iframe.type = "application/pdf";
     iframe.style.cssText = "width:100%;height:70vh;border:0;border-radius:12px;background:white;";
-    viewer.appendChild(iframe);
+    viewer.appendÇild(iframe);
     const footer = document.createElement("div");
     footer.style.cssText = "padding:12px 24px;background:#fffbeb;border-top:1px solid #fde68a;";
     const footerText = document.createElement("p");
     footerText.textContent = "Bu kitobning birinchi 15% sahifasi (preview). Barcha kitobni kutubxonadan oling.";
     footerText.style.cssText = "color:#92400e;font-size:0.875rem;margin:0;";
-    footer.appendChild(footerText);
-    container.appendChild(header);
-    container.appendChild(viewer);
-    container.appendChild(footer);
-    modal.appendChild(container);
+    footer.appendÇild(footerText);
+    container.appendÇild(header);
+    container.appendÇild(viewer);
+    container.appendÇild(footer);
+    modal.appendÇild(container);
     modal.onclick = function(e) { if (e.target === modal) closePdfReader(); };
-    document.body.appendChild(modal);
+    document.body.appendÇild(modal);
     showToast(book.title + " ochilmoqda...", "info");
 }
 
@@ -1440,19 +1449,19 @@ const errBox = document.getElementById("register-error");
 const successBox = document.getElementById("register-success");
 const btn = document.getElementById("register-submit-btn");
 errBox.classList.add("hidden"); successBox.classList.add("hidden");
-if (password.length < 6) { errBox.textContent = "Parol kamida 6 belgidan iborat bo'lishi kerak!"; errBox.classList.remove("hidden"); return; }
+if (password.length < 6) { errBox.textContent = "Parol kamida 6 belgidan iborat boʼlishi kerak!"; errBox.classList.remove("hidden"); return; }
 if (password !== passwordConfirm) { errBox.textContent = "Parollar mos kelmadi!"; errBox.classList.remove("hidden"); return; }
-if (!/^[a-zA-Z0-9_]+$/.test(username)) { errBox.textContent = "Username faqat harf, raqam va _ belgisidan iborat bo'lishi kerak!"; errBox.classList.remove("hidden"); return; }
-if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(email)) { errBox.textContent = "Email formati noto'g'ri!"; errBox.classList.remove("hidden"); return; }
+if (!/^[a-zA-Z0-9_]+$/.test(username)) { errBox.textContent = "Username faqat harf, raqam va _ belgisidan iborat boʼlishi kerak!"; errBox.classList.remove("hidden"); return; }
+if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(email)) { errBox.textContent = "Email formati notoʼgʼri!"; errBox.classList.remove("hidden"); return; }
 btn.disabled = true; btn.innerHTML = `<span class="w-4 h-4 border-2 border-white/40 border-t-white rounded-full animate-spin inline-block"></span><span class="ml-2">Yaratilmoqda...</span>`;
 try {
 const res = await fetch(`${API_BASE}/register`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ full_name: fullname, username, email, student_id: studentId || null, password }) });
 const data = await res.json();
-if (!res.ok) throw new Error(data.detail || "Ro'yxatdan o'tishda xatolik");
-successBox.textContent = "✅ Muvaffaqiyatli ro'yxatdan o'tdingiz!"; successBox.classList.remove("hidden");
-setTimeout(() => { closeRegisterModal(); openLoginModal("Ro'yxatdan o'tdingiz! Endi login va parolingiz bilan kiring."); document.getElementById("login-username").value = username; }, 2000);
+if (!res.ok) throw new Error(data.detail || "Roʼyxatdan oʼtishda xatolik");
+successBox.textContent = "✅ Muvaffaqiyatli roʼyxatdan oʼtdingiz!"; successBox.classList.remove("hidden");
+setTimeout(() => { closeRegisterModal(); openLoginModal("Roʼyxatdan oʼtdingiz! Endi login va parolingiz bilan kiring."); document.getElementById("login-username").value = username; }, 2000);
 } catch (err) { errBox.textContent = "❌ " + err.message; errBox.classList.remove("hidden"); }
-finally { btn.disabled = false; btn.innerHTML = `<span>Ro'yxatdan o'tish</span>`; }
+finally { btn.disabled = false; btn.innerHTML = `<span>Roʼyxatdan oʼtish</span>`; }
 }
 async function joinQueue(bookId) {
 if (!state.user) { openLoginModal("Navbatga yozilish uchun tizimga kiring."); return; }
@@ -1462,7 +1471,7 @@ try {
 const res = await fetch(`${API_BASE}/queue/join`, { method: "POST", headers: { "Content-Type": "application/json", "Authorization": `Bearer ${state.token}` }, body: JSON.stringify({ book_id: bookId }) });
 const data = await res.json();
 if (!res.ok) throw new Error(data.detail || "Xatolik");
-showToast(`✅ Navbatga yozildingiz! O'rningiz: ${data.position}`, "success");
+showToast(`✅ Navbatga yozildingiz! Örningiz: ${data.position}`, "success");
 await loadBooks();
 } catch (err) { showToast(`❌ ${err.message}`, "error"); }
 }
@@ -1476,6 +1485,52 @@ await loadBooks();
 }
 
 // FR-11: Profil boshqaruvi
+
+// FR-13: Oqish tarixi
+async function loadMyLoans() {
+  const state = window.state;
+  if (!state || !state.token) return;
+  try {
+    const res = await fetch(API_BASE + "/loans/my", {
+      headers: { "Authorization": "Bearer " + state.token }
+    });
+    if (res.ok) {
+      const loans = await res.json();
+      const list = document.getElementById("loans-history-list");
+      if (!list) return;
+      if (loans.length === 0) {
+        list.innerHTML = '<div class="p-6 rounded-xl bg-slate-50 text-center text-sm text-slate-500">Hozircha oqish tarixi yoq</div>';
+        return;
+      }
+      list.innerHTML = loans.map(l => {
+        const isReturned = l.returned_at !== null;
+        const isOverdue = l.is_overdue;
+        const checkout = new Date(l.checkout_date).toLocaleDateString('uz-UZ');
+        const due = l.due_date ? new Date(l.due_date).toLocaleDateString('uz-UZ') : '-';
+        const returned = l.returned_at ? new Date(l.returned_at).toLocaleDateString('uz-UZ') : '-';
+        let statusBadge = '';
+        if (isReturned) statusBadge = '<span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[10px] font-bold">✅ Qaytarildi</span>';
+        else if (isOverdue) statusBadge = '<span class="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 text-[10px] font-bold">⚠️ Muddati oʼtdi</span>';
+        else statusBadge = '<span class="px-2 py-0.5 rounded-full bg-gold-pale text-gold-dark text-[10px] font-bold">📖 Oqilmoqda</span>';
+        return `<div class="p-4 rounded-xl border border-slate-200/80 hover:border-gold/40 transition-colors">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex-1 min-w-0">
+              <h4 class="font-bold text-navy text-sm">${escapeHtml(l.title || '')}</h4>
+              <p class="text-xs text-slate-500 mt-0.5">${escapeHtml(l.author || '')}</p>
+              <div class="flex flex-wrap gap-2 mt-2 text-[11px] text-slate-600">
+                <span>📅 Olingan: ${checkout}</span>
+                <span>⏰ Qaytarish: ${due}</span>
+                ${isReturned ? `<span>✅ Qaytarildi: ${returned}</span>` : ''}
+              </div>
+            </div>
+            ${statusBadge}
+          </div>
+        </div>`;
+      }).join('');
+    }
+  } catch(e) { console.error("Tarix yuklash xatosi:", e); }
+}
+
 async function loadProfile() {
   const state = window.state;
   if (!state || !state.token) return;
@@ -1533,9 +1588,9 @@ async function changePassword() {
   const oldPass = document.getElementById("profile-old-pass").value;
   const newPass = document.getElementById("profile-new-pass").value;
   const confirmPass = document.getElementById("profile-confirm-pass").value;
-  if (!oldPass || !newPass || !confirmPass) { showToast("Barcha maydonlarni to'ldiring", "error"); return; }
+  if (!oldPass || !newPass || !confirmPass) { showToast("Barcha maydonlarni toʼldiring", "error"); return; }
   if (newPass !== confirmPass) { showToast("Yangi parollar mos kelmadi", "error"); return; }
-  if (newPass.length < 6) { showToast("Parol kamida 6 belgi bo'lishi kerak", "error"); return; }
+  if (newPass.length < 6) { showToast("Parol kamida 6 belgi boʼlishi kerak", "error"); return; }
   try {
     const res = await fetch(API_BASE + "/profile/password", {
       method: "PUT",
@@ -1544,7 +1599,7 @@ async function changePassword() {
     });
     const result = await res.json();
     if (res.ok) {
-      showToast("✅ Parol o'zgartirildi", "success");
+      showToast("✅ Parol oʼzgartirildi", "success");
       document.getElementById("profile-old-pass").value = "";
       document.getElementById("profile-new-pass").value = "";
       document.getElementById("profile-confirm-pass").value = "";
@@ -1598,8 +1653,8 @@ if (res.ok) state.myQueue = await res.json();
 </div>
 <div id="kb-barcode-reader" style="width:100%;border-radius:10px;overflow:hidden;background:#000;"></div>
 <div style="margin-top:12px;display:flex;gap:8px;">
-<input id="kb-manual-code" type="text" placeholder="ISBN / Shtrix-kod..." style="flex:1;padding:9px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#fff;">
-<button onclick="submitBarcodeCheckout(document.getElementById('kb-manual-code').value)" style="padding:9px 14px;background:#22c55e;color:#000;font-weight:bold;border:none;border-radius:8px;cursor:pointer;">Tasdiqlash</button>
+<input id="kb-manual-code" type="text" placeholder="ISBN / Ştrix-kod..." style="flex:1;padding:9px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#fff;">
+<button onclick="submitBarcodeÇeckout(document.getElementById('kb-manual-code').value)" style="padding:9px 14px;background:#22c55e;color:#000;font-weight:bold;border:none;border-radius:8px;cursor:pointer;">Tasdiqlash</button>
 </div>
 <div id="kb-scan-status" style="margin-top:12px;padding:10px;border-radius:8px;background:#1e293b;font-size:13px;">Kamerani kitob shtrix-kodiga tuting...</div>
 </div>
@@ -1643,10 +1698,10 @@ window.openBarcodeModal = async function(opts) {
                 lastTime = now;
                 playBeep();
                 document.getElementById("kb-manual-code").value = code;
-                submitBarcodeCheckout(code);
+                submitBarcodeÇeckout(code);
             }
         );
-        document.getElementById("kb-scan-status").innerText = "Shtrix-kodni ramkaga tuting...";
+        document.getElementById("kb-scan-status").innerText = "Ştrix-kodni ramkaga tuting...";
     } catch (e) {
         document.getElementById("kb-scan-status").innerText = "❌ Kamera xatosi: " + e;
     }
@@ -1659,7 +1714,7 @@ window.closeBarcodeModal = async function() {
     document.getElementById("kb-barcode-modal").style.display = "none";
 };
 
-window.submitBarcodeCheckout = async function(code) {
+window.submitBarcodeÇeckout = async function(code) {
     var clean = (code || "").trim();
     var box = document.getElementById("kb-scan-status");
     if (!clean) return;
