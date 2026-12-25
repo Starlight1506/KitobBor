@@ -24,7 +24,7 @@ fontFamily: {
 sans: ['"Plus Jakarta Sans"', 'sans-serif'],
 serif: ['"Playfair Display"', 'Georgia', 'serif']
 },
-boxŞadow: {
+boxShadow: {
 soft: '0 4px 20px -2px rgba(22, 48, 75, 0.06), 0 2px 6px -1px rgba(22, 48, 75, 0.04)',
 elevated: '0 16px 36px -8px rgba(22, 48, 75, 0.14), 0 4px 12px -2px rgba(184, 148, 68, 0.10)',
 floating: '0 18px 34px -8px rgba(22, 48, 75, 0.18), 0 4px 10px -2px rgba(22, 48, 75, 0.06)'
@@ -1371,7 +1371,7 @@ const cfg = map[type] || map.info;
 const el = document.createElement("div");
 el.className = `toast-in pointer-events-auto relative overflow-hidden rounded-2xl ${cfg.bg} text-white shadow-elevated px-4 py-3.5 flex items-center gap-3`;
 el.innerHTML = `${cfg.icon}<span class="text-xs sm:text-sm font-medium flex-1 leading-snug">${escapeHtml(message)}</span><button type="button" onclick="this.parentElement.remove()" class="text-white/60 hover:text-white text-lg leading-none">&times;</button><div class="toast-progress absolute bottom-0 left-0 h-1 ${cfg.bar}"></div>`;
-container.appendÇild(el);
+container.appendChild(el);
 setTimeout(() => { el.classList.replace("toast-in", "toast-out"); setTimeout(() => el.remove(), 250); }, 4200);
 }
 function openBookReader(bookId) {
@@ -1393,32 +1393,32 @@ function openBookReader(bookId) {
     const authorEl = document.createElement("p");
     authorEl.textContent = book.author;
     authorEl.style.cssText = "font-size:0.75rem;color:#cbd5e1;margin:4px 0 0 0;";
-    header.appendÇild(titleEl);
-    header.appendÇild(authorEl);
+    header.appendChild(titleEl);
+    header.appendChild(authorEl);
     const closeBtn = document.createElement("button");
     closeBtn.textContent = "x";
     closeBtn.onclick = closePdfReader;
     closeBtn.style.cssText = "padding:8px;border-radius:9999px;background:transparent;border:none;color:white;font-size:1.5rem;cursor:pointer;";
-    header.appendÇild(closeBtn);
+    header.appendChild(closeBtn);
     const viewer = document.createElement("div");
     viewer.style.cssText = "flex:1;overflow:auto;background:#f3f4f6;padding:16px;";
     const iframe = document.createElement("iframe");
     iframe.src = pdfUrl;
     iframe.type = "application/pdf";
     iframe.style.cssText = "width:100%;height:70vh;border:0;border-radius:12px;background:white;";
-    viewer.appendÇild(iframe);
+    viewer.appendChild(iframe);
     const footer = document.createElement("div");
     footer.style.cssText = "padding:12px 24px;background:#fffbeb;border-top:1px solid #fde68a;";
     const footerText = document.createElement("p");
     footerText.textContent = "Bu kitobning birinchi 15% sahifasi (preview). Barcha kitobni kutubxonadan oling.";
     footerText.style.cssText = "color:#92400e;font-size:0.875rem;margin:0;";
-    footer.appendÇild(footerText);
-    container.appendÇild(header);
-    container.appendÇild(viewer);
-    container.appendÇild(footer);
-    modal.appendÇild(container);
+    footer.appendChild(footerText);
+    container.appendChild(header);
+    container.appendChild(viewer);
+    container.appendChild(footer);
+    modal.appendChild(container);
     modal.onclick = function(e) { if (e.target === modal) closePdfReader(); };
-    document.body.appendÇild(modal);
+    document.body.appendChild(modal);
     showToast(book.title + " ochilmoqda...", "info");
 }
 
@@ -1669,7 +1669,7 @@ async function loadMyQueue() {
 <div id="kb-barcode-reader" style="width:100%;border-radius:10px;overflow:hidden;background:#000;"></div>
 <div style="margin-top:12px;display:flex;gap:8px;">
 <input id="kb-manual-code" type="text" placeholder="ISBN / Ştrix-kod..." style="flex:1;padding:9px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#fff;">
-<button onclick="submitBarcodeÇeckout(document.getElementById('kb-manual-code').value)" style="padding:9px 14px;background:#22c55e;color:#000;font-weight:bold;border:none;border-radius:8px;cursor:pointer;">Tasdiqlash</button>
+<button onclick="submitBarcodeCheckout(document.getElementById('kb-manual-code').value)" style="padding:9px 14px;background:#22c55e;color:#000;font-weight:bold;border:none;border-radius:8px;cursor:pointer;">Tasdiqlash</button>
 </div>
 <div id="kb-scan-status" style="margin-top:12px;padding:10px;border-radius:8px;background:#1e293b;font-size:13px;">Kamerani kitob shtrix-kodiga tuting...</div>
 </div>
@@ -1713,7 +1713,7 @@ window.openBarcodeModal = async function(opts) {
                 lastTime = now;
                 playBeep();
                 document.getElementById("kb-manual-code").value = code;
-                submitBarcodeÇeckout(code);
+                submitBarcodeCheckout(code);
             }
         );
         document.getElementById("kb-scan-status").innerText = "Ştrix-kodni ramkaga tuting...";
@@ -1729,7 +1729,7 @@ window.closeBarcodeModal = async function() {
     document.getElementById("kb-barcode-modal").style.display = "none";
 };
 
-window.submitBarcodeÇeckout = async function(code) {
+window.submitBarcodeCheckout = async function(code) {
     var clean = (code || "").trim();
     var box = document.getElementById("kb-scan-status");
     if (!clean) return;
