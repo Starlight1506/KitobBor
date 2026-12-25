@@ -1498,6 +1498,12 @@ await loadBooks();
 async function loadMyLoans() {
   const state = window.state;
   if (!state || !state.token) return;
+  // Demo token bilan backend'ga so'rov yubormaslik
+  if (state.token.startsWith("demo-")) {
+    const list = document.getElementById("loans-history-list");
+    if (list) list.innerHTML = '<div class="p-6 rounded-xl bg-slate-50 text-center text-sm text-slate-500">Demo rejimda oʼqish tarixi mavjud emas</div>';
+    return;
+  }
   try {
     const res = await fetch(API_BASE + "/loans/my", {
       headers: { "Authorization": "Bearer " + state.token }
@@ -1642,11 +1648,12 @@ async function bindNFC() {
 }
 
 async function loadMyQueue() {
-if (!state.token) return;
-try {
-const res = await fetch(`${API_BASE}/queue/my`, { headers: { "Authorization": `Bearer ${state.token}` } });
-if (res.ok) state.myQueue = await res.json();
-} catch (_) {}
+  if (!state.token) return;
+  if (state.token.startsWith("demo-")) { state.myQueue = []; return; }
+  try {
+    const res = await fetch(`${API_BASE}/queue/my`, { headers: { "Authorization": `Bearer ${state.token}` } });
+    if (res.ok) state.myQueue = await res.json();
+  } catch (_) {}
 }
 </script>
 <!-- ==================== BARCODE SCANNER ==================== -->
