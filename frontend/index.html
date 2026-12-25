@@ -900,7 +900,15 @@ const activeBtn = document.getElementById(`nav-${view}`);
 if (activeBtn) { activeBtn.classList.add("bg-navy", "text-white", "shadow-xs"); activeBtn.classList.remove("text-slate-600"); }
 }
 function scrollToCatalog() { document.getElementById("catalog-section").scrollIntoView({ behavior: "smooth" }); }
-function handleCabinetNav() { if (!state.user) { openLoginModal("Mening kabinetim boʼlimiga kirish uchun tizimga kiring."); return; } switchView("cabinet"); }
+function handleCabinetNav() {
+  if (!state.user) { openLoginModal("Mening kabinetim boʼlimiga kirish uchun tizimga kiring."); return; }
+  const role = state.user.role;
+  if (role === "admin" || role === "super_admin") {
+    switchView("admin");
+  } else {
+    switchView("cabinet");
+  }
+}
 function renderCategories() {
 document.getElementById("category-list").innerHTML = CATEGORIES.map(cat => {
 const count = cat.id === "Barchasi" ? state.books.length : state.books.filter(b => b.category === cat.id).length;
