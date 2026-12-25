@@ -234,6 +234,11 @@
   window.loadMyQueue = async function () {
     const state = getState();
     if (!state || !state.token) return;
+    // Demo token bilan backend'ga so'rov yubormaslik
+    if (state.token.startsWith("demo-")) {
+      state.myQueue = [];
+      return;
+    }
     try {
       const res = await fetch(`${API_BASE}/queue/my`, {
         headers: { "Authorization": `Bearer ${state.token}` }
@@ -242,7 +247,7 @@
         state.myQueue = await res.json();
       }
     } catch (_) {}
-  };
+  };;
 
   // ================= BRON QILISH (AC-04.3: Bron limiti) =================
   window.reserveBook = async function (bookId) {
