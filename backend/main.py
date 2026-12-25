@@ -674,6 +674,7 @@ def return_loan(loan_id: int, current_user: dict = Depends(get_current_user)):
     return {"message": msg, "auto_reserved_user": next_user}
 
 
+
 # ============================================================
 # TELEGRAM BOT
 # ============================================================
@@ -687,11 +688,7 @@ async def send_telegram_message(chat_id: str, text: str) -> bool:
     try:
         url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
         async with httpx.AsyncClient() as client:
-            res = await client.post(url, json={
-                "chat_id": chat_id,
-                "text": text,
-                "parse_mode": "HTML"
-            }, timeout=10)
+            res = await client.post(url, json={"chat_id": chat_id, "text": text, "parse_mode": "HTML"}, timeout=10)
         return res.status_code == 200
     except Exception as e:
         logger.error(f"Telegram xatosi: {e}")
@@ -710,7 +707,7 @@ def bind_telegram(data: dict, current_user: dict = Depends(get_current_user)):
     conn.commit()
     cur.close()
     conn.close()
-    return {"message": "Telegram muvaffaqiyatli ulandi!", "chat_id": chat_id}
+    return {"message": "Telegram ulandi!", "chat_id": chat_id}
 
 @app.get("/api/profile/telegram/test", tags=["Profile"])
 async def test_telegram(current_user: dict = Depends(get_current_user)):
@@ -726,120 +723,10 @@ async def test_telegram(current_user: dict = Depends(get_current_user)):
         raise HTTPException(400, "Avval Telegram chat_id ni bog'lang")
     success = await send_telegram_message(
         row["telegram_chat_id"],
-        "✅ <b>KitobBor</b> tizimiga muvaffaqiyatli ulandingiz!\n\nEndi siz:\n• Bron eslatmalarini\n• Qaytarish ogohlantirishlarini\n• Navbat xabarlarini\n\nTelegram orqali olasiz."
+        "✅ <b>KitobBor</b> tizimiga muvaffaqiyatli ulandingiz!"
     )
     if success:
         return {"message": "Test xabar yuborildi!"}
     else:
         raise HTTPException(500, "Telegram xatosi. Bot token'ni tekshiring.")
-
-# ============================================================
-# HEALTH
-# ============================================================
-@app.get("/", tags=["Health"])
-def root():
-    return {"message": "KitobBor Backend ishlab turibdi!", "status": "ok"}
-
-@app.get("/api/health", tags=["Health"])
-def health_check():
-    return {"status": "healthy", "timestamp": datetime.now(timezone.utc).isoformat()}
-
-# ============================================================
-# TELEGRAM BOT
-# ============================================================
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
-
-async def send_telegram_message(chat_id: str, text: str) -> bool:
-    if not TELEGRAM_BOT_TOKEN:
-        logger.warning("TELEGRAM_BOT_TOKEN o'rnatilmagan")
-        return False
-    try:
-        url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-        async with httpx.AsyncClient() as client:
-            res = await client.post(url, json={"chat_id": chat_id, "text": text, "parse_mode": "HTML"}, timeout=10)
-        return res.status_code == 200
-    except Exception as e:
-        logger.error(f"Telegram xatosi: {e}")
-        return False
-
-@app.put("/api/profile/telegram", tags=["Profile"])
-def bind_telegram(data: dict, current_user: dict = Depends(get_current_user)):
-    user_id = int(current_user["sub"])
-    chat_id = data.get("chat_id", "").strip()
-    if not chat_id:
-        raise HTTPException(400, "Chat ID bo'sh bo'lishi mumkin emas")
-    conn = get_db_connection()
-    cur = conn.cursor(cursor_factory=RealDictCursor)
-    cur.execute("UPDATE users SET telegram_chat_id = %s WHERE id = %s", (chat_id, user_id))
-    conn.commit()
-    cur.close()
-    conn.close()
-    return {"message": "Telegram ulandi!", "chat_id": chat_id}
-
-@app.get("/api/profile/telegram/test", tags=["Profile"])
-async def test_telegram(current_user: dict = Depends(get_current_user)):
-    user_id = int(current_user["sub"])
-    conn = get_db_connection()
-    cur = conn.cursor(cursor_factory=RealDictCursor)
-    cur.execute("SELECT telegram_chat_id FROM users WHERE id = %s", (user_id,))
-    row = cur.fetchone()
-    cur.close()
-    conn.close()
-    if not row or not row["telegram_chat_id"]:
-        raise HTTPException(400, "Avval Telegram chat_id ni bog'lang")
-    success = await send_telegram_message(row["telegram_chat_id"], "✅ KitobBor test xabari!")
-    if success:
-        return {"message": "Test xabar yuborildi!"}
-    else:
-        raise HTTPException(500, "Telegram xatosi")
-
-
-# ============================================================
-# TELEGRAM BOT
-# ============================================================
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
-
-async def send_telegram_message(chat_id: str, text: str) -> bool:
-    if not TELEGRAM_BOT_TOKEN:
-        logger.warning("TELEGRAM_BOT_TOKEN o'rnatilmagan")
-        return False
-    try:
-        url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-        async with httpx.AsyncClient() as client:
-            res = await client.post(url, json={"chat_id": chat_id, "text": text, "parse_mode": "HTML"}, timeout=10)
-        return res.status_code == 200
-    except Exception as e:
-        logger.error(f"Telegram xatosi: {e}")
-        return False
-
-@app.put("/api/profile/telegram", tags=["Profile"])
-def bind_telegram(data: dict, current_user: dict = Depends(get_current_user)):
-    user_id = int(current_user["sub"])
-    chat_id = data.get("chat_id", "").strip()
-    if not chat_id:
-        raise HTTPException(400, "Chat ID bo'sh bo'lishi mumkin emas")
-    conn = get_db_connection()
-    cur = conn.cursor(cursor_factory=RealDictCursor)
-    cur.execute("UPDATE users SET telegram_chat_id = %s WHERE id = %s", (chat_id, user_id))
-    conn.commit()
-    cur.close()
-    conn.close()
-    return {"message": "Telegram ulandi!", "chat_id": chat_id}
-
-@app.get("/api/profile/telegram/test", tags=["Profile"])
-async def test_telegram(current_user: dict = Depends(get_current_user)):
-    user_id = int(current_user["sub"])
-    conn = get_db_connection()
-    cur = conn.cursor(cursor_factory=RealDictCursor)
-    cur.execute("SELECT telegram_chat_id FROM users WHERE id = %s", (user_id,))
-    row = cur.fetchone()
-    cur.close()
-    conn.close()
-    if not row or not row["telegram_chat_id"]:
-        raise HTTPException(400, "Avval Telegram chat_id ni bog'lang")
-    success = await send_telegram_message(row["telegram_chat_id"], "✅ KitobBor test xabari!")
-    if success:
-        return {"message": "Test xabar yuborildi!"}
-    else:
-        raise HTTPException(500, "Telegram xatosi")
 
