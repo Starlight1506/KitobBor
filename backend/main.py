@@ -761,13 +761,6 @@ async def bot_webhook(update: dict):
         text = (msg.get("text") or "").strip()
 
         if text == "/start":
-            kb = {"inline_keyboard": [
-                [{"text": "🔍 Qidiruv", "callback_data": "search"},
-                 {"text": "📚 Katalog", "callback_data": "catalog"}],
-                [{"text": "📖 Faol bronlarim", "callback_data": "active_loans"},
-                 {"text": "📋 Bron tarixi", "callback_data": "loan_history"}],
-                [{"text": "👤 Profil", "callback_data": "profile"},
-                 {"text": "📞 Kontakt", "callback_data": "contact"}]]}
             send_telegram_message(chat_id,
                 "📚 <b>KitobBor'ga xush kelibsiz!</b>\n\n"
                 "Bizda sizni nima kutmoqda:\n"
@@ -777,8 +770,7 @@ async def bot_webhook(update: dict):
                 "📋 Band kitoblarga navbat tizimi\n"
                 "💎 Kredit tizimi — har bir kitob uchun\n"
                 "📱 NFC karta — kitobni 3 soniyada olish\n\n"
-                "Quyidagi menyuni tanlang 👇",
-                reply_markup=kb)
+                "Quyidagi menyuni tanlang 👇")
             return {"ok": True}
 
         if text.startswith("/qidiruv"):
