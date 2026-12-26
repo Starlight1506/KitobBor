@@ -762,7 +762,7 @@ async def bot_webhook(update: dict):
                  {"text": "📞 Kontakt", "callback_data": "contact"}]
             ]
         }
-        await send_telegram_message(
+        send_telegram_message(
             str(chat_id),
             "📚 <b>KitobBor</b> ga xush kelibsiz!\n\nQuyidagi menyudan foydalaning:",
             reply_markup=keyboard
@@ -798,9 +798,9 @@ async def bot_callback(update: dict):
             msg += f"💎 Kredit: <b>{user['credits']}</b>\n"
             msg += f"🪙 Coin: <b>{user['coins']}</b>\n"
             msg += f"⚠️ Ogohlantirish: {user['warnings']}/3"
-            await send_telegram_message(str(chat_id), msg)
+            send_telegram_message(str(chat_id), msg)
         else:
-            await send_telegram_message(str(chat_id), "❌ Profil topilmadi. Avval saytda Telegram'ni ulang.")
+            send_telegram_message(str(chat_id), "❌ Profil topilmadi. Avval saytda Telegram'ni ulang.")
         return {"ok": True}
     
     # Kontakt
@@ -809,27 +809,27 @@ async def bot_callback(update: dict):
         msg += "Tel: +998 90 671 50 6\n"
         msg += "Telegram: @xoja1506\n\n"
         msg += "Savollaringiz bo'lsa, yuqoridagi raqamlarga murojaat qiling."
-        await send_telegram_message(str(chat_id), msg)
+        send_telegram_message(str(chat_id), msg)
         return {"ok": True}
     
     # Qidiruv (placeholder)
     if data == "search":
-        await send_telegram_message(str(chat_id), "🔍 Qidiruv: Kitob nomini yozing (tez orada qo'shiladi)")
+        send_telegram_message(str(chat_id), "🔍 Qidiruv: Kitob nomini yozing (tez orada qo'shiladi)")
         return {"ok": True}
     
     # Katalog (placeholder)
     if data == "catalog":
-        await send_telegram_message(str(chat_id), "📚 Katalog: Janr tanlang (tez orada qo'shiladi)")
+        send_telegram_message(str(chat_id), "📚 Katalog: Janr tanlang (tez orada qo'shiladi)")
         return {"ok": True}
     
     # Faol bronlar (placeholder)
     if data == "active_loans":
-        await send_telegram_message(str(chat_id), "📖 Faol bronlar: (tez orada qo'shiladi)")
+        send_telegram_message(str(chat_id), "📖 Faol bronlar: (tez orada qo'shiladi)")
         return {"ok": True}
     
     # Bron tarixi (placeholder)
     if data == "loan_history":
-        await send_telegram_message(str(chat_id), "📋 Bron tarixi: (tez orada qo'shiladi)")
+        send_telegram_message(str(chat_id), "📋 Bron tarixi: (tez orada qo'shiladi)")
         return {"ok": True}
     
     return {"ok": True}
