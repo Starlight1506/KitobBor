@@ -681,14 +681,17 @@ def return_loan(loan_id: int, current_user: dict = Depends(get_current_user)):
 # ============================================================
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 
-def send_telegram_message(chat_id: str, text: str) -> bool:
+def send_telegram_message(chat_id: str, text: str, reply_markup: dict = None) -> bool:
     """Telegram bot orqali xabar yuborish (urllib - dependency yo'q)"""
     if not TELEGRAM_BOT_TOKEN:
         logger.warning("TELEGRAM_BOT_TOKEN o'rnatilmagan")
         return False
     try:
         url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-        payload = json.dumps({"chat_id": chat_id, "text": text, "parse_mode": "HTML"}).encode("utf-8")
+        body = {"chat_id": chat_id, "text": text, "parse_mode": "HTML"}
+        if reply_markup:
+            body["reply_markup"] = reply_markup
+        payload = json.dumps(body).encode("utf-8")
         req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=10) as resp:
             return resp.status == 200
