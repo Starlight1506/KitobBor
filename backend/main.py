@@ -629,6 +629,7 @@ def get_my_loans(current_user: dict = Depends(get_current_user)):
 
 @app.post("/api/loans/{loan_id}/return", tags=["Loans"])
 def return_loan(loan_id: int, current_user: dict = Depends(get_current_user)):
+    """Kitobni qaytarish + avtomatik kredit + navbat xabari"""
     user_id = int(current_user["sub"])
     conn = get_db_connection()
     cur = conn.cursor(cursor_factory=RealDictCursor)
