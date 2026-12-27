@@ -545,19 +545,13 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div class="w-10 h-10 rounded-xl bg-navy text-gold-light flex items-center justify-center shrink-0">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg>
 </div>
-<div>
-<h3 class="font-bold text-base text-navy">NFC Tasdiqlash</h3>
-<p class="text-xs text-slate-500">POST /api/nfc/confirm</p>
+<div><h3 class="font-bold text-base text-navy">NFC Terminal</h3><p class="text-xs text-slate-500">Olish va Qaytarish</p></div>
 </div>
+<div class="grid grid-cols-2 gap-2">
+<button type="button" onclick="openNfcModal('pickup')" class="py-3 rounded-full bg-navy hover:bg-navy-dark text-white text-xs font-bold shadow-xs transition-all active:scale-95">📥 Olish</button>
+<button type="button" onclick="openNfcModal('return')" class="py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-xs transition-all active:scale-95">📤 Qaytarish</button>
 </div>
-<p class="text-xs text-slate-600 leading-relaxed">Talabaning NFC karta UID raqamini kiriting va bron qilingan kitobni topshirishni tasdiqlang.</p>
-<form onsubmit="handleNfcConfirmSubmit(event)" class="space-y-3.5">
-<div>
-<label class="block text-xs font-bold text-navy mb-1">Talaba NFC UID</label>
-<input type="text" id="admin-nfc-uid" required placeholder="Masalan: NFC-KB-2026-01" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 font-mono text-sm focus:border-gold focus:outline-none"/>
-</div>
-<button type="submit" id="admin-nfc-btn" class="w-full py-3 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-bold shadow-xs transition-all active:scale-95">NFC orqali tasdiqlash</button>
-</form>
+<p class="text-[11px] text-slate-500 leading-relaxed">Talaba kelganda kartani tekkizadi. "Olish" — bronni topshiradi. "Qaytarish" — kitobni qabul qilib, kredit +10 va navbatga xabar beradi.</p>
 </div>
 
 <div class="bg-white rounded-2xl p-6 shadow-soft border border-gold/35 space-y-4">
