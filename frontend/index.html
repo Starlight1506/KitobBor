@@ -431,7 +431,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
     </div>
   </div>
 
-<div class="bg-white rounded-2xl p-6 shadow-soft border border-slate-200/70">
+<div data-section="telegram" class="bg-white rounded-2xl p-6 shadow-soft border border-slate-200/70">
   <div class="flex items-center justify-between mb-5">
     <h3 class="font-bold text-lg text-navy">📱 Telegram ulanish</h3>
     <button type="button" onclick="bindTelegram()" class="px-4 py-2 rounded-full bg-blue-500 hover:bg-blue-600 text-white text-xs font-bold transition-colors">🔗 Ulash</button>
@@ -558,6 +558,27 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </div>
 <button type="submit" id="admin-nfc-btn" class="w-full py-3 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-bold shadow-xs transition-all active:scale-95">NFC orqali tasdiqlash</button>
 </form>
+</div>
+
+<div class="bg-white rounded-2xl p-6 shadow-soft border border-gold/35 space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-emerald-500 text-white flex items-center justify-center shrink-0">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+</div>
+<div>
+<h3 class="font-bold text-base text-navy">Kitob Qaytarish</h3>
+<p class="text-xs text-slate-500">Talaba NFC UID orqali</p>
+</div>
+</div>
+<p class="text-xs text-slate-600 leading-relaxed">Talabaning NFC karta UID raqamini kiriting va uning faol bronlarini ko'ring. "Qaytarish" tugmasini bosganingizda kitob avtomatik qaytariladi, kredit +10 qo'shiladi va navbatdagi talabaga xabar yuboriladi.</p>
+<form onsubmit="handleAdminReturnSubmit(event)" class="space-y-3.5">
+<div>
+<label class="block text-xs font-bold text-navy mb-1">Talaba NFC UID</label>
+<input type="text" id="admin-return-uid" required placeholder="Masalan: 912F7716" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 font-mono text-sm focus:border-gold focus:outline-none"/>
+</div>
+<button type="submit" id="admin-return-btn" class="w-full py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-sm font-bold shadow-xs transition-all active:scale-95">🔍 Bronlarni ko'rish</button>
+</form>
+<div id="admin-return-list" class="space-y-3"></div>
 </div>
 </div>
 </section>
@@ -1270,6 +1291,10 @@ showToast("Tizimdan chiqdingiz.", "info");
 function handleHeroAuthBtn() { if (state.user) switchView("cabinet"); else openLoginModal(); }
 function toggleUserDropdown() { document.getElementById("user-dropdown").classList.toggle("hidden"); }
 function renderCabinetView() {
+  if (!state.user) return;
+  const isAdmin = state.user.role === "admin" || state.user.role === "super_admin";
+  const telegramSection = document.querySelector('[data-section="telegram"]');
+  if (telegramSection) telegramSection.style.display = isAdmin ? "block" : "none";
 if (!state.user) return;
 setTimeout(loadProfile, 100);
   setTimeout(loadMyLoans, 200);
@@ -1377,6 +1402,74 @@ if (state.isOnline && state.token) { try { await fetchWithTimeout(`${API_BASE}/n
 state.nfcConfirmedCount += 1; e.target.reset(); renderAdminView();
 showToast(`NFC (${uid}) orqali kitob topshirish muvaffaqiyatli tasdiqlandi!`, "success");
 }
+
+
+async function handleAdminReturnSubmit(e) {
+  e.preventDefault();
+  const uid = document.getElementById("admin-return-uid").value.trim();
+  if (!uid) return;
+  
+  const btn = document.getElementById("admin-return-btn");
+  btn.disabled = true;
+  btn.innerHTML = "⏳ Qidirilmoqda...";
+  
+  try {
+    const res = await fetch(`${API_BASE}/admin/returns/${uid}`, {
+      headers: { "Authorization": `Bearer ${state.token}` }
+    });
+    const data = await res.json();
+    
+    if (res.ok) {
+      const list = document.getElementById("admin-return-list");
+      if (data.loans && data.loans.length > 0) {
+        list.innerHTML = data.loans.map(l => `
+          <div class="p-4 rounded-xl border border-slate-200 bg-slate-50">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex-1">
+                <h4 class="font-bold text-navy">${l.title}</h4>
+                <p class="text-xs text-slate-500 mt-0.5">${l.author}</p>
+                <p class="text-xs text-slate-500 mt-1">📅 Olingan: ${l.checkout_date} · ⏰ Muddat: ${l.due_date}</p>
+              </div>
+              <button type="button" onclick="returnBook(${l.loan_id})" class="px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold transition-colors shrink-0">✅ Qaytarish</button>
+            </div>
+          </div>
+        `).join("");
+      } else {
+        list.innerHTML = '<div class="p-4 rounded-xl bg-slate-50 text-center text-sm text-slate-500">Faol bron topilmadi</div>';
+      }
+    } else {
+      showToast("❌ " + (data.detail || "Xatolik"), "error");
+    }
+  } catch (err) {
+    showToast("❌ Tarmoq xatosi", "error");
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = "🔍 Bronlarni ko'rish";
+  }
+}
+
+async function returnBook(loanId) {
+  if (!confirm("Bu kitobni qaytarishni tasdiqlaysizmi?")) return;
+  
+  try {
+    const res = await fetch(`${API_BASE}/loans/${loanId}/return`, {
+      method: "POST",
+      headers: { "Authorization": `Bearer ${state.token}` }
+    });
+    const data = await res.json();
+    
+    if (res.ok) {
+      showToast("✅ Kitob qaytarildi! Kredit +10, navbatga xabar yuborildi", "success");
+      document.getElementById("admin-return-list").innerHTML = "";
+      document.getElementById("admin-return-uid").value = "";
+    } else {
+      showToast("❌ " + (data.detail || "Xatolik"), "error");
+    }
+  } catch (err) {
+    showToast("❌ Tarmoq xatosi", "error");
+  }
+}
+
 function toggleMobileDrawer() {
 const drawer = document.getElementById("mobile-drawer");
 const open = drawer.style.maxHeight && drawer.style.maxHeight !== "0px";
