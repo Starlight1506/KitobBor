@@ -341,7 +341,32 @@ def cancel_reservation(book_id: int, current_user: dict = Depends(get_current_us
     conn.commit()
     cur.close()
     conn.close()
-    return {"message": "Bron bekor qilindi"}
+    # Kredit -10 va warnings +1
+    conn3 = get_db_connection()
+    cur3 = conn3.cursor(cursor_factory=RealDictCursor)
+    cur3.execute("SELECT reserved_by FROM books WHERE id = %s", (book_id,))
+    book_info = cur3.fetchone()
+    if book_info and book_info["reserved_by"]:
+        cur3.execute("SELECT id, credits, warnings FROM users WHERE username = %s", (book_info["reserved_by"],))
+        user_info = cur3.fetchone()
+        if user_info:
+            new_credits = max(0, user_info["credits"] - 10)
+            new_warnings = user_info["warnings"] + 1
+            blocked_until = None
+            # 3 marta ogohlantirish → 7 kun blok
+            if new_warnings >= 3:
+                from datetime import datetime, timedelta
+                blocked_until = datetime.now() + timedelta(days=7)
+                new_warnings = 0
+            cur3.execute("UPDATE users SET credits = %s, warnings = %s, blocked_until = %s WHERE id = %s",
+                        (new_credits, new_warnings, blocked_until, user_info["id"]))
+            conn3.commit()
+            if blocked_until:
+                logger.warning(f"User {user_info['id']} blocked for 7 days")
+    cur3.close()
+    conn3.close()
+    
+    return {"message": "Bron bekor qilindi", "credits_removed": 10}
 
 # ============================================================
 # NFC

@@ -1259,7 +1259,12 @@ const data = await res.json(); setServerStatus(true);
 finishLogin(data.user, data.access_token);
 showToast(`Xush kelibsiz, ${data.user.full_name || data.user.username}!`, "success");
 } catch (err) {
-if (err.message === "INVALID") { errBox.textContent = "Login yoki parol notoʼgʼri. Qayta urinib koʼring."; errBox.classList.remove("hidden"); }
+if (err.message === "INVALID") { if (err.status === 403) {
+            errBox.textContent = errData.detail || "Akkaunt bloklangan";
+        } else {
+            errBox.textContent = "Login yoki parol notoʼgʼri. Qayta urinib koʼring.";
+        }
+        errBox.classList.remove("hidden"); }
 else {
 if (username === "user" && password === "1234") { setServerStatus(false); finishLogin({ id: 2, username: "user", role: "user", full_name: "Talaba Demo", nfc_uid: "NFC-KB-2026-0412" }, "demo-jwt-user"); showToast("Talaba sifatida kirdingiz (Demo rejim)", "info"); }
 else if (username === "admin" && password === "admin123") { setServerStatus(false); finishLogin({ id: 1, username: "admin", role: "admin", full_name: "Kutubxonachi Admin", nfc_uid: "NFC-ADMIN-001" }, "demo-jwt-admin"); showToast("Admin sifatida kirdingiz (Demo rejim)", "info"); }
