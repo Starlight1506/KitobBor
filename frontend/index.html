@@ -489,91 +489,80 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </div>
 </section>
 <!-- ==================== VIEW 3: ADMIN PANEL ==================== -->
-<section id="view-admin" class="hidden flex-1 max-w-[1380px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
-<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-<div>
-<h2 class="font-extrabold text-2xl sm:text-3xl text-navy">Kutubxonachi Admin Paneli</h2>
-<p class="text-sm text-slate-500 mt-1">Fond nazorati, real vaqt statistikasi va NFC tasdiqlash</p>
+<section id="view-admin" class="hidden flex-1">
+<div class="flex min-h-screen">
+<!-- Sidebar -->
+<aside class="w-64 bg-[#0f2236] text-white flex flex-col fixed h-full">
+<div class="p-6 border-b border-white/10">
+<h2 class="text-xl font-bold">KitobBor</h2>
+<p class="text-xs text-white/60 mt-1">Admin Panel</p>
 </div>
-<button type="button" onclick="openAddBookModal()" class="px-6 py-3 rounded-full bg-gold hover:bg-gold-dark text-white text-sm font-bold shadow-soft transition-all active:scale-95 self-start">+ Yangi kitob qoʼshish</button>
+<nav class="flex-1 p-4 space-y-2">
+<a onclick="switchView('home')" class="block px-4 py-3 rounded-lg hover:bg-white/10 cursor-pointer text-sm">🏠 Bosh sahifa</a>
+<a class="block px-4 py-3 rounded-lg bg-white/10 text-sm font-semibold">📊 Boshqaruv</a>
+<a class="block px-4 py-3 rounded-lg hover:bg-white/10 cursor-pointer text-sm">📚 Kitoblar</a>
+<a class="block px-4 py-3 rounded-lg hover:bg-white/10 cursor-pointer text-sm">📋 Buyurtmalar</a>
+<a class="block px-4 py-3 rounded-lg hover:bg-white/10 cursor-pointer text-sm">👥 Talabalar</a>
+<a class="block px-4 py-3 rounded-lg hover:bg-white/10 cursor-pointer text-sm">📈 Hisobotlar</a>
+</nav>
+<div class="p-4 border-t border-white/10">
+<button onclick="logout()" class="w-full px-4 py-2 rounded-lg bg-rose-500/20 text-rose-300 hover:bg-rose-500/30 text-sm">🚪 Chiqish</button>
 </div>
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-<div class="bg-white rounded-2xl p-5 shadow-soft border border-slate-200/70">
-<p class="text-xs font-bold uppercase tracking-wider text-slate-400">Jami kitoblar</p>
-<p id="kpi-total" class="text-3xl font-extrabold text-navy mt-2">0</p>
-<p class="text-xs text-slate-500 mt-1">Elektron katalog fondi</p>
+</aside>
+
+<!-- Main Content -->
+<main class="flex-1 ml-64 p-8 bg-slate-50">
+<!-- KPI Cards -->
+<div class="grid grid-cols-4 gap-6 mb-8">
+<div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+<p class="text-sm text-slate-500 mb-2">Jami kitoblar</p>
+<p id="kpi-total" class="text-3xl font-bold text-navy">0</p>
 </div>
-<div class="bg-white rounded-2xl p-5 shadow-soft border border-slate-200/70">
-<p class="text-xs font-bold uppercase tracking-wider text-emerald-600">Mavjud</p>
-<p id="kpi-available" class="text-3xl font-extrabold text-emerald-600 mt-2">0</p>
-<p class="text-xs text-slate-500 mt-1">Bron qilishga tayyor</p>
+<div class="bg-amber-400 rounded-2xl p-6 shadow-sm">
+<p class="text-sm text-amber-900 mb-2">Bron qilingan</p>
+<p id="kpi-reserved" class="text-3xl font-bold text-amber-950">0</p>
 </div>
-<div class="bg-white rounded-2xl p-5 shadow-soft border border-slate-200/70">
-<p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Bron qilingan</p>
-<p id="kpi-reserved" class="text-3xl font-extrabold text-gold-dark mt-2">0</p>
-<p class="text-xs text-slate-500 mt-1">Talabalar qoʼlida / navbatda</p>
+<div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+<p class="text-sm text-slate-500 mb-2">Mavjud</p>
+<p id="kpi-available" class="text-3xl font-bold text-emerald-600">0</p>
 </div>
-<div class="bg-white rounded-2xl p-5 shadow-soft border border-slate-200/70">
-<p class="text-xs font-bold uppercase tracking-wider text-navy">NFC tasdiqlangan</p>
-<p id="kpi-nfc" class="text-3xl font-extrabold text-navy mt-2">142</p>
-<p class="text-xs text-slate-500 mt-1">Kontaktsiz topshirishlar</p>
+<div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+<p class="text-sm text-slate-500 mb-2">NFC tasdiqlangan</p>
+<p id="kpi-nfc" class="text-3xl font-bold text-navy">142</p>
 </div>
 </div>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-<div class="lg:col-span-8 bg-white rounded-2xl shadow-soft border border-slate-200/70 overflow-hidden">
-<div class="p-5 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-<h3 class="font-bold text-base text-navy">Kitoblar boshqaruvi</h3>
-<input type="text" id="admin-search-input" oninput="renderAdminTable()" placeholder="Jadvaldan qidirish..." class="px-4 py-2 rounded-xl border border-slate-200 text-sm text-navy focus:border-gold focus:outline-none w-full sm:w-64"/>
+
+<!-- Action Bar -->
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-bold text-navy">So'nggi buyurtmalar</h2>
+<button onclick="openAddBookModal()" class="px-6 py-2.5 rounded-lg bg-navy hover:bg-navy-dark text-white text-sm font-semibold">+ Yangi kitob</button>
 </div>
-<div class="overflow-x-auto">
-<table class="w-full text-left border-collapse text-sm">
-<thead>
-<tr class="bg-slate-50 text-xs uppercase tracking-wider text-slate-500 border-b border-slate-200">
-<th class="py-3.5 px-4">Kitob</th>
-<th class="py-3.5 px-4">Kategoriya</th>
-<th class="py-3.5 px-4">Joylashuv</th>
-<th class="py-3.5 px-4">Holat</th>
-<th class="py-3.5 px-4 text-right">Mavjudlik</th>
+
+<!-- Table -->
+<div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+<table class="w-full">
+<thead class="bg-[#0f2236] text-white">
+<tr>
+<th class="px-6 py-4 text-left text-sm font-semibold">Talaba</th>
+<th class="px-6 py-4 text-left text-sm font-semibold">Kitob</th>
+<th class="px-6 py-4 text-left text-sm font-semibold">Sana</th>
+<th class="px-6 py-4 text-left text-sm font-semibold">Holat</th>
+<th class="px-6 py-4 text-right text-sm font-semibold">Amal</th>
 </tr>
 </thead>
 <tbody id="admin-table-body" class="divide-y divide-slate-100"></tbody>
 </table>
 </div>
-</div>
-<div class="lg:col-span-4 bg-white rounded-2xl p-6 shadow-soft border border-gold/35 space-y-4">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 rounded-xl bg-navy text-gold-light flex items-center justify-center shrink-0">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg>
-</div>
-<div><h3 class="font-bold text-base text-navy">NFC Terminal</h3><p class="text-xs text-slate-500">Olish va Qaytarish</p></div>
-</div>
-<div class="grid grid-cols-2 gap-2">
-<button type="button" onclick="openNfcModal('pickup')" class="py-3 rounded-full bg-navy hover:bg-navy-dark text-white text-xs font-bold shadow-xs transition-all active:scale-95">📥 Olish</button>
-<button type="button" onclick="openNfcModal('return')" class="py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-xs transition-all active:scale-95">📤 Qaytarish</button>
-</div>
-<p class="text-[11px] text-slate-500 leading-relaxed">Talaba kelganda kartani tekkizadi. "Olish" — bronni topshiradi. "Qaytarish" — kitobni qabul qilib, kredit +10 va navbatga xabar beradi.</p>
-</div>
 
-<div class="bg-white rounded-2xl p-6 shadow-soft border border-gold/35 space-y-4">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 rounded-xl bg-emerald-500 text-white flex items-center justify-center shrink-0">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-</div>
-<div>
-<h3 class="font-bold text-base text-navy">Kitob Qaytarish</h3>
-<p class="text-xs text-slate-500">Talaba NFC UID orqali</p>
+<!-- NFC Terminal -->
+<div class="mt-8 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+<h3 class="text-lg font-bold text-navy mb-4">📡 NFC Terminal</h3>
+<div class="grid grid-cols-2 gap-4">
+<button onclick="openNfcModal('pickup')" class="py-3 rounded-lg bg-navy hover:bg-navy-dark text-white font-semibold">📥 Olish</button>
+<button onclick="openNfcModal('return')" class="py-3 rounded-lg bg-emerald-500 hover:bg-emerald-600 text-white font-semibold">📤 Qaytarish</button>
 </div>
 </div>
-<p class="text-xs text-slate-600 leading-relaxed">Talabaning NFC karta UID raqamini kiriting va uning faol bronlarini ko'ring. "Qaytarish" tugmasini bosganingizda kitob avtomatik qaytariladi, kredit +10 qo'shiladi va navbatdagi talabaga xabar yuboriladi.</p>
-<form onsubmit="handleAdminReturnSubmit(event)" class="space-y-3.5">
-<div>
-<label class="block text-xs font-bold text-navy mb-1">Talaba NFC UID</label>
-<input type="text" id="admin-return-uid" required placeholder="Masalan: 912F7716" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 font-mono text-sm focus:border-gold focus:outline-none"/>
-</div>
-<button type="submit" id="admin-return-btn" class="w-full py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-sm font-bold shadow-xs transition-all active:scale-95">🔍 Bronlarni ko'rish</button>
-</form>
-<div id="admin-return-list" class="space-y-3"></div>
-</div>
+</main>
 </div>
 </section>
 <!-- ==================== FOOTER ==================== -->
