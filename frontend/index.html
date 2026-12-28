@@ -363,7 +363,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <p class="text-sm text-slate-500 mt-2">Suring va yoqqan kitobni bosing — ma'lumoti chiqadi</p>
 </div>
 </div>
-<div id="alpha-gallery" class="flex gap-4 overflow-x-auto pb-4 scroll-smooth" style="scrollbar-width: thin;"></div>
+<div id="alpha-gallery" class="flex gap-4" style="min-height: 200px;" overflow-x-auto pb-4 scroll-smooth" style="scrollbar-width: thin;"></div>
 <p class="text-center text-xs text-slate-400 mt-4">← sichqoncha bilan suring →</p>
 </div>
 </section>
@@ -1728,9 +1728,11 @@ function renderAlphaGallery() {
   const gallery = document.getElementById("alpha-gallery");
   if (!gallery) return;
   if (!state.books || state.books.length === 0) {
-    setTimeout(renderAlphaGallery, 500);
+    console.log('AlphaGallery: books not loaded yet, retrying...');
+    setTimeout(renderAlphaGallery, 1000);
     return;
   }
+  console.log('AlphaGallery: rendering', state.books.length, 'books');
   const sorted = state.books.slice().sort((a,b) => a.title.localeCompare(b.title)).slice(0, 24);
   gallery.innerHTML = sorted.map(b => `
     <div class="alpha-book-card" onclick="openBookDetailById(${b.id})">
