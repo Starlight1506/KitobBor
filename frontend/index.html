@@ -156,10 +156,10 @@ box-shadow: inset 10px 0 14px -4px rgba(0,0,0,0.45), inset 0 0 0 1.5px rgba(212,
 
 /* ===== 3D KORIDOR GALEREYASI ===== */
 .kb3d-wrap { background: linear-gradient(180deg,#0f2236 0%, #16304b 100%); padding: 40px 0 56px; overflow: hidden; }
-.kb3d-scene { perspective: 1100px; perspective-origin: 50% 42%; height: 520px; position: relative; cursor: grab; }
+.kb3d-scene { perspective: 1100px; perspective-origin: 50% 42%; height: 400px; position: relative; cursor: grab; }
 .kb3d-scene:active { cursor: grabbing; }
 .kb3d-corridor { position: absolute; inset: 0; transform-style: preserve-3d; will-change: transform; }
-.kb3d-shelf { position: absolute; left: -40%; width: 220%; display: flex; gap: 46px; justify-content: center; align-items: center; transform-style: preserve-3d; }
+.kb3d-shelf { position: absolute; left: 5%; width: 90%; display: flex; gap: 30px; justify-content: flex-start; align-items: center; transform-style: preserve-3d; overflow-x: auto; padding: 20px; }
 .kb3d-shelf-top { top: 6%; transform: rotateX(14deg); }
 .kb3d-shelf-bottom { bottom: 2%; transform: rotateX(-14deg); }
 .kb3d-shelf::after { content:''; position:absolute; left:0; right:0; bottom:-14px; height:10px; background: linear-gradient(90deg, transparent, rgba(184,148,68,.55), transparent); border-radius: 50%; filter: blur(3px); }
@@ -1660,7 +1660,7 @@ function render3DGallery() {
   const mk = (b, i) => {
     const z = (i % 4) * 40;
     return `<div class="kb3d-book" style="transform: translateZ(${z}px)" onclick="openBookDetailById(${b.id})">
-      <div class="hardcover-book ${i%2? 'gold-variant':''} w-[118px] h-[168px] p-2.5">
+      <div class="hardcover-book ${i%2? 'gold-variant':''} w-[100px] h-[140px] p-2.5">
         <div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center text-center">
           <span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">${escapeHtml((b.category||'').slice(0,10))}</span>
           <span class="font-serif text-[12px] font-bold text-white leading-tight mt-1 px-1 line-clamp-3">${escapeHtml(b.title)}</span>
