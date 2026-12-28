@@ -99,50 +99,11 @@ box-shadow: inset 10px 0 14px -4px rgba(0,0,0,0.45), inset 0 0 0 1.5px rgba(212,
 .kb-avail-count { color: #475569; }
 .kb-avail-ok { color: #10b981; }
 .kb-avail-none { color: #ef4444; }
-
-/* ===== 3D BESTSELLER GALEREYASI ===== */
-.kb-gallery { perspective: 1400px; }
-.kb-gallery-track {
-  display: flex; gap: 30px; overflow-x: auto;
-  scroll-snap-type: x mandatory; padding: 34px 24px 54px;
-  transform-style: preserve-3d;
-}
-.kb-gallery-track::-webkit-scrollbar { height: 8px; }
-.kb-gallery-track::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
-.kb-shelf-item {
-  scroll-snap-align: center; flex: 0 0 auto;
-  transform-style: preserve-3d; cursor: pointer;
-  transition: transform .45s cubic-bezier(.22,1,.36,1), filter .3s ease;
-  filter: drop-shadow(0 10px 18px rgba(22,48,75,0.18));
-}
-.kb-shelf-item:hover {
-  transform: translateZ(70px) rotateY(-9deg) scale(1.07);
-  z-index: 6; filter: drop-shadow(0 22px 30px rgba(184,148,68,0.35));
-}
-.kb-shelf-item .hardcover-book { transition: transform .45s cubic-bezier(.22,1,.36,1); }
-.kb-gallery-title { position: relative; }
-.kb-gallery-title::before {
-  content: ''; position: absolute; left: 0; bottom: -6px;
-  width: 54px; height: 3px; background: linear-gradient(to right,#b89444,transparent); border-radius: 2px;
-}
-
-/* ===== YANGI HERO (1-dizayn, navy/oltin) ===== */
-.kb-topbar { background:#0f2236; color:#d4b46a; font-size:11px; font-weight:700; letter-spacing:.04em; }
-.kb-hero-badge { display:inline-flex; align-items:center; gap:8px; padding:6px 14px; border-radius:999px; background:#fff; border:1px solid rgba(184,148,68,.4); font-size:11px; font-weight:800; color:#96762f; text-transform:uppercase; letter-spacing:.08em; }
-.kb-hero-h1 { font-family:'Playfair Display',serif; font-weight:700; line-height:1.15; }
-.kb-cta { display:inline-flex; align-items:center; gap:10px; padding:14px 28px; border-radius:999px; background:#16304b; color:#fff; font-weight:800; font-size:14px; transition:all .25s; box-shadow:0 10px 24px -8px rgba(22,48,75,.4); }
-.kb-cta:hover { background:#0f2236; transform:translateY(-2px); }
-.kb-feat { display:flex; align-items:center; gap:10px; font-size:12px; font-weight:700; color:#475569; }
-.kb-feat-ic { width:38px; height:38px; border-radius:50%; background:#fff; border:1px solid rgba(184,148,68,.35); display:flex; align-items:center; justify-content:center; color:#96762f; flex-shrink:0; }
-.kb-nfc-card { position:absolute; right:-8px; top:14px; width:210px; background:#fff; border-radius:20px; padding:16px; box-shadow:0 24px 48px -12px rgba(22,48,75,.3); border:1px solid rgba(184,148,68,.35); z-index:20; }
-.kb-nfc-tag { display:inline-block; padding:3px 10px; border-radius:999px; background:#16304b; color:#d4b46a; font-size:9px; font-weight:800; letter-spacing:.08em; }
-.kb-book-stack { display:flex; align-items:flex-end; justify-content:center; gap:10px; padding:20px 0; }
 </style>
 <script src="https://unpkg.com/html5-qrcode"></script>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-gold/20 selection:text-navy">
 <!-- ==================== NAVBAR ==================== -->
-<div class="kb-topbar"><div class="max-w-[1380px] mx-auto px-4 py-2 flex items-center justify-between gap-2"><span class="flex items-center gap-2"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg> NFC VA WEB ORQALI KUTUBXONANI RAQAMLASHTIRISH</span><span class="hidden md:flex items-center gap-2">🏛️ TALABALAR VA OTM KUTUBXONALARI UCHUN</span></div></div>
 <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
 <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex items-center justify-between h-[72px] gap-3">
@@ -217,65 +178,82 @@ Admin Panel
 </header>
 <!-- ==================== VIEW 1: HOME & CATALOG ==================== -->
 <div id="view-home" class="flex-1 flex flex-col">
-<section id="hero-section" class="relative overflow-hidden bg-canvas border-b border-slate-200/60">
-<div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-<div class="space-y-6">
-<span class="kb-hero-badge">✨ Yangi avvalgi kutubxona tizimi</span>
-<h1 class="kb-hero-h1 text-4xl sm:text-5xl lg:text-[54px] text-navy">Kutubxonadagi har bir kitob — <span class="text-gold">bir tegishda.</span></h1>
-<p class="text-base sm:text-lg leading-relaxed text-slate-600 max-w-xl">Talabalar uchun onlayn katalog, 2 soatlik masofadan kitob bron qilish va NFC karta orqali <span class="font-bold text-navy">3 soniyada</span> kutubxonadan olish tizimi.</p>
+<section id="hero-section" class="relative overflow-hidden bg-canvas pt-10 pb-14 lg:pt-14 lg:pb-16 border-b border-slate-200/60">
+<div class="pointer-events-none absolute inset-0 overflow-hidden opacity-[0.09]" aria-hidden="true">
+<svg class="absolute -left-6 top-6 w-28 h-28 text-navy -rotate-12" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 64 64"><path d="M32 18C25 14 16 14 8 17v28c8-3 17-3 24 1 7-4 16-4 24-1V17c-8-3-17-3-24 1z"/><path d="M32 18v28"/></svg>
+<svg class="absolute left-[28%] top-4 w-10 h-10 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 32 32"><path d="M16 2l3 11 11 3-11 3-3 11-3-11-11-3 11-3z"/></svg>
+<svg class="absolute right-8 top-10 w-24 h-24 text-navy" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 64 64"><circle cx="32" cy="32" r="24"/><polygon points="32,12 37,32 32,52 27,32"/></svg>
+<svg class="absolute left-10 bottom-6 w-20 h-20 text-gold rotate-12" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 64 64"><path d="M32 18C25 14 16 14 8 17v28c8-3 17-3 24 1 7-4 16-4 24-1V17c-8-3-17-3-24 1z"/></svg>
+</div>
+<div class="relative max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-6 space-y-6">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-gold/35 shadow-xs text-xs font-bold text-navy">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+<span>Universitet Smart Kutubxonasi · NFC 3 soniyada</span>
+</div>
+<h1 class="font-extrabold text-4xl sm:text-5xl lg:text-[52px] tracking-tight leading-[1.12] text-navy">
+<span class="text-navy">Kitob</span><span class="text-gold">Bor</span> ga Xush Kelibsiz
+</h1>
+<p class="text-base sm:text-lg leading-relaxed text-slate-600 max-w-xl">
+Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qidiring,
+<span class="font-semibold text-navy">2 soatga onlayn bron qiling</span> va NFC karta orqali atigi
+<span class="font-semibold text-gold-dark">3 soniyada</span> olib keting.
+</p>
 <form onsubmit="handleHeroSearchSubmit(event)" class="max-w-xl">
-<div class="flex items-center bg-white rounded-full border-2 border-gold/55 focus-within:border-gold shadow-soft overflow-hidden">
-<input type="text" id="hero-search-input" oninput="handleSearchInput(this.value)" placeholder="Kitob nomi, muallif, ISBN..." class="w-full py-3.5 pl-6 pr-2 text-sm text-navy placeholder:text-slate-400 bg-transparent focus:outline-none"/>
-<button type="submit" aria-label="Qidirish" class="px-6 py-3.5 bg-gold hover:bg-gold-dark text-white transition-colors shrink-0">
+<div class="flex items-center bg-white rounded-full border-2 border-gold/55 focus-within:border-gold shadow-soft overflow-hidden transition-all">
+<input type="text" id="hero-search-input" oninput="handleSearchInput(this.value)" placeholder="Kitob nomi, muallif, ISBN yoki kategoriya..." class="w-full py-3.5 pl-6 pr-2 text-sm sm:text-base text-navy placeholder:text-slate-400 bg-transparent focus:outline-none"/>
+<button type="button" id="search-clear-btn" onclick="clearSearchInput()" aria-label="Qidiruvni tozalash" class="hidden p-2 text-slate-400 hover:text-navy transition-colors">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+</button>
+<button type="submit" aria-label="Qidirish" class="px-6 py-3.5 bg-gold hover:bg-gold-dark text-white transition-colors flex items-center justify-center shrink-0">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z"/></svg>
 </button>
 </div>
 </form>
-<button type="button" onclick="scrollToCatalog()" class="kb-cta">KITOB BRON QILISH <span>→</span></button>
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
-<div class="kb-feat"><span class="kb-feat-ic">📡</span><div><div>NFC Autentifikatsiya</div><div class="text-[10px] font-medium text-slate-400">3 soniyada olib chiqish</div></div></div>
-<div class="kb-feat"><span class="kb-feat-ic">📚</span><div><div>Onlayn Katalog</div><div class="text-[10px] font-medium text-slate-400">15 000+ kitob bazasi</div></div></div>
-<div class="kb-feat"><span class="kb-feat-ic">⏱️</span><div><div>2 Soatlik Bron</div><div class="text-[10px] font-medium text-slate-400">Kafolatlangan navbat</div></div></div>
-<div class="kb-feat"><span class="kb-feat-ic">📊</span><div><div>Real-time Nazorat</div><div class="text-[10px] font-medium text-slate-400">Kutubxona monitoring</div></div></div>
+<div class="flex flex-wrap items-center gap-3.5 pt-1">
+<button type="button" onclick="scrollToCatalog()" class="px-7 py-3.5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm sm:text-[15px] font-bold shadow-soft hover:shadow-elevated transition-all active:scale-95">Katalogni koʼrish</button>
+<button type="button" id="hero-cta-auth" onclick="handleHeroAuthBtn()" class="px-7 py-3.5 rounded-full bg-white border-2 border-gold text-gold-dark hover:bg-gold hover:text-white text-sm sm:text-[15px] font-bold transition-all active:scale-95">Universitet kirishi</button>
 </div>
 </div>
-<div class="relative flex items-center justify-center min-h-[380px]">
-<div class="kb-book-stack">
-<div class="hardcover-book w-[92px] h-[240px] p-2 rotate-[-4deg]"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">IT</span><span class="font-serif text-[12px] font-bold text-white leading-tight mt-1 px-1">Python &amp; AI</span></div></div>
-<div class="hardcover-book gold-variant w-[100px] h-[260px] p-2 rotate-[2deg]"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">Adabiyot</span><span class="font-serif text-[13px] font-bold text-white leading-tight mt-1 px-1">Ötkan Kunlar</span></div></div>
-<div class="hardcover-book w-[92px] h-[240px] p-2 rotate-[6deg]"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">Tarix</span><span class="font-serif text-[12px] font-bold text-white leading-tight mt-1 px-1">Temur Tuzuklari</span></div></div>
+<div class="lg:col-span-6 relative flex items-center justify-center min-h-[340px] sm:min-h-[400px]">
+<div class="relative z-10 select-none">
+<svg class="w-[250px] h-[250px] sm:w-[305px] sm:h-[305px] drop-shadow-sm" viewBox="0 0 320 320" fill="none">
+<circle cx="160" cy="160" r="134" stroke="#16304b" stroke-width="5"/>
+<circle cx="160" cy="160" r="120" stroke="#b89444" stroke-width="2.8"/>
+<g transform="translate(160, 28)"><circle cx="0" cy="0" r="18" fill="#f8fafc" stroke="#16304b" stroke-width="2.4"/><path d="M0 -13 L3.5 -3.5 L13 0 L3.5 3.5 L0 13 L-3.5 3.5 L-13 0 L-3.5 -3.5 Z" fill="#b89444" stroke="#16304b" stroke-width="1.3"/><circle cx="0" cy="0" r="2.8" fill="#16304b"/></g>
+<g transform="translate(0, 6)"><path d="M74 174 L160 196 L246 174 V98 L160 118 L74 98 Z" fill="#fff" stroke="#b89444" stroke-width="3.8" stroke-linejoin="round"/><path d="M84 166 L160 184 L236 166 V88 C206 82 178 88 160 104 C142 88 114 82 84 88 V166 Z" fill="#fff" stroke="#16304b" stroke-width="4.2" stroke-linejoin="round"/><path d="M160 104 V184" stroke="#16304b" stroke-width="4"/><path d="M100 108 Q125 104 146 114M100 123 Q125 119 146 129M100 138 Q125 134 146 144" stroke="#16304b" stroke-width="2.8" stroke-linecap="round"/><path d="M100 153 Q125 149 146 159" stroke="#b89444" stroke-width="2.8" stroke-linecap="round"/><path d="M220 108 Q195 104 174 114M220 123 Q195 119 174 129M220 138 Q195 134 174 144" stroke="#16304b" stroke-width="2.8" stroke-linecap="round"/><path d="M220 153 Q195 149 174 159" stroke="#b89444" stroke-width="2.8" stroke-linecap="round"/></g>
+<rect x="34" y="196" width="252" height="52" rx="14" fill="#f8fafc"/>
+<text x="160" y="236" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="44" letter-spacing="-1"><tspan fill="#16304b">Kitob</tspan><tspan fill="#b89444">Bor</tspan></text>
+</svg>
 </div>
-<div class="kb-nfc-card">
-<span class="kb-nfc-tag">NFC TAYYOR</span>
-<div class="mt-3 flex items-center gap-3">
-<div class="hardcover-book w-[52px] h-[72px] p-1 shrink-0"><div class="hardcover-inner-frame h-full rounded flex items-center justify-center"><span class="font-serif text-[8px] font-bold text-white text-center px-0.5" id="hero-nfc-mini">📖</span></div></div>
-<div class="min-w-0">
-<h4 class="font-bold text-sm text-navy leading-tight line-clamp-2" id="hero-nfc-title">Kitob nomi</h4>
-<p class="text-xs text-slate-500 mt-0.5" id="hero-nfc-author">Muallif</p>
-<p class="text-xs font-bold text-emerald-600 mt-1" id="hero-nfc-avail">Mavjud: 1 dona</p>
+<div onclick="openBookDetailById(1)" style="--rot: -3.5deg" class="float-hero-card hidden sm:block cursor-pointer absolute left-0 xl:left-4 top-2 z-20 w-[130px] bg-white rounded-2xl p-2.5 shadow-floating border border-slate-100">
+<div class="hardcover-book h-[108px] p-2"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center p-1.5 text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">IT</span><span class="font-serif text-[11px] font-bold text-white leading-tight mt-1">Python &amp; AI</span></div></div>
+<p class="mt-2 text-[11px] font-bold text-navy truncate">Python va AI</p>
+<div class="text-gold text-[10px] leading-none mt-0.5">★★★★★ <span class="text-slate-400">4.9</span></div>
+<span class="inline-block mt-1.5 px-2 py-0.5 rounded-full bg-navy text-white text-[9px] font-bold">Ommabop</span>
+</div>
+<div onclick="openBookDetailById(2)" style="--rot: 2.5deg; animation-delay: 1.4s;" class="float-hero-card hidden sm:block cursor-pointer absolute left-2 xl:left-6 bottom-1 z-20 w-[130px] bg-white rounded-2xl p-2.5 shadow-floating border border-slate-100">
+<div class="hardcover-book gold-variant h-[108px] p-2"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center p-1.5 text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">Adabiyot</span><span class="font-serif text-[11px] font-bold text-white leading-tight mt-1">Ötkan Kunlar</span></div></div>
+<p class="mt-2 text-[11px] font-bold text-navy truncate">Ötkan Kunlar</p>
+<div class="text-gold text-[10px] leading-none mt-0.5">★★★★★ <span class="text-slate-400">5.0</span></div>
+<span class="inline-block mt-1.5 px-2 py-0.5 rounded-full bg-gold text-white text-[9px] font-bold">Ommabop</span>
+</div>
+<div onclick="openBookDetailById(3)" style="--rot: 3deg; animation-delay: 0.7s;" class="float-hero-card hidden sm:block cursor-pointer absolute right-0 xl:right-4 top-0 z-20 w-[130px] bg-white rounded-2xl p-2.5 shadow-floating border border-slate-100">
+<div class="hardcover-book gold-variant h-[108px] p-2"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center p-1.5 text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">Tarix</span><span class="font-serif text-[11px] font-bold text-white leading-tight mt-1">Temur Tuzuklari</span></div></div>
+<p class="mt-2 text-[11px] font-bold text-navy truncate">Temur Tuzuklari</p>
+<div class="text-gold text-[10px] leading-none mt-0.5">★★★★★ <span class="text-slate-400">4.9</span></div>
+<span class="inline-block mt-1.5 px-2 py-0.5 rounded-full bg-navy text-white text-[9px] font-bold">Ommabop</span>
+</div>
+<div onclick="openBookDetailById(4)" style="--rot: -3.5deg; animation-delay: 2s;" class="float-hero-card hidden sm:block cursor-pointer absolute right-1 xl:right-5 bottom-2 z-20 w-[130px] bg-white rounded-2xl p-2.5 shadow-floating border border-slate-100">
+<div class="hardcover-book h-[108px] p-2"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center p-1.5 text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">IT</span><span class="font-serif text-[11px] font-bold text-white leading-tight mt-1">Clean Code</span></div></div>
+<p class="mt-2 text-[11px] font-bold text-navy truncate">Clean Code</p>
+<div class="text-gold text-[10px] leading-none mt-0.5">★★★★★ <span class="text-slate-400">4.8</span></div>
+<span class="inline-block mt-1.5 px-2 py-0.5 rounded-full bg-gold text-white text-[9px] font-bold">Ommabop</span>
 </div>
 </div>
-<button type="button" id="hero-nfc-btn" onclick="reserveBook(1)" class="mt-3 w-full py-2.5 rounded-full bg-navy hover:bg-navy-dark text-white text-xs font-bold transition-colors">BRON QILISH</button>
-<p class="text-[10px] text-slate-400 text-center mt-1.5">2 soatga band qilish</p>
 </div>
 </div>
-</div>
-</div>
-</section>
-
-<!-- ===== 3D BESTSELLER GALEREYASI ===== -->
-<section class="max-w-[1380px] w-full mx-auto px-4 sm:px-6 lg:px-8 pt-12">
-  <div class="flex items-end justify-between gap-4 mb-2">
-    <div>
-      <h2 class="kb-gallery-title font-extrabold text-2xl sm:text-3xl text-navy tracking-tight">🔥 Haftaning bestsellerlari</h2>
-      <p class="text-sm text-slate-500 mt-3">Talabalar eng ko'p o'qigan va yuqori baholagan kitoblar — javon bo'ylab suring</p>
-    </div>
-    <button type="button" onclick="scrollToCatalog()" class="hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-bold transition-all active:scale-95 shrink-0">Barchasi →</button>
-  </div>
-  <div class="kb-gallery">
-    <div id="kb-gallery-track" class="kb-gallery-track"></div>
-  </div>
 </section>
 <main id="catalog-section" class="max-w-[1380px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
@@ -1562,56 +1540,6 @@ function openBookReader(bookId) {
 function closePdfReader() {
     const m = document.getElementById("pdf-reader-modal");
     if (m) m.remove();
-}
-
-
-function renderBestsellerGallery() {
-  const track = document.getElementById("kb-gallery-track");
-  if (!track) return;
-  const scored = state.books.map(b => {
-    const loans = (b.active_loans || 0) + (b.active_reservations || 0);
-    return Object.assign({}, b, { _score: (b.rating || 0) * 10 + loans * 2 });
-  }).sort((a, b) => b._score - a._score).slice(0, 12);
-  track.innerHTML = scored.map((b, i) => {
-    const gold = i % 2 === 1;
-    const avail = b.available_copies !== undefined ? b.available_copies : (b.is_available ? 1 : 0);
-    const badge = avail > 0
-      ? '<span class="inline-block px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[9px] font-bold border border-emerald-200">🟢 Mavjud</span>'
-      : '<span class="inline-block px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 text-[9px] font-bold border border-rose-200">🔴 Band</span>';
-    return `<div class="kb-shelf-item" onclick="openBookDetailById(${b.id})" title="${escapeHtml(b.title)}">
-      <div class="hardcover-book ${gold ? 'gold-variant' : ''} w-[150px] h-[212px] p-3">
-        <div class="hardcover-inner-frame h-full rounded p-2 flex flex-col items-center justify-between text-center">
-          <span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">${escapeHtml(b.category)}</span>
-          <div class="my-auto px-1">
-            <h4 class="font-serif font-bold text-white text-[13px] leading-snug line-clamp-3">${escapeHtml(b.title)}</h4>
-            <p class="text-[10px] text-slate-300 mt-1.5 truncate">${escapeHtml(b.author)}</p>
-          </div>
-          <span class="text-[10px] font-mono text-gold-light">★ ${b.rating.toFixed(1)}</span>
-        </div>
-      </div>
-      <div class="text-center mt-3 space-y-1">
-        <div><span class="inline-block px-2.5 py-0.5 rounded-full bg-gold text-white text-[9px] font-bold">⭐ Bestseller</span></div>
-        ${badge}
-      </div>
-    </div>`;
-  }).join("");
-}
-
-
-function renderHeroNfcCard() {
-  const t = document.getElementById("hero-nfc-title");
-  if (!t) return;
-  const scored = state.books.map(b => Object.assign({}, b, { _s: (b.rating||0)*10 + ((b.active_loans||0)+(b.active_reservations||0))*2 })).sort((a,b)=>b._s-a._s);
-  const b = scored[0];
-  if (!b) return;
-  document.getElementById("hero-nfc-title").textContent = b.title;
-  document.getElementById("hero-nfc-author").textContent = b.author;
-  const av = b.available_copies !== undefined ? b.available_copies : (b.is_available ? 1 : 0);
-  document.getElementById("hero-nfc-avail").textContent = av > 0 ? "Mavjud: " + av + " dona" : "Band qilingan";
-  document.getElementById("hero-nfc-avail").className = "text-xs font-bold mt-1 " + (av > 0 ? "text-emerald-600" : "text-rose-600");
-  const btn = document.getElementById("hero-nfc-btn");
-  btn.onclick = function(){ reserveBook(b.id); };
-  btn.textContent = av > 0 ? "BRON QILISH" : "NAVBATGA YOZILISH";
 }
 
 function escapeHtml(str) { return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;"); }
