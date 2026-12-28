@@ -357,15 +357,22 @@ box-shadow: inset 10px 0 14px -4px rgba(0,0,0,0.45), inset 0 0 0 1.5px rgba(212,
 <img src="assets/logo.jpg" alt="KitobBor Logo" class="h-10 w-10 rounded-full object-cover group-hover:scale-105 transition-transform"/>
 </button>
 <nav class="hidden md:flex items-center gap-1.5 bg-slate-100/80 p-1.5 rounded-full border border-slate-200/70">
-<button type="button" id="nav-home" onclick="switchView('home')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all bg-navy text-white shadow-xs">Bosh sahifa</button>
-<button type="button" id="nav-catalog" onclick="switchView('catalog')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy">Katalog</button>
-<button type="button" id="nav-cabinet" onclick="handleCabinetNav()" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy">Mening kabinetim</button>
+<button type="button" id="nav-home" onclick="switchView('home')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all bg-navy text-white shadow-xs"><span data-i18n="nav_home">Bosh sahifa</span></button>
+<button type="button" id="nav-catalog" onclick="switchView('catalog')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_catalog">Katalog</span></button>
+<button type="button" id="nav-cabinet" onclick="handleCabinetNav()" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_cabinet">Mening kabinetim</span></button>
 <button type="button" id="nav-admin" onclick="switchView('admin')" class="hidden nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-gold-dark hover:text-navy items-center gap-1.5">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
-Admin Panel
+<span data-i18n="nav_admin">Admin Panel</span>
 </button>
 </nav>
-<div class="flex items-center gap-2 sm:gap-3"><button type="button" id="theme-toggle-btn" onclick="toggleDarkMode()" aria-label="Rejim almashtirish" class="w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-lg transition-colors shrink-0">🌙</button>
+<div class="flex items-center gap-2 sm:gap-3"><div class="relative" id="lang-selector">
+<button type="button" onclick="toggleLangDropdown()" class="w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-sm font-bold transition-colors shrink-0">🌐</button>
+<div id="lang-dropdown" class="hidden absolute right-0 top-12 w-32 bg-white rounded-lg shadow-lg border border-slate-200 overflow-hidden z-50">
+<button type="button" onclick="setLanguage('uz')" class="lang-option w-full px-4 py-2 text-left text-sm hover:bg-slate-100 transition-colors" data-lang="uz">🇺🇿 O'zbek</button>
+<button type="button" onclick="setLanguage('ru')" class="lang-option w-full px-4 py-2 text-left text-sm hover:bg-slate-100 transition-colors" data-lang="ru">🇷🇺 Русский</button>
+<button type="button" onclick="setLanguage('en')" class="lang-option w-full px-4 py-2 text-left text-sm hover:bg-slate-100 transition-colors" data-lang="en">🇬🇧 English</button>
+</div>
+</div><button type="button" id="theme-toggle-btn" onclick="toggleDarkMode()" aria-label="Rejim almashtirish" class="w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-lg transition-colors shrink-0">🌙</button>
 <div id="server-status-pill" title="Backend ulanish holati" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-600">
 <span id="server-status-dot" class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
 <span id="server-status-text">Tekshirilmoqda</span>
@@ -374,7 +381,7 @@ Admin Panel
 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0"/></svg>
 <span id="nav-res-badge" class="hidden absolute top-1 right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-gold text-white text-[10px] font-bold flex items-center justify-center ring-2 ring-white">0</span>
 </button>
-<button type="button" id="btn-nav-login" onclick="openLoginModal()" class="px-5 py-2.5 rounded-full bg-gold hover:bg-gold-dark text-white text-sm font-bold shadow-xs transition-all active:scale-95">Kirish</button>
+<button type="button" id="btn-nav-login" onclick="openLoginModal()" class="px-5 py-2.5 rounded-full bg-gold hover:bg-gold-dark text-white text-sm font-bold shadow-xs transition-all active:scale-95"><span data-i18n="btn_login">Kirish</span></button>
 <div id="user-menu-wrapper" class="hidden relative">
 <button type="button" onclick="toggleUserDropdown()" class="flex items-center gap-2.5 pl-1.5 pr-3 py-1.5 rounded-full bg-white border border-slate-200 hover:border-gold/60 shadow-xs transition-all">
 <div id="user-avatar-initials" class="w-8 h-8 rounded-full bg-navy text-gold-light font-bold text-xs flex items-center justify-center">TD</div>
@@ -444,7 +451,7 @@ Admin Panel
 <div class="lg:col-span-6 space-y-6">
 <div class="hero-badge-v2 inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold text-navy">
 <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-<span>Universitet Smart Kutubxonasi · NFC 3 soniyada</span>
+<span><span data-i18n="hero_badge">Universitet Smart Kutubxonasi · NFC 3 soniyada</span></span>
 </div>
 <h1 class="font-extrabold text-4xl sm:text-5xl lg:text-[56px] tracking-tight leading-[1.1]">
 <span class="hero-title-gradient">KitobBor</span> <span class="text-slate-700">ga Xush Kelibsiz</span>
@@ -456,7 +463,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </p>
 <form onsubmit="handleHeroSearchSubmit(event)" class="max-w-xl">
 <div class="hero-search-v2 flex items-center rounded-full overflow-hidden">
-<input type="text" id="hero-search-input" oninput="handleSearchInput(this.value)" placeholder="Kitob nomi, muallif, ISBN yoki kategoriya..." class="w-full py-3.5 pl-6 pr-2 text-sm sm:text-base text-navy placeholder:text-slate-400 bg-transparent focus:outline-none"/>
+<input type="text" id="hero-search-input" oninput="handleSearchInput(this.value)" placeholder="Kitob nomi, muallif, ISBN yoki kategoriya..." data-i18n-placeholder="hero_search_placeholder" class="w-full py-3.5 pl-6 pr-2 text-sm sm:text-base text-navy placeholder:text-slate-400 bg-transparent focus:outline-none"/>
 <button type="button" id="search-clear-btn" onclick="clearSearchInput()" aria-label="Qidiruvni tozalash" class="hidden p-2 text-slate-400 hover:text-navy transition-colors">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
 </button>
@@ -467,7 +474,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </form>
 <div class="flex flex-wrap items-center gap-3.5 pt-1">
 <button type="button" onclick="scrollToCatalog()" class="px-7 py-3.5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm sm:text-[15px] font-bold shadow-soft hover:shadow-elevated transition-all active:scale-95">Katalogni koʼrish</button>
-<button type="button" id="hero-cta-auth" onclick="handleHeroAuthBtn()" class="px-7 py-3.5 rounded-full bg-white border-2 border-gold text-gold-dark hover:bg-gold hover:text-white text-sm sm:text-[15px] font-bold transition-all active:scale-95">Universitet kirishi</button>
+<button type="button" id="hero-cta-auth" onclick="handleHeroAuthBtn()" class="px-7 py-3.5 rounded-full bg-white border-2 border-gold text-gold-dark hover:bg-gold hover:text-white text-sm sm:text-[15px] font-bold transition-all active:scale-95"><span data-i18n="btn_university">Universitet kirishi</span></button>
 </div>
 </div>
 <div class="lg:col-span-6 relative flex items-center justify-center min-h-[340px] sm:min-h-[400px]">
@@ -478,7 +485,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div class="hardcover-book h-[108px] p-2"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center p-1.5 text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">IT</span><span class="font-serif text-[11px] font-bold text-white leading-tight mt-1">Python &amp; AI</span></div></div>
 <p class="mt-2 text-[11px] font-bold text-navy truncate">Python va AI</p>
 <div class="text-gold text-[10px] leading-none mt-0.5">★★★★★ <span class="text-slate-400">4.9</span></div>
-<span class="inline-block mt-1.5 px-2 py-0.5 rounded-full bg-navy text-white text-[9px] font-bold">Ommabop</span>
+<span class="inline-block mt-1.5 px-2 py-0.5 rounded-full bg-navy text-white text-[9px] font-bold"><span data-i18n="sort_popular">Ommabop</span></span>
 </div>
 <div onclick="openBookDetailById(2)" style="--rot: 2.5deg; animation-delay: 1.4s;" class="float-hero-card hidden sm:block cursor-pointer absolute left-2 xl:left-6 bottom-1 z-20 w-[130px] bg-white rounded-2xl p-2.5 shadow-floating border border-slate-100">
 <div class="hardcover-book gold-variant h-[108px] p-2"><div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center p-1.5 text-center"><span class="text-[8px] uppercase tracking-widest text-gold-light font-bold">Adabiyot</span><span class="font-serif text-[11px] font-bold text-white leading-tight mt-1">Ötkan Kunlar</span></div></div>
@@ -508,16 +515,16 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <main id="catalog-section" class="max-w-[1380px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
 <div>
-<h2 class="font-extrabold text-2xl sm:text-3xl text-navy tracking-tight">Raqamli Kutubxona Katalogi</h2>
-<p class="text-sm text-slate-500 mt-1">Topildi: <span id="catalog-count" class="font-bold text-navy">0 ta kitob</span></p>
+<h2 class="font-extrabold text-2xl sm:text-3xl text-navy tracking-tight"><span data-i18n="catalog_title">Raqamli Kutubxona Katalogi</span></h2>
+<p class="text-sm text-slate-500 mt-1"><span data-i18n="catalog_found">Topildi:</span> <span id="catalog-count" class="font-bold text-navy">0 <span data-i18n="catalog_books">ta kitob</span></span></p>
 </div>
 <div class="flex flex-wrap items-center gap-3">
 <div class="flex items-center gap-2 bg-white px-3.5 py-2 rounded-xl border border-slate-200 shadow-xs">
-<span class="text-xs font-semibold text-slate-400">Saralash:</span>
+<span class="text-xs font-semibold text-slate-400"><span data-i18n="catalog_sort">Saralash:</span></span>
 <select id="sort-select" onchange="triggerFilteredRender()" class="text-xs sm:text-sm font-bold text-navy bg-transparent focus:outline-none cursor-pointer">
 <option value="popular">Ommabop</option>
 <option value="alpha">Alifbo boʼyicha</option>
-<option value="available">Mavjudlari oldin</option>
+<option value="available"><span data-i18n="status_available">Mavjud</span>lari oldin</option>
 </select>
 </div>
 <div class="inline-flex bg-white p-1 rounded-xl border border-slate-200 shadow-xs">
@@ -569,7 +576,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <aside class="w-full lg:w-[285px] shrink-0 space-y-6">
 <div class="bg-white rounded-2xl p-5 shadow-soft border border-slate-200/70">
 <div class="flex items-center justify-between mb-3">
-<h3 class="font-bold text-[15px] text-navy flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-gold"></span>Faol bron va NFC</h3>
+<h3 class="font-bold text-[15px] text-navy flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-gold"></span><span data-i18n="nfc_title">Faol bron va NFC</span></h3>
 <span id="widget-timer-badge" class="font-mono text-xs font-bold px-2.5 py-1 rounded-full bg-navy/5 text-navy">00:00:00</span>
 </div>
 <div id="widget-active-res" class="hidden space-y-3">
@@ -1034,7 +1041,7 @@ const DEMO_BOOKS = [
 { id: 11, title: "IELTS Ingliz Tili", author: "D. Yusupova", category: "Ingliz tili", rating: 4.8, isbn: "978-9943-44-910-0", shelf: "6-EN-08", pages: 274, is_available: true, reserved_by: null, description: "Akademik yozuv." }
 ];
 const CATEGORIES = [
-{ id: "Barchasi", label: "Barchasi", icon: "M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" },
+{ id: "all", label: "Barchasi", icon: "M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" },
 { id: "Axborot texnologiyalari", label: "IT va Dasturlash", icon: "M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" },
 { id: "Matematika", label: "Matematika", icon: "M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342" },
 { id: "Fizika", label: "Fizika", icon: "M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" },
@@ -1281,7 +1288,7 @@ const isActuallyAvailable = available > 0;
 const statusHtml = isActuallyAvailable
 ? `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>Mavjud</span>`
 : (mine ? `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-gold-pale text-gold-dark border border-gold/40 text-[11px] font-bold"><span class="w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>Bron qilingan</span>`
-: `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[11px] font-bold"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>Band</span>`);
+: `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[11px] font-bold"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span><span data-i18n="status_reserved">Band</span></span>`);
 
 let actionBtn;
 if (isActuallyAvailable) {
@@ -1961,6 +1968,128 @@ function initTheme() {
   if (saved === "dark") document.documentElement.setAttribute("data-theme", "dark");
   updateThemeIcon();
 }
+
+
+function setLanguage(lang) {
+  if (!translations[lang]) return;
+  currentLang = lang;
+  try { localStorage.setItem('kb-lang', lang); } catch(e) {}
+  
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (translations[lang][key]) {
+      el.textContent = translations[lang][key];
+    }
+  });
+  
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.getAttribute('data-i18n-placeholder');
+    if (translations[lang][key]) {
+      el.placeholder = translations[lang][key];
+    }
+  });
+  
+  updateLangSelector();
+}
+
+function updateLangSelector() {
+  document.querySelectorAll('.lang-option').forEach(opt => {
+    opt.classList.toggle('bg-gold', opt.dataset.lang === currentLang);
+    opt.classList.toggle('text-white', opt.dataset.lang === currentLang);
+  });
+}
+
+function initI18n() {
+  let saved = null;
+  try { saved = localStorage.getItem('kb-lang'); } catch(e) {}
+  setLanguage(saved || 'uz');
+}
+
+
+function toggleLangDropdown() {
+  const dropdown = document.getElementById("lang-dropdown");
+  if (dropdown) dropdown.classList.toggle("hidden");
+}
+document.addEventListener('click', function(e) {
+  const selector = document.getElementById("lang-selector");
+  const dropdown = document.getElementById("lang-dropdown");
+  if (selector && !selector.contains(e.target) && dropdown) {
+    dropdown.classList.add("hidden");
+  }
+});
+
+// ===== I18N TRANSLATIONS =====
+const translations = {
+  uz: {
+    nav_home: "Bosh sahifa",
+    nav_catalog: "Katalog",
+    nav_cabinet: "Mening kabinetim",
+    nav_admin: "Admin Panel",
+    btn_login: "Kirish",
+    btn_logout: "Chiqish",
+    hero_badge: "Universitet Smart Kutubxonasi · NFC 3 soniyada",
+    hero_search_placeholder: "Kitob nomi, muallif, ISBN yoki kategoriya...",
+    btn_browse: "Katalogni ko'rish",
+    btn_university: "Universitet kirishi",
+    catalog_title: "Raqamli Kutubxona Katalogi",
+    catalog_found: "Topildi:",
+    catalog_books: "ta kitob",
+    catalog_sort: "Saralash:",
+    sort_popular: "Ommabop",
+    categories_title: "KATEGORIYALAR",
+    all: "Barchasi",
+    status_available: "Mavjud",
+    status_reserved: "Band",
+    nfc_title: "Faol bron va NFC",
+    scanner: "Skaner"
+  },
+  ru: {
+    nav_home: "Главная",
+    nav_catalog: "Каталог",
+    nav_cabinet: "Мой кабинет",
+    nav_admin: "Панель админа",
+    btn_login: "Войти",
+    btn_logout: "Выйти",
+    hero_badge: "Университетская Смарт Библиотека · NFC за 3 секунды",
+    hero_search_placeholder: "Название книги, автор, ISBN или категория...",
+    btn_browse: "Смотреть каталог",
+    btn_university: "Вход для университета",
+    catalog_title: "Цифровая Библиотека",
+    catalog_found: "Найдено:",
+    catalog_books: "книг",
+    catalog_sort: "Сортировка:",
+    sort_popular: "Популярные",
+    categories_title: "КАТЕГОРИИ",
+    all: "Все",
+    status_available: "Доступно",
+    status_reserved: "Занято",
+    nfc_title: "Активное бронирование и NFC",
+    scanner: "Сканер"
+  },
+  en: {
+    nav_home: "Home",
+    nav_catalog: "Catalog",
+    nav_cabinet: "My Cabinet",
+    nav_admin: "Admin Panel",
+    btn_login: "Sign In",
+    btn_logout: "Sign Out",
+    hero_badge: "University Smart Library · NFC in 3 seconds",
+    hero_search_placeholder: "Book title, author, ISBN or category...",
+    btn_browse: "Browse Catalog",
+    btn_university: "University Login",
+    catalog_title: "Digital Library Catalog",
+    catalog_found: "Found:",
+    catalog_books: "books",
+    catalog_sort: "Sort:",
+    sort_popular: "Popular",
+    categories_title: "CATEGORIES",
+    all: "All",
+    status_available: "Available",
+    status_reserved: "Reserved",
+    nfc_title: "Active Reservation & NFC",
+    scanner: "Scanner"
+  }
+};
 
 function escapeHtml(str) { return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;"); }
 document.addEventListener("keydown", (e) => {
