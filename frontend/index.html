@@ -156,7 +156,7 @@ box-shadow: inset 10px 0 14px -4px rgba(0,0,0,0.45), inset 0 0 0 1.5px rgba(212,
 
 /* ===== 3D KORIDOR GALEREYASI ===== */
 .kb3d-wrap { background: linear-gradient(180deg,#0f2236 0%, #16304b 100%); padding: 40px 0 56px; overflow: hidden; }
-.kb3d-scene { perspective: 1100px; perspective-origin: 50% 42%; height: 460px; position: relative; cursor: grab; }
+.kb3d-scene { perspective: 1100px; perspective-origin: 50% 42%; height: 520px; position: relative; cursor: grab; }
 .kb3d-scene:active { cursor: grabbing; }
 .kb3d-corridor { position: absolute; inset: 0; transform-style: preserve-3d; will-change: transform; }
 .kb3d-shelf { position: absolute; left: -40%; width: 220%; display: flex; gap: 46px; justify-content: center; align-items: center; transform-style: preserve-3d; }
@@ -174,6 +174,10 @@ box-shadow: inset 10px 0 14px -4px rgba(0,0,0,0.45), inset 0 0 0 1.5px rgba(212,
 .kb3d-fade-l { left:0; background: linear-gradient(90deg,#0f2236, transparent); }
 .kb3d-fade-r { right:0; background: linear-gradient(-90deg,#0f2236, transparent); }
 .kb3d-hint { text-align:center; color:rgba(245,241,231,.55); font-size:12px; margin-top:10px; }
+
+.kb3d-book .hardcover-book { box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+.kb3d-shelf-top .kb3d-book { transform: translateY(20px); }
+.kb3d-shelf-bottom .kb3d-book { transform: translateY(-20px); }
 </style>
 <script src="https://unpkg.com/html5-qrcode"></script>
 </head>
@@ -1643,6 +1647,10 @@ function closePdfReader() {
 let kb3dPos = 0, kb3dDir = 1, kb3dAnim = null, kb3dDragging = false, kb3dLastX = 0, kb3dVel = 0;
 
 function render3DGallery() {
+  if (!state.books || state.books.length === 0) {
+    setTimeout(render3DGallery, 500);
+    return;
+  }
   const top = document.getElementById("kb3d-shelf-top");
   const bot = document.getElementById("kb3d-shelf-bottom");
   if (!top || !bot) return;
