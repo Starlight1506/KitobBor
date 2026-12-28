@@ -178,6 +178,25 @@ box-shadow: inset 10px 0 14px -4px rgba(0,0,0,0.45), inset 0 0 0 1.5px rgba(212,
 .kb3d-book .hardcover-book { box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
 .kb3d-shelf-top .kb3d-book { transform: translateY(20px); }
 .kb3d-shelf-bottom .kb3d-book { transform: translateY(-20px); }
+
+#alpha-gallery::-webkit-scrollbar { height: 6px; }
+#alpha-gallery::-webkit-scrollbar-thumb { background: #b89444; border-radius: 3px; }
+.alpha-book-card {
+  flex: 0 0 auto;
+  width: 140px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: white;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid rgba(184,148,68,0.2);
+  box-shadow: 0 4px 12px rgba(22,48,75,0.08);
+}
+.alpha-book-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(22,48,75,0.15);
+  border-color: #b89444;
+}
 </style>
 <script src="https://unpkg.com/html5-qrcode"></script>
 </head>
@@ -335,26 +354,20 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </div>
 </div>
 </section>
-<!-- ===== 3D KORIDOR GALEREYASI ===== -->
-<section class="kb3d-wrap">
-  <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex items-end justify-between mb-2">
-      <div>
-        <h2 class="font-extrabold text-2xl sm:text-3xl text-white tracking-tight">🏛️ Kutubxona zaliga kiring</h2>
-        <p class="text-sm text-slate-300 mt-2">Javonlar orasidan suring — yoqqan kitobni bosing, ma'lumoti chiqadi</p>
-      </div>
-    </div>
-  </div>
-  <div class="kb3d-scene" id="kb3d-scene">
-    <div class="kb3d-corridor" id="kb3d-corridor">
-      <div class="kb3d-shelf kb3d-shelf-top" id="kb3d-shelf-top"></div>
-      <div class="kb3d-shelf kb3d-shelf-bottom" id="kb3d-shelf-bottom"></div>
-    </div>
-    <div class="kb3d-fade-l"></div>
-    <div class="kb3d-fade-r"></div>
-  </div>
-  <p class="kb3d-hint">← sichqoncha bilan suring →</p>
+<!-- ===== ALIFBO GALEREYASI ===== -->
+<section class="py-12 bg-gradient-to-b from-slate-50 to-white border-y border-slate-200">
+<div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-end justify-between mb-6">
+<div>
+<h2 class="font-extrabold text-2xl sm:text-3xl text-navy tracking-tight">📚 Alifbo tartibida kitoblar</h2>
+<p class="text-sm text-slate-500 mt-2">Suring va yoqqan kitobni bosing — ma'lumoti chiqadi</p>
+</div>
+</div>
+<div id="alpha-gallery" class="flex gap-4 overflow-x-auto pb-4 scroll-smooth" style="scrollbar-width: thin;"></div>
+<p class="text-center text-xs text-slate-400 mt-4">← sichqoncha bilan suring →</p>
+</div>
 </section>
+
 <main id="catalog-section" class="max-w-[1380px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
 <div>
@@ -1708,6 +1721,33 @@ function init3DDrag() {
   scene.addEventListener("pointerup", stop);
   scene.addEventListener("pointercancel", stop);
   scene.addEventListener("wheel", e => { e.preventDefault(); kb3dPos -= e.deltaY * 0.6; }, { passive: false });
+}
+
+
+function renderAlphaGallery() {
+  const gallery = document.getElementById("alpha-gallery");
+  if (!gallery) return;
+  if (!state.books || state.books.length === 0) {
+    setTimeout(renderAlphaGallery, 500);
+    return;
+  }
+  const sorted = state.books.slice().sort((a,b) => a.title.localeCompare(b.title)).slice(0, 24);
+  gallery.innerHTML = sorted.map(b => `
+    <div class="alpha-book-card" onclick="openBookDetailById(${b.id})">
+      <div class="hardcover-book ${Math.random()>0.5?'gold-variant':''} h-[120px] p-2 mb-2">
+        <div class="hardcover-inner-frame h-full rounded flex flex-col items-center justify-center text-center p-1">
+          <span class="text-[7px] uppercase tracking-wider text-gold-light font-bold">${escapeHtml((b.category||'').slice(0,8))}</span>
+          <span class="font-serif text-[10px] font-bold text-white leading-tight mt-1 line-clamp-3">${escapeHtml(b.title)}</span>
+        </div>
+      </div>
+      <p class="text-[10px] font-bold text-navy line-clamp-2 leading-tight">${escapeHtml(b.title)}</p>
+      <p class="text-[9px] text-slate-500 mt-0.5 truncate">${escapeHtml(b.author)}</p>
+      <div class="flex items-center justify-between mt-1.5">
+        <span class="text-[9px] text-gold">★ ${(b.rating||0).toFixed(1)}</span>
+        <span class="text-[8px] px-1.5 py-0.5 rounded-full ${b.available_copies>0?'bg-emerald-100 text-emerald-700':'bg-rose-100 text-rose-700'} font-bold">${b.available_copies>0?'Mavjud':'Band'}</span>
+      </div>
+    </div>
+  `).join("");
 }
 
 function escapeHtml(str) { return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;"); }
