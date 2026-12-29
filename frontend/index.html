@@ -540,13 +540,13 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div class="flex flex-col lg:flex-row items-start gap-6">
 <aside class="w-full lg:w-[240px] shrink-0 bg-white rounded-2xl p-5 shadow-soft border border-slate-200/70 space-y-6">
 <div>
-<h3 class="font-bold text-sm uppercase tracking-wider text-slate-400 mb-3">Kategoriyalar</h3>
+<h3 class="font-bold text-sm uppercase tracking-wider text-slate-400 mb-3" data-i18n="categories_title">Kategoriyalar</h3>
 <ul id="category-list" class="space-y-1"></ul>
 </div>
 <hr class="border-slate-100" />
 <div>
 <div class="flex items-center justify-between mb-3">
-<h3 class="font-bold text-sm uppercase tracking-wider text-slate-400">Tezkor filtrlar</h3>
+<h3 class="font-bold text-sm uppercase tracking-wider text-slate-400" data-i18n="quick_filters">Tezkor filtrlar</h3>
 </div>
 <div class="space-y-3">
 <label class="flex items-center gap-2.5 cursor-pointer group">
@@ -1246,9 +1246,9 @@ return `
 <div class="kb-availability-fill" style="width:${percent}%; background:${barColor};"></div>
 </div>
 <div class="kb-availability-text">
-<span class="kb-avail-count">${reserved}/${totalCopies} band</span>
+<span class="kb-avail-count">${reserved}/${totalCopies} ${translateLabel("band_count","band")}</span>
 ${available > 0 
-? `<span class="kb-avail-ok">🟢 ${available} ta boʼsh</span>` 
+? `<span class="kb-avail-ok">🟢 ${available} ${translateLabel("ta_bosh","ta boʼsh")}</span>` 
 : `<span class="kb-avail-none">🔴 Hammasi band</span>`}
 </div>
 </div>
@@ -1487,7 +1487,7 @@ menuWrap.classList.add("hidden");
 navAdmin.classList.add("hidden");
 navAdmin.classList.remove("inline-flex");
 mobAdmin.classList.add("hidden");
-heroAuth.textContent = "Universitet kirishi";
+heroAuth.textContent = translateLabel("btn_university","Universitet kirishi");
 }
 updateWidgetsAndBadges();
 }
@@ -2011,6 +2011,7 @@ function setLanguage(lang) {
   if (typeof renderCategories === 'function') renderCategories();
   if (typeof renderBooks === 'function') renderBooks();
   if (typeof renderNFCPanel === 'function') renderNFCPanel();
+  if (typeof updateAuthUI === 'function') updateAuthUI();
 }
 
 function updateLangSelector() {
@@ -2072,6 +2073,7 @@ function setLanguage(lang) {
   if (typeof renderCategories === 'function') renderCategories();
   if (typeof renderBooks === 'function') renderBooks();
   if (typeof renderNFCPanel === 'function') renderNFCPanel();
+  if (typeof updateAuthUI === 'function') updateAuthUI();
 }
 
 function updateLangSelector() {
@@ -2106,7 +2108,11 @@ const translations = {
     filter_available: "Faqat mavjudlari", filter_top_rated: "Top reyting (4.8+)", clear_filters: "Filtrlarni tozalash",
     status_available: "Mavjud", status_reserved: "Band",
     nfc_title: "Faol bron va NFC", nfc_feature: "NFC karta orqali kutubxonada 3 soniyada olib ketish",
-    nfc_bind: "📡 NFC karta bog'lash", active_reservations: "Faol bron qilingan kitoblar", availability: "Mavjudlik",
+    nfc_bind: "📡 NFC karta bog'lash",
+    quick_filters: "Tezkor filtrlar",
+    clear_filters: "Filtrlarni tozalash",
+    band_count: "band",
+    ta_bosh: "ta bo'sh", active_reservations: "Faol bron qilingan kitoblar", availability: "Mavjudlik",
     scanner: "Skaner", no_res_text: "Hozircha faol bron yo'q. Kitobni bron qilganingizda 2 soatlik jonli taymer shu yerda ishga tushadi.",
     btn_reserve: "Bron qilish", btn_cancel_reserve: "Bronni bekor qilish", btn_join_queue: "Navbatga yozilish", btn_read: "Read",
     "Axborot texnologiyalari": "IT va Dasturlash", "Matematika": "Matematika", "Fizika": "Fizika", "Kimyo": "Kimyo",
@@ -2125,7 +2131,11 @@ const translations = {
     filter_available: "Только доступные", filter_top_rated: "Топ рейтинг (4.8+)", clear_filters: "Сбросить фильтры",
     status_available: "Доступно", status_reserved: "Занято",
     nfc_title: "Активное бронирование и NFC", nfc_feature: "Забирайте книги через NFC карту за 3 секунды",
-    nfc_bind: "📡 Привязать NFC карту", active_reservations: "Активные бронирования", availability: "Доступность",
+    nfc_bind: "📡 Привязать NFC карту",
+    quick_filters: "Быстрые фильтры",
+    clear_filters: "Сбросить фильтры",
+    band_count: "занято",
+    ta_bosh: "свободно", active_reservations: "Активные бронирования", availability: "Доступность",
     scanner: "Сканер", no_res_text: "Пока нет активных бронирований. При бронировании книги здесь запустится 2-часовой таймер.",
     btn_reserve: "Забронировать", btn_cancel_reserve: "Отменить бронь", btn_join_queue: "В очередь", btn_read: "Читать",
     "Axborot texnologiyalari": "ИТ и программирование", "Matematika": "Математика", "Fizika": "Физика", "Kimyo": "Химия",
@@ -2144,7 +2154,11 @@ const translations = {
     filter_available: "Available only", filter_top_rated: "Top rated (4.8+)", clear_filters: "Clear filters",
     status_available: "Available", status_reserved: "Reserved",
     nfc_title: "Active Reservation & NFC", nfc_feature: "Pick up books via NFC card in 3 seconds",
-    nfc_bind: "📡 Bind NFC card", active_reservations: "Active Reservations", availability: "Availability",
+    nfc_bind: "📡 Bind NFC card",
+    quick_filters: "Quick filters",
+    clear_filters: "Clear filters",
+    band_count: "reserved",
+    ta_bosh: "available", active_reservations: "Active Reservations", availability: "Availability",
     scanner: "Scanner", no_res_text: "No active reservations yet. When you reserve a book, a 2-hour live timer starts here.",
     btn_reserve: "Reserve", btn_cancel_reserve: "Cancel reservation", btn_join_queue: "Join queue", btn_read: "Read",
     "Axborot texnologiyalari": "IT & Programming", "Matematika": "Mathematics", "Fizika": "Physics", "Kimyo": "Chemistry",
