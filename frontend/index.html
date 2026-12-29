@@ -1232,6 +1232,11 @@ else if (view === "3d") {
   if (v3d) { v3d.classList.remove("hidden"); homeEl.classList.add("hidden"); heroEl.classList.add("hidden"); cabEl.classList.add("hidden"); admEl.classList.add("hidden");
     window.dispatchEvent(new Event('kb3d-open'));
   }
+} else if (view === "3d") {
+  var v3d = document.getElementById("view-3d");
+  if (v3d) { v3d.classList.remove("hidden"); homeEl.classList.add("hidden"); heroEl.classList.add("hidden"); cabEl.classList.add("hidden"); admEl.classList.add("hidden");
+    window.dispatchEvent(new Event('kb3d-open'));
+  }
 } else if (view === "admin") { admEl.classList.remove("hidden"); renderAdminView(); window.scrollTo({ top: 0, behavior: "smooth" }); }
 document.querySelectorAll(".nav-pill").forEach(btn => { btn.classList.remove("bg-navy", "text-white", "shadow-xs"); btn.classList.add("text-slate-600"); });
 const activeBtn = document.getElementById(`nav-${view}`);
