@@ -1727,7 +1727,8 @@ currentView: "home",
 pendingBookId: null,
 nfcConfirmedCount: 142,
 reservationTimers: {},
-myQueue: []
+myQueue: [],
+  kb_overrides: {}
 };
 window.state = state;
 document.addEventListener("DOMContentLoaded", () => {
@@ -1744,6 +1745,7 @@ const user = localStorage.getItem("kb_user");
 const timers = localStorage.getItem("kb_timers");
 if (token && user) { state.token = token; state.user = JSON.parse(user); }
 if (timers) state.reservationTimers = JSON.parse(timers);
+    try { state.kb_overrides = JSON.parse(localStorage.getItem("kb_overrides") || "{}"); } catch(_) {}
 } catch (_) { localStorage.removeItem("kb_token"); localStorage.removeItem("kb_user"); }
 }
 async function fetchWithTimeout(url, options = {}, ms = 6500) {
@@ -1800,6 +1802,11 @@ return {
         : Math.max(0, Number(raw.copies || 1) - Number(raw.active_reservations || 0) - Number(raw.active_loans || 0))
 };
 }
+function applyOverrides(book) {
+  const o = state.kb_overrides && state.kb_overrides[book.id];
+  if (o) { book.is_available = o.is_available; book.reserved_by = o.reserved_by || null; }
+  return book;
+}
 async function loadBooks() {
 showSkeletons(true);
 try {
@@ -1808,7 +1815,7 @@ if (!res.ok) throw new Error("Offline");
 const data = await res.json();
 const list = Array.isArray(data) ? data : (data.books || []);
 setServerStatus(true);
-state.books = list.length > 0 ? list.map((b, i) => normalizeBook(b, i)) : structuredClone(DEMO_BOOKS);
+state.books = list.length > 0 ? list.map((b, i) => applyOverrides(normalizeBook(b, i))) : structuredClone(DEMO_BOOKS).map(applyOverrides);
 } catch (_) { setServerStatus(false); state.books = structuredClone(DEMO_BOOKS); }
 await loadMyQueue();
 setTimeout(() => { 
@@ -2289,9 +2296,22 @@ document.getElementById("admin-table-body").innerHTML = rows.map(b => `<tr class
 async function toggleBookAvailability(bookId) {
 const book = state.books.find(b => b.id === bookId);
 if (!book) return;
-if (state.isOnline && state.token) { try { await fetchWithTimeout(`${API_BASE}/books/${bookId}/toggle`, { method: "PATCH", headers: { "Authorization": `Bearer ${state.token}` } }, 5000); } catch (_) {} }
+let backendOk = false;
+if (state.isOnline && state.token) {
+  try {
+    const res = await fetchWithTimeout(`${API_BASE}/books/${bookId}/toggle`, { method: "PATCH", headers: { "Authorization": `Bearer ${state.token}` } }, 5000);
+    backendOk = res.ok;
+  } catch (_) {}
+}
 book.is_available = !book.is_available;
 if (book.is_available) book.reserved_by = null;
+if (!backendOk) {
+  state.kb_overrides[bookId] = { is_available: book.is_available, reserved_by: book.reserved_by };
+  try { localStorage.setItem("kb_overrides", JSON.stringify(state.kb_overrides)); } catch(_) {}
+} else {
+  delete state.kb_overrides[bookId];
+  try { localStorage.removeItem("kb_overrides"); } catch(_) {}
+}
 renderAdminView(); renderBooks();
 showToast(`"${book.title}" — ${book.is_available ? 'Mavjud' : 'Band'} deb belgilandi.`, "info");
 }
