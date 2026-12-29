@@ -1746,6 +1746,7 @@ const timers = localStorage.getItem("kb_timers");
 if (token && user) { state.token = token; state.user = JSON.parse(user); }
 if (timers) state.reservationTimers = JSON.parse(timers);
     try { state.kb_overrides = JSON.parse(localStorage.getItem("kb_overrides") || "{}"); } catch(_) {}
+    try { state.kb_overrides = JSON.parse(localStorage.getItem("kb_overrides") || "{}"); } catch(_) {}
 } catch (_) { localStorage.removeItem("kb_token"); localStorage.removeItem("kb_user"); }
 }
 async function fetchWithTimeout(url, options = {}, ms = 6500) {
