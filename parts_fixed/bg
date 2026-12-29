@@ -1,0 +1,100 @@
+-- Bolalaik kunlarimda … ikkinchi kitob... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Bolalaik kunlarimda … ikkinchi kitob',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000246',
+  'Zal: 1 | Javon: A | Tokcha: 246',
+  TRUE,
+  '2026/10-78',
+  0,
+  250000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Мирзиёев Ватан ва ҳалқ ҳақида ўйлар... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Мирзиёев Ватан ва ҳалқ ҳақида ўйлар',
+  'Ш',
+  'Huquqshunoslik',
+  '97899430000247',
+  'Zal: 1 | Javon: A | Tokcha: 247',
+  TRUE,
+  '2026/10-79',
+  0,
+  300000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- V.S.Volkenshteyn «Umumiy fizika kursidan masalalar... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'V.S.Volkenshteyn «Umumiy fizika kursidan masalalar to‘plami»',
+  'Noma''lum',
+  'Fizika',
+  '97899430000248',
+  'Zal: 1 | Javon: A | Tokcha: 248',
+  TRUE,
+  '2026/11-1, 2026/11-2, 2026/11-3 (+2 ta)',
+  0,
+  88352.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Introduction to Maple... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Introduction to Maple',
+  'Heck A',
+  'Axborot texnologiyalari',
+  '97899430000249',
+  'Zal: 1 | Javon: A | Tokcha: 249',
+  TRUE,
+  '2026/11-6, 2026/11-7, 2026/11-8 (+7 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- “Head First Java”... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '“Head First Java”',
+  'Kathy Sierra, Bert Bates Trisha Gee',
+  'Axborot texnologiyalari',
+  '97899430000250',
+  'Zal: 1 | Javon: A | Tokcha: 250',
+  TRUE,
+  '2026/11-16, 2026/11-17, 2026/11-18 (+7 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- “Modern C++ Programming Cookbook: Master modern C+... (20 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '“Modern C++ Programming Cookbook: Master modern C++ including the latest features of C++23 with 140+ practical recipes, 3rd Edition.”',
+  'Marius Bancila',
+  'Axborot texnologiyalari',
+  '97899430000251',
+  'Zal: 1 | Javon: A | Tokcha: 251',
+  TRUE,
+  '2026/11-26, 2026/11-27, 2026/11-28 (+17 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Reed Mark                                C++ progr... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Reed Mark                                C++ programming the ultimate beginners guide to learn C++ programming step-by-step                                   kitob asli shu nomda kelgan Mark Reed. “C++: 2 books in 1 - The Ultimate Beginners Guide to Master C++ Programming Quickly with NoPrior Experience (Computer Programming).”',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000252',
+  'Zal: 1 | Javon: A | Tokcha: 252',
+  TRUE,
+  '2026/11-46            , 2026/11-47, 2026/11-48 (+2 ta)',
+  0,
+  73196.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Laudon, Jane P. Laudon. Management Information Sys... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Laudon, Jane P. Laudon. Management Information Systems: Managing the Digital Firm., 17th ed. Part-II',
+  'Kenneth C',
+  'Jahon iqtisodiyoti',
+  '97899430000253',
+  'Zal: 1 | Javon: A | Tokcha: 253',
+  TRUE,
+  '2026/11-51, 2026/11-52, 2026/11-53 (+2 ta)',

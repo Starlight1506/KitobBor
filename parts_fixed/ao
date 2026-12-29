@@ -1,0 +1,100 @@
+  TRUE,
+  '2026/5-31, 2026/5-32, 2026/5-33 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Umumiy pedagogika : o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Umumiy pedagogika : o''quv qo''llanma',
+  'Maxammatova M.J',
+  'Pedagogika',
+  '97899430000108',
+  'Zal: 1 | Javon: A | Tokcha: 108',
+  TRUE,
+  '2026/5-36, 2026/5-37, 2026/5-38 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jahon tarixi. Eng yangi davr (1946-2021-yillar) : ... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jahon tarixi. Eng yangi davr (1946-2021-yillar) : o''quv qo''llanma',
+  'Nuriddinov E',
+  'Tarix',
+  '97899430000109',
+  'Zal: 1 | Javon: A | Tokcha: 109',
+  TRUE,
+  '2026/5-41, 2026/5-42, 2026/5-43 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Boshlang''ich ta''lim fanlari nazariyasi (matemati... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Boshlang''ich ta''lim fanlari nazariyasi (matematika) : darslik',
+  'Zokirov F.M',
+  'Matematika',
+  '97899430000110',
+  'Zal: 1 | Javon: A | Tokcha: 110',
+  TRUE,
+  '2026/5-46, 2026/5-47, 2026/5-48 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Pedagogika nazariyasi va tarixi : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Pedagogika nazariyasi va tarixi : darslik',
+  'Egamberdiyeva F',
+  'Pedagogika',
+  '97899430000111',
+  'Zal: 1 | Javon: A | Tokcha: 111',
+  TRUE,
+  '2026/5-51, 2026/5-52, 2026/5-53 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Boshlang''ich ta''limda tarbiya fani : o''quv qo''... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Boshlang''ich ta''limda tarbiya fani : o''quv qo''llanma',
+  'Mamadjanova D.B',
+  'Huquqshunoslik',
+  '97899430000112',
+  'Zal: 1 | Javon: A | Tokcha: 112',
+  TRUE,
+  '2026/5-61, 2026/5-62, 2026/5-63 (+2 ta)',
+  0,
+  175000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Kompyuter tarmoqlari: o`quv qo`llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Kompyuter tarmoqlari: o`quv qo`llanma',
+  'Sotvoldiyev D.M',
+  'Axborot texnologiyalari',
+  '97899430000113',
+  'Zal: 1 | Javon: A | Tokcha: 113',
+  TRUE,
+  '2026/5-66, 2026/5-67, 2026/5-68 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Maktabgacha oligofrenopedagogika: o`quv qo`llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Maktabgacha oligofrenopedagogika: o`quv qo`llanma',
+  'Nurkeldiyeva D.A',
+  'Pedagogika',
+  '97899430000114',
+  'Zal: 1 | Javon: A | Tokcha: 114',
+  TRUE,
+  '2026/5-71, 2026/5-72, 2026/5-73 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Boshlang`ich ta`limda bolalar adabiyoti: o`quv qo`... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Boshlang`ich ta`limda bolalar adabiyoti: o`quv qo`llanma',

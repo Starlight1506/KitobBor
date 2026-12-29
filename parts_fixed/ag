@@ -1,0 +1,100 @@
+-- Mualiflar jamoasi  Xalqaro ommaviy huquq darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Mualiflar jamoasi  Xalqaro ommaviy huquq darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000046',
+  'Zal: 1 | Javon: A | Tokcha: 46',
+  TRUE,
+  '2026/2-70, 2026/2-71, 2026/2-72 (+2 ta)',
+  0,
+  263300.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Коллектив авторов Уголовнопроцессуальное право (уг... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Коллектив авторов Уголовнопроцессуальное право (уголовный процесс) учебник',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000047',
+  'Zal: 1 | Javon: A | Tokcha: 47',
+  TRUE,
+  '2026/2-75, 2026/2-76, 2026/2-77 (+2 ta)',
+  0,
+  233000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Гражданское право Часть I : учебник... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Гражданское право Часть I : учебник',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000048',
+  'Zal: 1 | Javon: A | Tokcha: 48',
+  TRUE,
+  '2026/2-80, 2026/2-81, 2026/2-82 (+2 ta)',
+  0,
+  49000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- J. Gaziyev, A.A. Axrorov Ma''muriy huquq. O`quv qo... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'J. Gaziyev, A.A. Axrorov Ma''muriy huquq. O`quv qo`llanma',
+  'K',
+  'Huquqshunoslik',
+  '97899430000049',
+  'Zal: 1 | Javon: A | Tokcha: 49',
+  TRUE,
+  '2026/2-85, 2026/2-86, 2026/2-87 (+2 ta)',
+  0,
+  99400.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- T. Berdiyarov, D.Y. Xabibullayev Iqtisodiy  protse... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'T. Berdiyarov, D.Y. Xabibullayev Iqtisodiy  protsessual huquq O`quv qo`llanma',
+  'R',
+  'Huquqshunoslik',
+  '97899430000050',
+  'Zal: 1 | Javon: A | Tokcha: 50',
+  TRUE,
+  '2026/2-90, 2026/2-91, 2026/2-92 (+2 ta)',
+  0,
+  58500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ченг Конкурентное право в развивающихся странах  у... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ченг Конкурентное право в развивающихся странах  учебник',
+  'Toмaс K',
+  'Huquqshunoslik',
+  '97899430000051',
+  'Zal: 1 | Javon: A | Tokcha: 51',
+  TRUE,
+  '2026/2-95, 2026/2-96, 2026/2-97 (+2 ta)',
+  0,
+  150000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- A. Abdurashidov, Sh. X. Mamataliyeva Jinoyat prots... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'A. Abdurashidov, Sh. X. Mamataliyeva Jinoyat protssesida amaliy ko`nikmalarni rivojlantirish bo`yicha klinil seminarlar. O`quv qo`llanam',
+  'A',
+  'Huquqshunoslik',
+  '97899430000052',
+  'Zal: 1 | Javon: A | Tokcha: 52',
+  TRUE,
+  '2026/3-1, 2026/3-2, 2026/3-3 (+2 ta)',
+  0,
+  95000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jinoyat protsessida dalillar va isbot qolish : o''... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jinoyat protsessida dalillar va isbot qolish : o''quv qo''llanma',
+  'Maxmudov S',
+  'Huquqshunoslik',
+  '97899430000053',
+  'Zal: 1 | Javon: A | Tokcha: 53',
+  TRUE,
+  '2026/3-6, 2026/3-7, 2026/3-8 (+2 ta)',

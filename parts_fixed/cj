@@ -1,0 +1,100 @@
+  'Zal: 1 | Javon: A | Tokcha: 432',
+  TRUE,
+  '2026/25-50',
+  0,
+  930000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Financial Markets and Institutions: A European Per... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Financial Markets and Institutions: A European Perspective Fourth Edition   Jakob de Haan, Dirk Schoenmaker, Peter Wierts',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000433',
+  'Zal: 1 | Javon: A | Tokcha: 433',
+  TRUE,
+  '2026/25-51',
+  0,
+  820000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Entrepreneurial Finance: The Art and Science of Gr... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Entrepreneurial Finance: The Art and Science of Growing Ventures  
+ Luisa Alemany and Job J. Andreoli',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000434',
+  'Zal: 1 | Javon: A | Tokcha: 434',
+  TRUE,
+  '2026/25-52',
+  0,
+  770000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Economic Networks: Theory and Computation  
+ Thoma... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Economic Networks: Theory and Computation  
+ Thomas J. Sargent and John Stachurski  
+ Structural Analysis in the Social Sciences 53',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000435',
+  'Zal: 1 | Javon: A | Tokcha: 435',
+  TRUE,
+  '2026/25-53',
+  0,
+  553000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Gregory Mankiw and Mark P. Taylor  
+​ Sixth Editio... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Gregory Mankiw and Mark P. Taylor  
+​ Sixth Edition',
+  'Microeconomics  
+​ N',
+  'Jahon iqtisodiyoti',
+  '97899430000436',
+  'Zal: 1 | Javon: A | Tokcha: 436',
+  TRUE,
+  '2026/25-54',
+  0,
+  1070000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Microeconomics for Managers: Principles and Applic... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Microeconomics for Managers: Principles and Applications  
+​ Richard B. McKenzie, D. Eric Schansberg, Dwight R. Lee  
+ Fourth Edition',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000437',
+  'Zal: 1 | Javon: A | Tokcha: 437',
+  TRUE,
+  '2026/25-55',
+  0,
+  1785000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Key Concepts in Politics and International Relatio... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Key Concepts in Politics and International Relations  Sekond edition
+​ Andrew Heywood  
+​',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000438',
+  'Zal: 1 | Javon: A | Tokcha: 438',
+  TRUE,
+  '2026/25-56',
+  0,
+  552000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Thinking, Fast and Slow  
+ Daniel Kahneman... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Thinking, Fast and Slow  

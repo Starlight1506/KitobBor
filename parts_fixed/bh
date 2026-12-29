@@ -1,0 +1,100 @@
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Laudon, Jane P. Laudon. Management Information Sys... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Laudon, Jane P. Laudon. Management Information Systems: Managing the Digital Firm., 17th ed. Part-I',
+  'Kenneth C',
+  'Jahon iqtisodiyoti',
+  '97899430000254',
+  'Zal: 1 | Javon: A | Tokcha: 254',
+  TRUE,
+  '2026/11-56, 2026/11-57, 2026/11-58 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Volker Diekert, Manfred Kufleitner, Gerhard Rosenb... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Volker Diekert, Manfred Kufleitner, Gerhard Rosenberger, Ulrich Hertrampf. Elements of Discrete Mathematics. De Gruyter',
+  'Noma''lum',
+  'Matematika',
+  '97899430000255',
+  'Zal: 1 | Javon: A | Tokcha: 255',
+  TRUE,
+  '2026/11-61, 2026/11-62, 2026/11-63 (+2 ta)',
+  0,
+  74784.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Discrete Mathematics an open introduction fourth e... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Discrete Mathematics an open introduction fourth edition',
+  'Oscar Levin',
+  'Matematika',
+  '97899430000256',
+  'Zal: 1 | Javon: A | Tokcha: 256',
+  TRUE,
+  '2026/11-66, 2026/11-67, 2026/11-68 (+2 ta)',
+  0,
+  146388.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Cybersecurity Ethics: An Introduction.... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Cybersecurity Ethics: An Introduction.',
+  'Manjikian, Mary',
+  'Axborot texnologiyalari',
+  '97899430000257',
+  'Zal: 1 | Javon: A | Tokcha: 257',
+  TRUE,
+  '2026/11-71, 2026/11-72, 2026/11-73 (+2 ta)',
+  0,
+  75208.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jajodia, Sushil, Pierangela Samarati, and Moti Yun... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jajodia, Sushil, Pierangela Samarati, and Moti Yung. Encyclopedia of Cryptography, Security and Privacy.',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000258',
+  'Zal: 1 | Javon: A | Tokcha: 258',
+  TRUE,
+  '2026/11-76, 2026/11-77, 2026/11-78 (+22 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Security Engineering: A Guide to Building Dependab... (20 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Security Engineering: A Guide to Building Dependable Distributed Systems.',
+  'Anderson, Ross',
+  'Axborot texnologiyalari',
+  '97899430000259',
+  'Zal: 1 | Javon: A | Tokcha: 259',
+  TRUE,
+  '2026/12-1, 2026/12-2, 2026/12-3 (+17 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Goodrich, Roberto Tamassia, Michael H. Goldwasser.... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Goodrich, Roberto Tamassia, Michael H. Goldwasser. Data Structures and Algorithms in Python',
+  'Michael T',
+  'Axborot texnologiyalari',
+  '97899430000260',
+  'Zal: 1 | Javon: A | Tokcha: 260',
+  TRUE,
+  '2026/12-21, 2026/12-22, 2026/12-23 (+7 ta)',
+  0,
+  100778.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Myers. Data Structures and Algorithms in Java... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Myers. Data Structures and Algorithms in Java',
+  'Dan S',
+  'Axborot texnologiyalari',

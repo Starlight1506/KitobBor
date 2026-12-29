@@ -1,0 +1,100 @@
+  '97899430000261',
+  'Zal: 1 | Javon: A | Tokcha: 261',
+  TRUE,
+  '2026/12-31, 2026/12-32, 2026/12-33 (+7 ta)',
+  0,
+  83052.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Introduction to Linear Algebra... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Introduction to Linear Algebra',
+  'Gilbert Strang',
+  'Matematika',
+  '97899430000262',
+  'Zal: 1 | Javon: A | Tokcha: 262',
+  TRUE,
+  '2026/12-41, 2026/12-42, 2026/12-43 (+7 ta)',
+  0,
+  61640.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- George, Abhijith Ajayakumar. A Course in Linear Al... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'George, Abhijith Ajayakumar. A Course in Linear Algebra',
+  'Raju K',
+  'Matematika',
+  '97899430000263',
+  'Zal: 1 | Javon: A | Tokcha: 263',
+  TRUE,
+  '2026/12-51, 2026/12-52, 2026/12-53 (+7 ta)',
+  0,
+  73830.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Maple User Manual... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Maple User Manual',
+  'MapleSoft',
+  'Axborot texnologiyalari',
+  '97899430000264',
+  'Zal: 1 | Javon: A | Tokcha: 264',
+  TRUE,
+  '2026/12-61, 2026/12-62, 2026/12-63 (+2 ta)',
+  0,
+  91744.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- J. Introduction to MATLAB for Engineers... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'J. Introduction to MATLAB for Engineers',
+  'Palm, W',
+  'Axborot texnologiyalari',
+  '97899430000265',
+  'Zal: 1 | Javon: A | Tokcha: 265',
+  TRUE,
+  '2026/12-66, 2026/12-67, 2026/12-68 (+7 ta)',
+  0,
+  76162.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- “Professional JavaScript for Web Developers (Tech ... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '“Professional JavaScript for Web Developers (Tech Today) 5th Edition”',
+  'Matt Frisbie',
+  'Axborot texnologiyalari',
+  '97899430000266',
+  'Zal: 1 | Javon: A | Tokcha: 266',
+  TRUE,
+  '2026/12-76, 2026/12-77, 2026/12-78 (+22 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Database Security: Problems and Solutions. Dulles,... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Database Security: Problems and Solutions. Dulles, VA; Boston, MA; New Delhi: Mercury Learning and Information.',
+  'Diaz, Christopher',
+  'Axborot texnologiyalari',
+  '97899430000267',
+  'Zal: 1 | Javon: A | Tokcha: 267',
+  TRUE,
+  '2026/13-1, 2026/13-2, 2026/13-3 (+2 ta)',
+  0,
+  70332.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Barbara Illowsky, De Anza College, Susan Dean, De ... (15 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Barbara Illowsky, De Anza College, Susan Dean, De Anza College Introductory Statistics 2e. OpenStax, Rice University. Digital version',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000268',
+  'Zal: 1 | Javon: A | Tokcha: 268',
+  TRUE,
+  '2026/13-6, 2026/13-7, 2026/13-8 (+12 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Silberschaatz Abraham Operating system concepts Pa... (5 nusxa)

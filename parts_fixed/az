@@ -1,0 +1,100 @@
+  'Ergashev Uyg`un Jabborovich Kameral soliq nazoratini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000192',
+  'Zal: 1 | Javon: A | Tokcha: 192',
+  TRUE,
+  '2026/9-22, 2026/9-23',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Zakirov Ansabxon Akaidinovich  Mahalliy ishlab chi... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Zakirov Ansabxon Akaidinovich  Mahalliy ishlab chiqaruvchilarning mahsulotlarini xalqaro darajada muvofiqligini baholashning moliyaviy asoslarini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000193',
+  'Zal: 1 | Javon: A | Tokcha: 193',
+  TRUE,
+  '2026/9-24, 2026/9-25, 2026/9-26',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Umarov Jasur Tursunovich O`zbekistonda davlat xari... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Umarov Jasur Tursunovich O`zbekistonda davlat xaridlari tizimini tartibga solishning metodologik asoslarini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000194',
+  'Zal: 1 | Javon: A | Tokcha: 194',
+  TRUE,
+  '2026/9-27',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Xusanov Baxodir Sheraliyevich Aholini ijtimoiy ta'... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Xusanov Baxodir Sheraliyevich Aholini ijtimoiy ta''minotini tartibga solishning moliyaviy mexanizmini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000195',
+  'Zal: 1 | Javon: A | Tokcha: 195',
+  TRUE,
+  '2026/9-28, 2026/9-29, 2026/9-30 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Xaydarova Niginaxon Shuxrat qizi O`zbekiston moliy... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Xaydarova Niginaxon Shuxrat qizi O`zbekiston moliya bozorida moliya texnologiyalarini qo`llashning istiqbollari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000196',
+  'Zal: 1 | Javon: A | Tokcha: 196',
+  TRUE,
+  '2026/9-46',
+  0,
+  336.76
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Yusupov Shoxzod Maxmutmurodovich Tijorat banklari ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Yusupov Shoxzod Maxmutmurodovich Tijorat banklari kredit portfeli sifatini oshirish yo`llari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000197',
+  'Zal: 1 | Javon: A | Tokcha: 197',
+  TRUE,
+  '2026/9-47',
+  0,
+  336.713
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Nasimov Fazliddin Sirojevich Budjet taskilotlarida... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Nasimov Fazliddin Sirojevich Budjet taskilotlarida ichki auditni takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000198',
+  'Zal: 1 | Javon: A | Tokcha: 198',
+  TRUE,
+  '2026/9-58, 2026/9-59, 2026/9-60',
+  0,
+  657.6
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Yuldashev Nuriddin Toshmurzayevich O''zbekistonda ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Yuldashev Nuriddin Toshmurzayevich O''zbekistonda hayot sug''urtasi salohiyatini oshirish va rivojlantirish yo''nalishlari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000199',
+  'Zal: 1 | Javon: A | Tokcha: 199',
+  TRUE,
+  '2026/9-61',
+  0,
+  336.0

@@ -1,0 +1,100 @@
+... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Industrial Organization: Markets and Strategies  
+​ Second Edition  
+ Paul Belleflamme, Martin Peitz',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000418',
+  'Zal: 1 | Javon: A | Tokcha: 418',
+  TRUE,
+  '2026/25-36',
+  0,
+  840000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- The Economics of Art and Culture  
+Third Edition  ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'The Economics of Art and Culture  
+Third Edition   Karol J. Borowiecki, Charles M. Gray, James Heilbrun  
+​',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000419',
+  'Zal: 1 | Javon: A | Tokcha: 419',
+  TRUE,
+  '2026/25-37',
+  0,
+  715000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- ​ Managerial Economics: Problem-Solving in a Digit... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '​ Managerial Economics: Problem-Solving in a Digital World  
+​ Second Edition  
+​ Nick Wilkinson  
+​
+​',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000420',
+  'Zal: 1 | Javon: A | Tokcha: 420',
+  TRUE,
+  '2026/25-38',
+  0,
+  895000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Modeling Monetary Economies Fifth Edition Bruce Ch... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Modeling Monetary Economies Fifth Edition Bruce Champ, Scott Freeman, Joseph H. Haslag',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000421',
+  'Zal: 1 | Javon: A | Tokcha: 421',
+  TRUE,
+  '2026/25-39',
+  0,
+  852000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Integrated Digital Marketing in Practice Andrew Co... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Integrated Digital Marketing in Practice Andrew Corcoran',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000422',
+  'Zal: 1 | Javon: A | Tokcha: 422',
+  TRUE,
+  '2026/25-40',
+  0,
+  715000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Artificial Intelligence: A Guide to Intelligent Sy... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Artificial Intelligence: A Guide to Intelligent Systems  Fourth Edition Michael Negnevitsky',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000423',
+  'Zal: 1 | Javon: A | Tokcha: 423',
+  TRUE,
+  '2026/25-41',
+  0,
+  1750000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- When Everyone Knows That Everyone Knows… Steven Pi... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'When Everyone Knows That Everyone Knows… Steven Pinker',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000424',
+  'Zal: 1 | Javon: A | Tokcha: 424',
+  TRUE,
+  '2026/25-42',
+  0,
+  330000.0
+) ON CONFLICT (barcode) DO NOTHING;
+

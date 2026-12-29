@@ -1,0 +1,100 @@
+  TRUE,
+  '2026/24-51, 2026/24-52, 2026/24-53 (+22 ta)',
+  0,
+  231840.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- S.  Biznes kommunikatsiya. O`quv qo`llanma... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'S.  Biznes kommunikatsiya. O`quv qo`llanma',
+  'Allaberganov S',
+  'Huquqshunoslik',
+  '97899430000381',
+  'Zal: 1 | Javon: A | Tokcha: 381',
+  TRUE,
+  '2026/24-76, 2026/24-77, 2026/24-78 (+22 ta)',
+  0,
+  420000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Б. Юлдашев,  Д. П. Хашимова  Олий таълим тизимида ... (22 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Б. Юлдашев,  Д. П. Хашимова  Олий таълим тизимида интерфаол таълим усулларидан самарали фойдаланиш  ўқув методик қўлланма',
+  'И',
+  'Pedagogika',
+  '97899430000382',
+  'Zal: 1 | Javon: A | Tokcha: 382',
+  TRUE,
+  '2026/24-101, 2026/24-102, 2026/24-103 (+19 ta)',
+  0,
+  621000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Charles van Marrewijk and Steven Brakman THE ECONO... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Charles van Marrewijk and Steven Brakman THE ECONOMICS OF DEVELOPING AND EMERGING MARKETS',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000383',
+  'Zal: 1 | Javon: A | Tokcha: 383',
+  TRUE,
+  '2026/25-1',
+  0,
+  805000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Kenneth Winston Quantitave Risk and Potfolio Manag... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Kenneth Winston Quantitave Risk and Potfolio Management Theory and practice',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000384',
+  'Zal: 1 | Javon: A | Tokcha: 384',
+  TRUE,
+  '2026/25-2',
+  0,
+  965000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Bovee,  Jon V. Thill Business in Action Tenth edit... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Bovee,  Jon V. Thill Business in Action Tenth edition',
+  'Сourtland L',
+  'Jahon iqtisodiyoti',
+  '97899430000385',
+  'Zal: 1 | Javon: A | Tokcha: 385',
+  TRUE,
+  '2026/25-3',
+  0,
+  1547000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Paul Deitel  Harvey Deitel     C ++ How to program... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Paul Deitel  Harvey Deitel     C ++ How to program An objeects - Natural Approach  Eleventh edition',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000386',
+  'Zal: 1 | Javon: A | Tokcha: 386',
+  TRUE,
+  '2026/25-4',
+  0,
+  1460000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Oliver Linton Financial Econometrcs Models and met... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Oliver Linton Financial Econometrcs Models and methods',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000387',
+  'Zal: 1 | Javon: A | Tokcha: 387',
+  TRUE,
+  '2026/25-5',
+  0,
+  840000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Christopher Decker Second Edition  MODERN ECONOMIC... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Christopher Decker Second Edition  MODERN ECONOMIC REGULATION An introduction to theory and practice',

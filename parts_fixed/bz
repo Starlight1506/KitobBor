@@ -1,0 +1,100 @@
+
+-- Iqtisodiyot
+nazariyasi 2-kitob... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Iqtisodiyot
+nazariyasi 2-kitob',
+  'Shodmonov SH',
+  'Jahon iqtisodiyoti',
+  '97899430000363',
+  'Zal: 1 | Javon: A | Tokcha: 363',
+  TRUE,
+  '2026/20-56, 2026/20-57, 2026/20-58 (+2 ta)',
+  0,
+  185000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ibragimova
+Shahnoza
+Turgunovna Business English... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ibragimova
+Shahnoza
+Turgunovna Business English',
+  'Noma''lum',
+  'Ingliz tili',
+  '97899430000364',
+  'Zal: 1 | Javon: A | Tokcha: 364',
+  TRUE,
+  '2026/20-61, 2026/20-62, 2026/20-63 (+2 ta)',
+  0,
+  158400.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Z.Sagdillayeva, I.
+Choriyev, S.
+Hamidova, U.
+Yo‘ld... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Z.Sagdillayeva, I.
+Choriyev, S.
+Hamidova, U.
+Yo‘ldasheva Iqtisodiy tahlil',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000365',
+  'Zal: 1 | Javon: A | Tokcha: 365',
+  TRUE,
+  '2026/20-66, 2026/20-67, 2026/20-68 (+2 ta)',
+  0,
+  176500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Soliqlar va soliqqa
+tortish (4-modul).
+Yuridik sha... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Soliqlar va soliqqa
+tortish (4-modul).
+Yuridik shaxslarni
+soliqqa tortish
+O.A. Shodiyev.',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000366',
+  'Zal: 1 | Javon: A | Tokcha: 366',
+  TRUE,
+  '2026/20-71, 2026/20-72, 2026/20-73 (+2 ta)',
+  0,
+  189500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Inson huquqi : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Inson huquqi : darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000367',
+  'Zal: 1 | Javon: A | Tokcha: 367',
+  TRUE,
+  '2026/20-76, 2026/20-77, 2026/20-78 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- M G''aniyeva Inklyuziv ta''lim gospital pedagogika... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'M G''aniyeva Inklyuziv ta''lim gospital pedagogika.            O`quv qo`llanma',
+  'Noma''lum',
+  'Pedagogika',
+  '97899430000368',
+  'Zal: 1 | Javon: A | Tokcha: 368',
+  TRUE,
+  '2026/21-1, 2026/21-2, 2026/21-3 (+22 ta)',
+  0,
+  411264.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- R. Abdurazzoqov,    B.F. Abduraximov  Simmetrik ka... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'R. Abdurazzoqov,    B.F. Abduraximov  Simmetrik kalitli shifrlash algoritmlarining  nochiziqli komponenlarini tasniflash  va shakllantirishda intelektual algoritmlarni qo`llash masalalar.i Monografiya',

@@ -1,0 +1,100 @@
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000388',
+  'Zal: 1 | Javon: A | Tokcha: 388',
+  TRUE,
+  '2026/25-6',
+  0,
+  840000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Yuval Noah Harari MONEY Vintage minis... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Yuval Noah Harari MONEY Vintage minis',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000389',
+  'Zal: 1 | Javon: A | Tokcha: 389',
+  TRUE,
+  '2026/25-7',
+  0,
+  105000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jamie Bartlett How to talk to AI (and how not to) ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jamie Bartlett How to talk to AI (and how not to)  The instant Sunday Times bestseller  Jamie Bartlett is an expert guide Independent',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000390',
+  'Zal: 1 | Javon: A | Tokcha: 390',
+  TRUE,
+  '2026/25-8',
+  0,
+  205000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Thomas Erikson  How to Effectively Recognize, Avoi... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Thomas Erikson  How to Effectively Recognize, Avoid and Defend Yourself Against Toxic  People (and  Not Lose your mind)',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000391',
+  'Zal: 1 | Javon: A | Tokcha: 391',
+  TRUE,
+  '2026/25-9',
+  0,
+  205000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Bill Burnett & Dave Evans Desing Your new Work Lif... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Bill Burnett & Dave Evans Desing Your new Work Life',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000392',
+  'Zal: 1 | Javon: A | Tokcha: 392',
+  TRUE,
+  '2026/25-10',
+  0,
+  205000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Backhouse Brilliant in its insight and originality... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Backhouse Brilliant in its insight and originality Times Higher Education The Penguin history of Economics New and Revised',
+  'Roger E',
+  'Jahon iqtisodiyoti',
+  '97899430000393',
+  'Zal: 1 | Javon: A | Tokcha: 393',
+  TRUE,
+  '2026/25-11',
+  0,
+  260000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Nial Ferguson The Ascent of Money A Financial Hist... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Nial Ferguson The Ascent of Money A Financial History of the World',
+  'Noma''lum',
+  'Tarix',
+  '97899430000394',
+  'Zal: 1 | Javon: A | Tokcha: 394',
+  TRUE,
+  '2026/25-12',
+  0,
+  260000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Julie Zhuo The Making of a manager what to do when... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Julie Zhuo The Making of a manager what to do when everyone looks to you',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000395',
+  'Zal: 1 | Javon: A | Tokcha: 395',
+  TRUE,
+  '2026/25-13',
+  0,
+  200000.0
+) ON CONFLICT (barcode) DO NOTHING;

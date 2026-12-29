@@ -1,0 +1,100 @@
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jinoyatlarni kvalifikatsiya qilish muammolari (umumiy qism) : darslik',
+  'Salayev N.S., Niyozova S.S',
+  'Huquqshunoslik',
+  '97899430000522',
+  'Zal: 1 | Javon: A | Tokcha: 522',
+  TRUE,
+  '2026/51-51, 2026/51-52, 2026/51-53 (+47 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Kasbiy ko''nikmalar va metodologiya : darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Kasbiy ko''nikmalar va metodologiya : darslik',
+  'Tadjibayeva D.O., Oblomuradova X.N',
+  'Huquqshunoslik',
+  '97899430000523',
+  'Zal: 1 | Javon: A | Tokcha: 523',
+  TRUE,
+  '2026/51-101, 2026/51-102, 2026/51-103 (+47 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ma''muriy huquq Qism I : o''quv qo''llanma... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ma''muriy huquq Qism I : o''quv qo''llanma',
+  'Nematov J.N',
+  'Huquqshunoslik',
+  '97899430000524',
+  'Zal: 1 | Javon: A | Tokcha: 524',
+  TRUE,
+  '2026/52-1, 2026/52-2, 2026/52-3 (+47 ta)',
+  0,
+  89400.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- K. Kiberjinoyat huquqi : o''quv qo''llanma... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'K. Kiberjinoyat huquqi : o''quv qo''llanma',
+  'G''ulommamatova P.A',
+  'Huquqshunoslik',
+  '97899430000525',
+  'Zal: 1 | Javon: A | Tokcha: 525',
+  TRUE,
+  '2026/52-51, 2026/52-52, 2026/52-53 (+47 ta)',
+  0,
+  33000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Zamonaviy yurist uchun legal tech vositalari : o''... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Zamonaviy yurist uchun legal tech vositalari : o''quv qo''llanma',
+  'Inoyatov N.X',
+  'Huquqshunoslik',
+  '97899430000526',
+  'Zal: 1 | Javon: A | Tokcha: 526',
+  TRUE,
+  '2026/52-101, 2026/52-102, 2026/52-103 (+47 ta)',
+  0,
+  24300.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Xalqaro xavfsizlik asoslari : o''quv qo''llanma... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Xalqaro xavfsizlik asoslari : o''quv qo''llanma',
+  'Madaminova D.I',
+  'Huquqshunoslik',
+  '97899430000527',
+  'Zal: 1 | Javon: A | Tokcha: 527',
+  TRUE,
+  '2026/53-51, 2026/53-52, 2026/53-53 (+47 ta)',
+  0,
+  33000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- "Legal tech" : o''quv qo''llanma... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '"Legal tech" : o''quv qo''llanma',
+  'Eshonqulov J.F',
+  'Huquqshunoslik',
+  '97899430000528',
+  'Zal: 1 | Javon: A | Tokcha: 528',
+  TRUE,
+  '2026/53-101, 2026/53-102, 2026/53-103 (+47 ta)',
+  0,
+  35900.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Введение в уголовно-исполнительное право : учебное... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Введение в уголовно-исполнительное право : учебное пособие',
+  'Фазилов Ф.М',
+  'Huquqshunoslik',
+  '97899430000529',
+  'Zal: 1 | Javon: A | Tokcha: 529',
+  TRUE,
+  '2026/54-1, 2026/54-2, 2026/54-3 (+47 ta)',
+  0,

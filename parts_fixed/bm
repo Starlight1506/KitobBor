@@ -1,0 +1,100 @@
+Probabilistic Log... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Fabrizio Riguzzi
+“Foundations of
+Probabilistic Logic
+Programming”',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000289',
+  'Zal: 1 | Javon: A | Tokcha: 289',
+  TRUE,
+  '2026/14-66, 2026/14-67, 2026/14-68 (+7 ta)',
+  0,
+  78088.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Abdukhafizova. Law
+in Context... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Abdukhafizova. Law
+in Context',
+  'N.A',
+  'Huquqshunoslik',
+  '97899430000290',
+  'Zal: 1 | Javon: A | Tokcha: 290',
+  TRUE,
+  '2026/14-76, 2026/14-77, 2026/14-78 (+2 ta)',
+  0,
+  73936.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Andrew Hoffman “Web
+Application Security:
+Exploita... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Andrew Hoffman “Web
+Application Security:
+Exploitation and
+Countermeasures for
+Modern Web Applications”',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000291',
+  'Zal: 1 | Javon: A | Tokcha: 291',
+  TRUE,
+  '2026/14-81, 2026/14-82, 2026/14-83 (+7 ta)',
+  0,
+  78388.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- 2024.
+Understanding
+Cryptography: From
+Established... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '2024.
+Understanding
+Cryptography: From
+Established Symmetric
+and Asymmetric Ciphers
+to Post-Quantum
+Algorithms. 2nd ed. Berlin,
+Germany',
+  'Paar, Christof, Jan Pelzl and Tim Güneysu',
+  'Axborot texnologiyalari',
+  '97899430000292',
+  'Zal: 1 | Javon: A | Tokcha: 292',
+  TRUE,
+  '2026/14-91, 2026/14-92, 2026/14-93 (+7 ta)',
+  0,
+  73838.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- “Node.js Cookbook”... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '“Node.js Cookbook”',
+  'Bethany Griggs, Manuel Spigolon',
+  'Huquqshunoslik',
+  '97899430000293',
+  'Zal: 1 | Javon: A | Tokcha: 293',
+  TRUE,
+  '2026/15-1, 2026/15-2, 2026/15-3 (+7 ta)',
+  0,
+  55836.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- “Beginning Software Engineering”... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '“Beginning Software Engineering”',
+  'Rod Stephens',
+  'Axborot texnologiyalari',
+  '97899430000294',
+  'Zal: 1 | Javon: A | Tokcha: 294',
+  TRUE,
+  '2026/15-11, 2026/15-12, 2026/15-13 (+7 ta)',
+  0,
+  91532.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- 2022. Modern Cryptography, Volume 1: A Classical I... (5 nusxa)

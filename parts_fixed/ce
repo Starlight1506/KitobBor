@@ -1,0 +1,100 @@
+
+-- Thomas Erikson Surrounded by Psychopaths How to Pr... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Thomas Erikson Surrounded by Psychopaths How to Protect Yourself from being Manilated and Exploited in Business (and in Life)',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000396',
+  'Zal: 1 | Javon: A | Tokcha: 396',
+  TRUE,
+  '2026/25-14',
+  0,
+  220000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Carmine Gallo Talk Like TED The 9 public- speaking... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Carmine Gallo Talk Like TED The 9 public- speaking secrets of the world''s  top minds.',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000397',
+  'Zal: 1 | Javon: A | Tokcha: 397',
+  TRUE,
+  '2026/25-15',
+  0,
+  220000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jean Tirole Economics for the common good... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jean Tirole Economics for the common good',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000398',
+  'Zal: 1 | Javon: A | Tokcha: 398',
+  TRUE,
+  '2026/25-16',
+  0,
+  350000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Thomas Erikson Surrounded by  Liars How to Stop Ha... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Thomas Erikson Surrounded by  Liars How to Stop Half - Truths, Deception , and Gaslighting from Ruining Your Life',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000399',
+  'Zal: 1 | Javon: A | Tokcha: 399',
+  TRUE,
+  '2026/25-17',
+  0,
+  240000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Case, Ray C. Fair, Sharon M. Oster Principles of E... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Case, Ray C. Fair, Sharon M. Oster Principles of Economics Fourteenth edition',
+  'Karl E',
+  'Jahon iqtisodiyoti',
+  '97899430000400',
+  'Zal: 1 | Javon: A | Tokcha: 400',
+  TRUE,
+  '2026/25-18',
+  0,
+  1216000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Gregory Claeys,Marie le Mouel, Simone Tagliapietra... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Gregory Claeys,Marie le Mouel, Simone Tagliapietra, Guntram B. Wolf Georg Zachmann The Macroeconomics of Decarbonisation Implication and Policies',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000401',
+  'Zal: 1 | Javon: A | Tokcha: 401',
+  TRUE,
+  '2026/25-19',
+  0,
+  464000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ian Mcleod Key Concepts in Law 2 nd edition... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ian Mcleod Key Concepts in Law 2 nd edition',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000402',
+  'Zal: 1 | Javon: A | Tokcha: 402',
+  TRUE,
+  '2026/25-20',
+  0,
+  680000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Clennon Doyle Abby Wambach Amanda Doyle We can Do ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Clennon Doyle Abby Wambach Amanda Doyle We can Do Hard Things answers to life''s 20 qvestions',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000403',
+  'Zal: 1 | Javon: A | Tokcha: 403',
+  TRUE,

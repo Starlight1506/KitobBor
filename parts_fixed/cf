@@ -1,0 +1,100 @@
+  '2026/25-21',
+  0,
+  300000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Scarborough Willam Henry Scott III Professor of En... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Scarborough Willam Henry Scott III Professor of Entepreneurship Presbyterian Collge Essentials of Entrepreneurship and  Small Business Management Tenth Edition',
+  'Norman M',
+  'Jahon iqtisodiyoti',
+  '97899430000404',
+  'Zal: 1 | Javon: A | Tokcha: 404',
+  TRUE,
+  '2026/25-22',
+  0,
+  1725000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Zimbardo Robert  L Johnson, Vivivan McCann Hamiton... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Zimbardo Robert  L Johnson, Vivivan McCann Hamiton PSYCHOLOGY: Core Consepts Seventh edition',
+  'Philip G',
+  'Huquqshunoslik',
+  '97899430000405',
+  'Zal: 1 | Javon: A | Tokcha: 405',
+  TRUE,
+  '2026/25-23',
+  0,
+  1790000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ray Fells & Noa Sheer Efective negotiation from Re... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ray Fells & Noa Sheer Efective negotiation from Research to Resuits 4 th edition',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000406',
+  'Zal: 1 | Javon: A | Tokcha: 406',
+  TRUE,
+  '2026/25-24',
+  0,
+  1110000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Rudd  A practical  Guide to  Macroeconomics... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Rudd  A practical  Guide to  Macroeconomics',
+  'Jeremy B',
+  'Jahon iqtisodiyoti',
+  '97899430000407',
+  'Zal: 1 | Javon: A | Tokcha: 407',
+  TRUE,
+  '2026/25-25',
+  0,
+  535000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jean Tiroli  Nobel Laureate in Economics  The Theo... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jean Tiroli  Nobel Laureate in Economics  The Theory of Corporate finance',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000408',
+  'Zal: 1 | Javon: A | Tokcha: 408',
+  TRUE,
+  '2026/25-26',
+  0,
+  1750000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Green Simpson colllege Warren J Keegan Late, Pace ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Green Simpson colllege Warren J Keegan Late, Pace University Global Marketing Tenth edition',
+  'Mark C',
+  'Jahon iqtisodiyoti',
+  '97899430000409',
+  'Zal: 1 | Javon: A | Tokcha: 409',
+  TRUE,
+  '2026/25-27',
+  0,
+  1760000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Arnold Tom L. Beauchamp Norman E. Bowie Ethikal Th... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Arnold Tom L. Beauchamp Norman E. Bowie Ethikal Theory and Business',
+  'Denis G',
+  'Jahon iqtisodiyoti',
+  '97899430000410',
+  'Zal: 1 | Javon: A | Tokcha: 410',
+  TRUE,
+  '2026/25-28',
+  0,
+  930000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Philip Kotler, Gary Armstrong Sridhar Balasubraman... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Philip Kotler, Gary Armstrong Sridhar Balasubramanian Principles of Marketing Nineteenth edition',
+  'Noma''lum',

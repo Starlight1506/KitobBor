@@ -1,0 +1,100 @@
+  'Ish yuritish analitikasi : o''quv qo''llanma',
+  'Otakuzieva Z.M',
+  'Huquqshunoslik',
+  '97899430000092',
+  'Zal: 1 | Javon: A | Tokcha: 92',
+  TRUE,
+  '2026/4-46, 2026/4-47, 2026/4-48 (+2 ta)',
+  0,
+  196000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Pedagogika. Psixologiya : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Pedagogika. Psixologiya : darslik',
+  'Qodirov X.O',
+  'Pedagogika',
+  '97899430000093',
+  'Zal: 1 | Javon: A | Tokcha: 93',
+  TRUE,
+  '2026/4-51, 2026/4-52, 2026/4-53 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- O''zbekistonning eng yangi tarixi : o''quv qo''lla... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'O''zbekistonning eng yangi tarixi : o''quv qo''llanma',
+  'Xomitov R',
+  'Tarix',
+  '97899430000094',
+  'Zal: 1 | Javon: A | Tokcha: 94',
+  TRUE,
+  '2026/4-56, 2026/4-57, 2026/4-58 (+2 ta)',
+  0,
+  201600.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- English for computer engineering professionals... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'English for computer engineering professionals',
+  'Razzokova G.R',
+  'Ingliz tili',
+  '97899430000095',
+  'Zal: 1 | Javon: A | Tokcha: 95',
+  TRUE,
+  '2026/4-61, 2026/4-62, 2026/4-63 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- English for computers : o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'English for computers : o''quv qo''llanma',
+  'Xujaniyazova G.Yu',
+  'Ingliz tili',
+  '97899430000096',
+  'Zal: 1 | Javon: A | Tokcha: 96',
+  TRUE,
+  '2026/4-71, 2026/4-72, 2026/4-73 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ijtimoiy pedagogika : o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ijtimoiy pedagogika : o''quv qo''llanma',
+  'Isayeva G.P',
+  'Pedagogika',
+  '97899430000097',
+  'Zal: 1 | Javon: A | Tokcha: 97',
+  TRUE,
+  '2026/4-76, 2026/4-77, 2026/4-78 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Badelbayeva Yu.O.        English... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Badelbayeva Yu.O.        English',
+  'Noma''lum',
+  'Ingliz tili',
+  '97899430000098',
+  'Zal: 1 | Javon: A | Tokcha: 98',
+  TRUE,
+  '2026/4-81, 2026/4-82, 2026/4-83 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- English for digital economy... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'English for digital economy',
+  'Muxitdinova M.R',
+  'Ingliz tili',
+  '97899430000099',
+  'Zal: 1 | Javon: A | Tokcha: 99',
+  TRUE,
+  '2026/4-86, 2026/4-87, 2026/4-88 (+2 ta)',
+  0,
+  0

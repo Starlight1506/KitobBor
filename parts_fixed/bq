@@ -1,0 +1,100 @@
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Axborot
+kommunikatsiya
+texnologiyalar. O’quv
+qo’ll... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Axborot
+kommunikatsiya
+texnologiyalar. O’quv
+qo’llanma.',
+  'Mirzayeva M.B.,
+O’lmasxo’jayev Z, Olimov
+N.N',
+  'Huquqshunoslik',
+  '97899430000313',
+  'Zal: 1 | Javon: A | Tokcha: 313',
+  TRUE,
+  '2026/17-21, 2026/17-22, 2026/17-23 (+2 ta)',
+  0,
+  45528.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Atamuradov, S.S.
+Salimov. Mobil ilovalar
+yaratish.... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Atamuradov, S.S.
+Salimov. Mobil ilovalar
+yaratish. Oʻquv qoʻllanma.',
+  'J.J',
+  'Huquqshunoslik',
+  '97899430000314',
+  'Zal: 1 | Javon: A | Tokcha: 314',
+  TRUE,
+  '2026/17-26, 2026/17-27, 2026/17-28 (+2 ta)',
+  0,
+  52736.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- В.
+Информационные
+технологии в 2 т. Том 1 :
+учебни... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'В.
+Информационные
+технологии в 2 т. Том 1 :
+учебник для вузов',
+  'Трофимов В',
+  'Huquqshunoslik',
+  '97899430000315',
+  'Zal: 1 | Javon: A | Tokcha: 315',
+  TRUE,
+  '2026/17-31, 2026/17-32, 2026/17-33 (+2 ta)',
+  0,
+  65456.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Информатика базовый курс Часть-1... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Информатика базовый курс Часть-1',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000316',
+  'Zal: 1 | Javon: A | Tokcha: 316',
+  TRUE,
+  '2026/17-36, 2026/17-37, 2026/17-38 (+2 ta)',
+  0,
+  72664.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Информатика базовый курс Часть-2... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Информатика базовый курс Часть-2',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000317',
+  'Zal: 1 | Javon: A | Tokcha: 317',
+  TRUE,
+  '2026/17-41, 2026/17-42, 2026/17-43 (+2 ta)',
+  0,
+  72664.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- “React and React
+Native”... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '“React and React
+Native”',
+  'Mikhail Sakhniuk, Adam
+Boduch',
+  'Huquqshunoslik',
+  '97899430000318',
+  'Zal: 1 | Javon: A | Tokcha: 318',
+  TRUE,
+  '2026/17-46, 2026/17-47, 2026/17-48 (+2 ta)',
+  0,
+  137908.0
+) ON CONFLICT (barcode) DO NOTHING;

@@ -1,0 +1,100 @@
+  '97899430000061',
+  'Zal: 1 | Javon: A | Tokcha: 61',
+  TRUE,
+  '2026/3-46, 2026/3-47, 2026/3-48 (+2 ta)',
+  0,
+  17000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Notariat : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Notariat : darslik',
+  'Pirmatov O.Sh',
+  'Huquqshunoslik',
+  '97899430000062',
+  'Zal: 1 | Javon: A | Tokcha: 62',
+  TRUE,
+  '2026/3-51, 2026/3-52, 2026/3-53 (+2 ta)',
+  0,
+  27600.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Xalqaro ekologiya huquqi fanidan amaliy kazuslar t... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Xalqaro ekologiya huquqi fanidan amaliy kazuslar to''plami : o''quv qo''llanma',
+  'Nishonov A.U',
+  'Huquqshunoslik',
+  '97899430000063',
+  'Zal: 1 | Javon: A | Tokcha: 63',
+  TRUE,
+  '2026/3-56, 2026/3-57, 2026/3-58 (+2 ta)',
+  0,
+  51000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Davlat va huquq nazariyasi modulidan praktikum : o... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Davlat va huquq nazariyasi modulidan praktikum : o''quv-uslubiy qo''llanma',
+  'Hayitov Sh.R',
+  'Huquqshunoslik',
+  '97899430000064',
+  'Zal: 1 | Javon: A | Tokcha: 64',
+  TRUE,
+  '2026/3-61, 2026/3-62, 2026/3-63 (+2 ta)',
+  0,
+  27000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Fuqarolik protsessual huquqi : o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Fuqarolik protsessual huquqi : o''quv qo''llanma',
+  'Esanova Z.N',
+  'Huquqshunoslik',
+  '97899430000065',
+  'Zal: 1 | Javon: A | Tokcha: 65',
+  TRUE,
+  '2026/3-66, 2026/3-67, 2026/3-68 (+2 ta)',
+  0,
+  15000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Iste''molchilarning huquqlarini internet tarmog''i... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Iste''molchilarning huquqlarini internet tarmog''ida himoya qilish : o''quv qo''llanma',
+  'Babayev Dj.I',
+  'Huquqshunoslik',
+  '97899430000066',
+  'Zal: 1 | Javon: A | Tokcha: 66',
+  TRUE,
+  '2026/3-71, 2026/3-72, 2026/3-73 (+2 ta)',
+  0,
+  24000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jinoiy javobgarlikdan va jazodan ozod qilish : o''... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jinoiy javobgarlikdan va jazodan ozod qilish : o''quv qo''llanma',
+  'Altiyev R.S',
+  'Huquqshunoslik',
+  '97899430000067',
+  'Zal: 1 | Javon: A | Tokcha: 67',
+  TRUE,
+  '2026/3-76, 2026/3-77, 2026/3-78 (+2 ta)',
+  0,
+  22200.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- М.  Гражданское право :  учебное пособие        ( ... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'М.  Гражданское право :  учебное пособие        ( общая часть)',
+  'Бурханова Л',
+  'Huquqshunoslik',
+  '97899430000068',
+  'Zal: 1 | Javon: A | Tokcha: 68',
+  TRUE,
+  '2026/3-81, 2026/3-82, 2026/3-83 (+2 ta)',
+  0,
+  49000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- С Гулямов Киберправо : учебник... (5 nusxa)

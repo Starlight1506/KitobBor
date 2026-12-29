@@ -1,0 +1,100 @@
+-- ​Writing Research Papers: A Complete Guide   Sixte... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '​Writing Research Papers: A Complete Guide   Sixteenth Edition  James D. Lester, James D. Lester, Jr',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000425',
+  'Zal: 1 | Javon: A | Tokcha: 425',
+  TRUE,
+  '2026/25-43',
+  0,
+  1393000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- The Diary of a CEO: The 33 Laws of Business & Life... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'The Diary of a CEO: The 33 Laws of Business & Life  Steven Bartlett',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000426',
+  'Zal: 1 | Javon: A | Tokcha: 426',
+  TRUE,
+  '2026/25-44',
+  0,
+  190000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Designing Your Life: Build the Perfect Career, Ste... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Designing Your Life: Build the Perfect Career, Step by Step Bill Burnett & Dave Evans',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000427',
+  'Zal: 1 | Javon: A | Tokcha: 427',
+  TRUE,
+  '2026/25-45',
+  0,
+  220000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Our Final Invention: Artificial Intelligence and t... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Our Final Invention: Artificial Intelligence and the End of the Human Era   James Barrat',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000428',
+  'Zal: 1 | Javon: A | Tokcha: 428',
+  TRUE,
+  '2026/25-46',
+  0,
+  190000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Research Methods in Business Studies  Fifth Editio... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Research Methods in Business Studies  Fifth Edition  
+ Pervez Ghauri, Kjell Grønhaug, Roger Strange',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000429',
+  'Zal: 1 | Javon: A | Tokcha: 429',
+  TRUE,
+  '2026/25-47',
+  0,
+  750000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- The Economics of Platforms: Concepts and Strategy ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'The Economics of Platforms: Concepts and Strategy   Paul Belleflamme and Martin Peitz',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000430',
+  'Zal: 1 | Javon: A | Tokcha: 430',
+  TRUE,
+  '2026/25-48',
+  0,
+  482000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Essential  Managers Management Handbook  New Editi... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Essential  Managers Management Handbook  New Edition',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000431',
+  'Zal: 1 | Javon: A | Tokcha: 431',
+  TRUE,
+  '2026/25-49',
+  0,
+  930000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Critical Thinking Skills: Effective Analysis, Argu... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Critical Thinking Skills: Effective Analysis, Argument and Reflection   4th Edition  
+​ Stella Cottrell  
+​ Study Skills',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000432',

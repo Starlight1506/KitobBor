@@ -1,0 +1,100 @@
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- English for computer engineering  2 qism... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'English for computer engineering  2 qism',
+  'Razzokova G.R',
+  'Ingliz tili',
+  '97899430000100',
+  'Zal: 1 | Javon: A | Tokcha: 100',
+  TRUE,
+  '2026/4-91, 2026/4-92, 2026/4-93 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Boshlang''ich ta''lim pedagogikasi : o''quv qo''ll... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Boshlang''ich ta''lim pedagogikasi : o''quv qo''llanma',
+  'Avliyaqulov T.X',
+  'Pedagogika',
+  '97899430000101',
+  'Zal: 1 | Javon: A | Tokcha: 101',
+  TRUE,
+  '2026/4-96, 2026/4-97, 2026/4-98 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- C++. Obyektga yo''naltirilgan dasturlash : o''quv ... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'C++. Obyektga yo''naltirilgan dasturlash : o''quv qo''llanma',
+  'Madraximov Sh.F',
+  'Axborot texnologiyalari',
+  '97899430000102',
+  'Zal: 1 | Javon: A | Tokcha: 102',
+  TRUE,
+  '2026/5-1, 2026/5-2, 2026/5-3 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- База данных : учебник... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'База данных : учебник',
+  'Хужакулов Т.А',
+  'Huquqshunoslik',
+  '97899430000103',
+  'Zal: 1 | Javon: A | Tokcha: 103',
+  TRUE,
+  '2026/5-6, 2026/5-7, 2026/5-8 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Философия : учебное пособие... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Философия : учебное пособие',
+  'Кенжаев Ш',
+  'Falsafa',
+  '97899430000104',
+  'Zal: 1 | Javon: A | Tokcha: 104',
+  TRUE,
+  '2026/5-11, 2026/5-12, 2026/5-13 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Экология ҳуқуқи : дарслик... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Экология ҳуқуқи : дарслик',
+  'Нигматов А',
+  'Huquqshunoslik',
+  '97899430000105',
+  'Zal: 1 | Javon: A | Tokcha: 105',
+  TRUE,
+  '2026/5-16, 2026/5-17, 2026/5-18 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Intellektual axborot texnologiyalari : o''quv qo''... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Intellektual axborot texnologiyalari : o''quv qo''llanma',
+  'Kadirov M.M',
+  'Huquqshunoslik',
+  '97899430000106',
+  'Zal: 1 | Javon: A | Tokcha: 106',
+  TRUE,
+  '2026/5-26, 2026/5-27, 2026/5-28 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- English for it students... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'English for it students',
+  'Saidvaliyeva D.R',
+  'Ingliz tili',
+  '97899430000107',
+  'Zal: 1 | Javon: A | Tokcha: 107',

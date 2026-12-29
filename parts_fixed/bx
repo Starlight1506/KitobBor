@@ -1,0 +1,100 @@
+  'Rejda, G',
+  'Jahon iqtisodiyoti',
+  '97899430000351',
+  'Zal: 1 | Javon: A | Tokcha: 351',
+  TRUE,
+  '2026/19-51, 2026/19-52, 2026/19-53 (+2 ta)',
+  0,
+  185608.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Silberschatz, A., Korth, H.
+F., & Sudarshan, S.
+(2... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Silberschatz, A., Korth, H.
+F., & Sudarshan, S.
+(2020). Database System
+Concepts (7th ed.).
+McGraw-Hill.',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000352',
+  'Zal: 1 | Javon: A | Tokcha: 352',
+  TRUE,
+  '2026/19-56, 2026/19-57, 2026/19-58 (+22 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Mikroiqtisodiyot
+Darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Mikroiqtisodiyot
+Darslik',
+  'B.T.Salimov,
+M.S.Yusupov,
+B.B.Salimov',
+  'Jahon iqtisodiyoti',
+  '97899430000353',
+  'Zal: 1 | Javon: A | Tokcha: 353',
+  TRUE,
+  '2026/20-1, 2026/20-2, 2026/20-3 (+2 ta)',
+  0,
+  183000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- S. Institutsional
+iqtisodiyot... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'S. Institutsional
+iqtisodiyot',
+  'Oblomuradov N.
+N., Ochilov I',
+  'Jahon iqtisodiyoti',
+  '97899430000354',
+  'Zal: 1 | Javon: A | Tokcha: 354',
+  TRUE,
+  '2026/20-6, 2026/20-7, 2026/20-8 (+2 ta)',
+  0,
+  162500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Soliq va Soliqqa
+tortish... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Soliq va Soliqqa
+tortish',
+  'A.
+Taniyev, S.
+Alikulov,Z.
+Axrorov,
+Sh.Tuychiyev',
+  'Huquqshunoslik',
+  '97899430000355',
+  'Zal: 1 | Javon: A | Tokcha: 355',
+  TRUE,
+  '2026/20-11, 2026/20-12, 2026/20-13 (+2 ta)',
+  0,
+  164800.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- N.I.Iminovа Rаqаmli
+Iqtisodiyot vа
+Innovаtsiyа... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'N.I.Iminovа Rаqаmli
+Iqtisodiyot vа
+Innovаtsiyа',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000356',
+  'Zal: 1 | Javon: A | Tokcha: 356',
+  TRUE,
+  '2026/20-16, 2026/20-17, 2026/20-18 (+2 ta)',
+  0,
+  158000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- B.B.
+Berkinov,

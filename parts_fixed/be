@@ -1,0 +1,100 @@
+  '2026/10-56',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- S A Abduvaliyev Tijorat banklari investitsiya  fao... (4 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'S A Abduvaliyev Tijorat banklari investitsiya  faoliyatini rivojlantirish  metodologiyasini  takomilashtirish  Monografiya',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000231',
+  'Zal: 1 | Javon: A | Tokcha: 231',
+  TRUE,
+  '2026/10-57, 2026/10-58, 2026/10-59 (+1 ta)',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- N R Ismatov Bank kredit portfeli riskini baholash ... (4 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'N R Ismatov Bank kredit portfeli riskini baholash va boshqarishning metodoligik asoslari Monografiya',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000232',
+  'Zal: 1 | Javon: A | Tokcha: 232',
+  TRUE,
+  '2026/10-61, 2026/10-62, 2026/10-63 (+1 ta)',
+  0,
+  75000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- A. Abdiyeva MARKETING  darslik... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'A. Abdiyeva MARKETING  darslik',
+  'D',
+  'Jahon iqtisodiyoti',
+  '97899430000233',
+  'Zal: 1 | Javon: A | Tokcha: 233',
+  TRUE,
+  '2026/10-65',
+  0,
+  100000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Sharipov Innovatsion bank xizmatlarini rivojlantir... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Sharipov Innovatsion bank xizmatlarini rivojlantirish istiqbollari monografuya',
+  'T.M',
+  'Huquqshunoslik',
+  '97899430000234',
+  'Zal: 1 | Javon: A | Tokcha: 234',
+  TRUE,
+  '2026/10-66',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- R. Ismatov  Bank kreditlari foiziga ta''sir etuvch... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'R. Ismatov  Bank kreditlari foiziga ta''sir etuvchi omillarni baholashing ustuvor yo`nashilari monografiya',
+  'N',
+  'Huquqshunoslik',
+  '97899430000235',
+  'Zal: 1 | Javon: A | Tokcha: 235',
+  TRUE,
+  '2026/10-67',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Нормухамедов Синдикалашган кредитлар орқали инвест... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Нормухамедов Синдикалашган кредитлар орқали инвестицион лойҳаларни молиялаштиришни ривожлантириш monografiya',
+  'С.Р',
+  'Huquqshunoslik',
+  '97899430000236',
+  'Zal: 1 | Javon: A | Tokcha: 236',
+  TRUE,
+  '2026/10-68',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- O. Axmedova Tijorat banklarda komplayens - nazorat... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'O. Axmedova Tijorat banklarda komplayens - nazorat tizimini takomillashtirish yo`llari   monografiya',
+  'X',
+  'Huquqshunoslik',
+  '97899430000237',
+  'Zal: 1 | Javon: A | Tokcha: 237',
+  TRUE,
+  '2026/10-69',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Axrorov Moliyaviy tizin va inqirozlar O`quv qollan... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Axrorov Moliyaviy tizin va inqirozlar O`quv qollanma',
+  'Z',

@@ -1,0 +1,100 @@
+  TRUE,
+  '2026/10-11, 2026/10-12',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Axmedova Muqaddasxon Tursunovna       Moliya huquq... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Axmedova Muqaddasxon Tursunovna       Moliya huquqi : darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000208',
+  'Zal: 1 | Javon: A | Tokcha: 208',
+  TRUE,
+  '2026/10-13, 2026/10-14, 2026/10-15 (+2 ta)',
+  0,
+  67.4
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ахмедова Муқаддасхон Турсуновна Амир Темур давлати... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ахмедова Муқаддасхон Турсуновна Амир Темур давлатида хавфсизликни таъминлашнинг ташкилий-ҳуқуқий асослари (монография)',
+  'Noma''lum',
+  'Tarix',
+  '97899430000209',
+  'Zal: 1 | Javon: A | Tokcha: 209',
+  TRUE,
+  '2026/10-18, 2026/10-19, 2026/10-20 (+2 ta)',
+  0,
+  66.2
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Йўлдошев Жаҳонгир Тўрабоевич Молия бозорлари ва ин... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Йўлдошев Жаҳонгир Тўрабоевич Молия бозорлари ва институтлари фанидан практикум (ўқув қўлланма)',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000210',
+  'Zal: 1 | Javon: A | Tokcha: 210',
+  TRUE,
+  '2026/10-23, 2026/10-24, 2026/10-25 (+7 ta)',
+  0,
+  74.3
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Сувонов Ўктам Соя ва ёруғлик орасидаги ҳаёт : гиёҳ... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Сувонов Ўктам Соя ва ёруғлик орасидаги ҳаёт : гиёҳвандлик муаммосига ички ва ташқи қарашлар',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000211',
+  'Zal: 1 | Javon: A | Tokcha: 211',
+  TRUE,
+  '2026/10-33, 2026/10-34, 2026/10-35 (+2 ta)',
+  0,
+  77.8
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Globallashuv asoslari : darslik... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Globallashuv asoslari : darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000212',
+  'Zal: 1 | Javon: A | Tokcha: 212',
+  TRUE,
+  '2026/10-38',
+  0,
+  57.2
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Saurov Ravshonbek Davlat xizmatlari ko''rsatish in... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Saurov Ravshonbek Davlat xizmatlari ko''rsatish institutlarining ijtimoiy funksiyalari : monografiya',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000213',
+  'Zal: 1 | Javon: A | Tokcha: 213',
+  TRUE,
+  '2026/10-39',
+  0,
+  35.2
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ilmiy tadqiqot metodologiyasi : darslik... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ilmiy tadqiqot metodologiyasi : darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000214',
+  'Zal: 1 | Javon: A | Tokcha: 214',
+  TRUE,
+  '2026/10-40',
+  0,
+  47.2
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ijtimoiy falsafa : darslik... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ijtimoiy falsafa : darslik',

@@ -1,0 +1,100 @@
+  'Grant Fritchey',
+  'Huquqshunoslik',
+  '97899430000283',
+  'Zal: 1 | Javon: A | Tokcha: 283',
+  TRUE,
+  '2026/14-21, 2026/14-22, 2026/14-23 (+7 ta)',
+  0,
+  98970.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Addy Osmani “Learning
+JavaScript Design
+Patterns”... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Addy Osmani “Learning
+JavaScript Design
+Patterns”',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000284',
+  'Zal: 1 | Javon: A | Tokcha: 284',
+  TRUE,
+  '2026/14-31, 2026/14-32, 2026/14-33 (+2 ta)',
+  0,
+  64820.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Building Microservices.
+ 2021.
+O''Reilly Media.... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Building Microservices.
+ 2021.
+O''Reilly Media.',
+  'Sam Newman',
+  'Huquqshunoslik',
+  '97899430000285',
+  'Zal: 1 | Javon: A | Tokcha: 285',
+  TRUE,
+  '2026/14-36, 2026/14-37, 2026/14-38 (+7 ta)',
+  0,
+  77377.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Alexander Benedikt
+Kuttig.”Professional React
+Nati... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Alexander Benedikt
+Kuttig.”Professional React
+Native”',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000286',
+  'Zal: 1 | Javon: A | Tokcha: 286',
+  TRUE,
+  '2026/14-46, 2026/14-47, 2026/14-48 (+2 ta)',
+  0,
+  72028.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Hands-on
+Machine Learning with
+Scikit-Learn, Keras... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Hands-on
+Machine Learning with
+Scikit-Learn, Keras, and
+TensorFlow Concepts,
+Tools, and Techniques to
+Build Intelligent Systems.
+2023, Published by
+O’Reilly Media',
+  'Aurelion Geron',
+  'Pedagogika',
+  '97899430000287',
+  'Zal: 1 | Javon: A | Tokcha: 287',
+  TRUE,
+  '2026/14-51, 2026/14-52, 2026/14-53 (+7 ta)',
+  0,
+  64060.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- “Modern
+Full-Stack React Projects”... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '“Modern
+Full-Stack React Projects”',
+  'Daniel Bugl',
+  'Huquqshunoslik',
+  '97899430000288',
+  'Zal: 1 | Javon: A | Tokcha: 288',
+  TRUE,
+  '2026/14-61, 2026/14-62, 2026/14-63 (+2 ta)',
+  0,
+  137060.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Fabrizio Riguzzi
+“Foundations of

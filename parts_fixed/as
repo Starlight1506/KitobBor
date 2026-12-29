@@ -1,0 +1,100 @@
+  'Pedagogika',
+  '97899430000138',
+  'Zal: 1 | Javon: A | Tokcha: 138',
+  TRUE,
+  '2026/6-96, 2026/6-97, 2026/6-98 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- English-Russian-Uzbek explanatory dictionary of mu... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'English-Russian-Uzbek explanatory dictionary of multimedia terms',
+  'Safarova F.I',
+  'Ingliz tili',
+  '97899430000139',
+  'Zal: 1 | Javon: A | Tokcha: 139',
+  TRUE,
+  '2026/7-1, 2026/7-2',
+  0,
+  201600.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Badelbayeva Yu.O. English... (4 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Badelbayeva Yu.O. English',
+  'Noma''lum',
+  'Ingliz tili',
+  '97899430000140',
+  'Zal: 1 | Javon: A | Tokcha: 140',
+  TRUE,
+  '2026/7-3, 2026/7-4, 2026/7-5 (+1 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Оила педагогикаси: дарслик... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Оила педагогикаси: дарслик',
+  'Мухсиева А',
+  'Pedagogika',
+  '97899430000141',
+  'Zal: 1 | Javon: A | Tokcha: 141',
+  TRUE,
+  '2026/7-7, 2026/7-8, 2026/7-9 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- S. Inklyuziv ta`lim: o`quv qo`llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'S. Inklyuziv ta`lim: o`quv qo`llanma',
+  'O`roqova Sh',
+  'Huquqshunoslik',
+  '97899430000142',
+  'Zal: 1 | Javon: A | Tokcha: 142',
+  TRUE,
+  '2026/7-12, 2026/7-13, 2026/7-14 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Raqamli va axborot texnologiyalari... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Raqamli va axborot texnologiyalari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000143',
+  'Zal: 1 | Javon: A | Tokcha: 143',
+  TRUE,
+  '2026/7-17, 2026/7-18, 2026/7-19 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- A. Anarova Axborot kommunikatsiya tizimlarida bizn... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'A. Anarova Axborot kommunikatsiya tizimlarida biznes strategiya',
+  'Sh',
+  'Huquqshunoslik',
+  '97899430000144',
+  'Zal: 1 | Javon: A | Tokcha: 144',
+  TRUE,
+  '2026/7-27, 2026/7-28, 2026/7-29 (+2 ta)',
+  0,
+  177000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- English for multimedia speciialits... (4 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'English for multimedia speciialits',
+  'Safarova F.I',
+  'Ingliz tili',
+  '97899430000145',
+  'Zal: 1 | Javon: A | Tokcha: 145',
+  TRUE,
+  '2026/7-32, 2026/7-33, 2026/7-34 (+1 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+

@@ -1,0 +1,100 @@
+
+-- Ochilov X.R. Jinoyat huquqi... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ochilov X.R. Jinoyat huquqi',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000023',
+  'Zal: 1 | Javon: A | Tokcha: 23',
+  TRUE,
+  '2026/1-45',
+  0,
+  60000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Umatova   English pharasal verbs for self - study ... (6 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Umatova   English pharasal verbs for self - study and classroom USE',
+  'M.B',
+  'Ingliz tili',
+  '97899430000024',
+  'Zal: 1 | Javon: A | Tokcha: 24',
+  TRUE,
+  '2026/1-46, 2026/7-22, 2026/7-23 (+3 ta)',
+  0,
+  186000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- М. Социал  психология... (24 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'М. Социал  психология',
+  'Умаров Б',
+  'Huquqshunoslik',
+  '97899430000025',
+  'Zal: 1 | Javon: A | Tokcha: 25',
+  TRUE,
+  '2026/1-47, 2026/1-48, 2026/1-49 (+21 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Maktabgacha ta`limda badiiy matn bilan ishlash met... (24 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Maktabgacha ta`limda badiiy matn bilan ishlash metodikasi',
+  'Husanboyeva Q',
+  'Huquqshunoslik',
+  '97899430000026',
+  'Zal: 1 | Javon: A | Tokcha: 26',
+  TRUE,
+  '2026/1-71, 2026/1-72, 2026/1-73 (+21 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- M. Pyhton kutubxonalari... (22 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'M. Pyhton kutubxonalari',
+  'Aripov M',
+  'Huquqshunoslik',
+  '97899430000027',
+  'Zal: 1 | Javon: A | Tokcha: 27',
+  TRUE,
+  '2026/1-95, 2026/1-96, 2026/1-97 (+19 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- T., Raximova M. A. Web dasturlash... (34 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'T., Raximova M. A. Web dasturlash',
+  'Maxarov T.A., Maxarov Q',
+  'Axborot texnologiyalari',
+  '97899430000028',
+  'Zal: 1 | Javon: A | Tokcha: 28',
+  TRUE,
+  '2026/1-117, 2026/1-118, 2026/1-119 (+31 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Шарафутдинова Хадича  Психологик тренинг... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Шарафутдинова Хадича  Психологик тренинг',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000029',
+  'Zal: 1 | Javon: A | Tokcha: 29',
+  TRUE,
+  '2026/1-151, 2026/1-152, 2026/1-153 (+22 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Mansur Eshov, Dildora Yusupova  Boshqaruv tafakkur... (8 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Mansur Eshov, Dildora Yusupova  Boshqaruv tafakkuri evolutsiyasi',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000030',
+  'Zal: 1 | Javon: A | Tokcha: 30',
+  TRUE,

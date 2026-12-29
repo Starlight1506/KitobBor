@@ -1,0 +1,100 @@
+
+-- (2016). Fundamentals
+of Database Systems (7th
+ed.)... (20 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '(2016). Fundamentals
+of Database Systems (7th
+ed.). Pearson.',
+  'Elmasri, R., & Navathe, S.
+B',
+  'Huquqshunoslik',
+  '97899430000319',
+  'Zal: 1 | Javon: A | Tokcha: 319',
+  TRUE,
+  '2026/17-51, 2026/17-52, 2026/17-53 (+17 ta)',
+  0,
+  78714.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Michael Goodrich, Roberto
+Tamassia, Michael
+Goldwa... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Michael Goodrich, Roberto
+Tamassia, Michael
+Goldwasser. Data
+Structures & Algorithms in
+Java (Sixth Edition), John
+Wiley & Sons, Inc',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000320',
+  'Zal: 1 | Javon: A | Tokcha: 320',
+  TRUE,
+  '2026/17-71, 2026/17-72, 2026/17-73 (+7 ta)',
+  0,
+  86320.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- O., & Hsu, L. S.
+(2017). PostgreSQL: Up
+and Runnin... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'O., & Hsu, L. S.
+(2017). PostgreSQL: Up
+and Running (3rd ed.).
+O’Reilly Media.',
+  'Obe, R',
+  'Huquqshunoslik',
+  '97899430000321',
+  'Zal: 1 | Javon: A | Tokcha: 321',
+  TRUE,
+  '2026/17-81, 2026/17-82, 2026/17-83 (+2 ta)',
+  0,
+  81568.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Evelyn van Kelle & Gien
+Verschatse & Kenny Baas-
+S... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Evelyn van Kelle & Gien
+Verschatse & Kenny Baas-
+Schwegler. ”Collaborative
+Software Design”',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000322',
+  'Zal: 1 | Javon: A | Tokcha: 322',
+  TRUE,
+  '2026/17-86, 2026/17-87, 2026/17-88 (+2 ta)',
+  0,
+  118192.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- C., &
+Shaw, P. A. The English
+language: A historic... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'C., &
+Shaw, P. A. The English
+language: A historical
+introduction (3rd ed.),
+Cambridge University
+Press, 2012',
+  'Barber, C., Beal, J',
+  'Ingliz tili',
+  '97899430000323',
+  'Zal: 1 | Javon: A | Tokcha: 323',
+  TRUE,
+  '2026/17-91',
+  0,
+  60580.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- C., &
+Shaw, P. A. The English
+language: A historic... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'C., &

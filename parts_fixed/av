@@ -1,0 +1,100 @@
+  '97899430000161',
+  'Zal: 1 | Javon: A | Tokcha: 161',
+  TRUE,
+  '2026/8-13',
+  0,
+  336.722
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ergashev Uyg''un Jabborovich Kameral soliq nazorat... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ergashev Uyg''un Jabborovich Kameral soliq nazoratini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000162',
+  'Zal: 1 | Javon: A | Tokcha: 162',
+  TRUE,
+  '2026/8-14',
+  0,
+  338.22
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Umarov Jasur Tursunovich O''zbekistonda davlat xar... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Umarov Jasur Tursunovich O''zbekistonda davlat xaridlari tizimini tartibga solishning metodologik asoslarini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000163',
+  'Zal: 1 | Javon: A | Tokcha: 163',
+  TRUE,
+  '2026/8-15',
+  0,
+  338.13
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Akbarov Husniddinjon Mo''ysin o''g''li Tijorat ban... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Akbarov Husniddinjon Mo''ysin o''g''li Tijorat banklarida valyuta operatsiyalari metodologiyasini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000164',
+  'Zal: 1 | Javon: A | Tokcha: 164',
+  TRUE,
+  '2026/8-16',
+  0,
+  336.77
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- G''afurov Olimjon G''olib o''g''li Milliy valyuta ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'G''afurov Olimjon G''olib o''g''li Milliy valyuta barqarorligini ta''minlashning asosiy  yo''nalishlari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000165',
+  'Zal: 1 | Javon: A | Tokcha: 165',
+  TRUE,
+  '2026/8-17',
+  0,
+  336.7
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Kuziev Ravshan Ramazanovich Erkin iqtisodiy hududl... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Kuziev Ravshan Ramazanovich Erkin iqtisodiy hududlar faoliyatini moliyaviy vositalar orqali rivojlantirishning konseptual asoslari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000166',
+  'Zal: 1 | Javon: A | Tokcha: 166',
+  TRUE,
+  '2026/8-18',
+  0,
+  338.4
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Тажибаева Кызларгул Ажиниязовна Методология оценки... (4 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Тажибаева Кызларгул Ажиниязовна Методология оценки финансового состояния предприятия и пути его улучшения',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000167',
+  'Zal: 1 | Javon: A | Tokcha: 167',
+  TRUE,
+  '2026/8-20, 2026/9-37, 2026/9-38 (+1 ta)',
+  0,
+  5.52
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Юлдашева Дилара Асеналиевна Совершенствование подх... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Юлдашева Дилара Асеналиевна Совершенствование подходов оценки эффективности собственного капитала хозяйствующего субъекта',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000168',
+  'Zal: 1 | Javon: A | Tokcha: 168',
+  TRUE,
+  '2026/8-21',
+  0,
+  336.647
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Пулатов Улугбек Хапизович Перспективы развития и п... (1 nusxa)

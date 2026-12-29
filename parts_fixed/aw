@@ -1,0 +1,100 @@
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Пулатов Улугбек Хапизович Перспективы развития и повышение эффективности фондового рынка Узбекистана',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000169',
+  'Zal: 1 | Javon: A | Tokcha: 169',
+  TRUE,
+  '2026/8-22',
+  0,
+  336.761
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Djumaniyazov Ikram Karimbayevich Tijorat banklarid... (4 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Djumaniyazov Ikram Karimbayevich Tijorat banklarida kredit operatsiyalarining samaradorligini ta''minlash yo''llari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000170',
+  'Zal: 1 | Javon: A | Tokcha: 170',
+  TRUE,
+  '2026/8-23, 2026/8-26, 2026/9-40 (+1 ta)',
+  0,
+  336.5
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Alimov Baxtiyor Murodovich Raqamli iqqtisodiyot sh... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Alimov Baxtiyor Murodovich Raqamli iqqtisodiyot sharoitida aksiyadorlik banklari risklarni boshqarishni transformatsiya qilishni takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000171',
+  'Zal: 1 | Javon: A | Tokcha: 171',
+  TRUE,
+  '2026/8-24',
+  0,
+  336.58
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Valiyev Umid Gulamovich O`zbekistonda yoshlar tadb... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Valiyev Umid Gulamovich O`zbekistonda yoshlar tadbirkorligini moliyalashtirish mexanizmlarini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000172',
+  'Zal: 1 | Javon: A | Tokcha: 172',
+  TRUE,
+  '2026/8-25, 2026/9-45',
+  0,
+  334.72
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ubaydullayev No''monjon Isroilovich O`zbekistonda ... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ubaydullayev No''monjon Isroilovich O`zbekistonda yashil iqtisodiyotni rivojlantirishda fiksal siyosatdan foydalanish yo`nalishlari',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000173',
+  'Zal: 1 | Javon: A | Tokcha: 173',
+  TRUE,
+  '2026/8-27, 2026/9-52, 2026/9-53',
+  0,
+  336.143
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Davlatov Murodbek Saparbayevich Mahalliy budjetlar... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Davlatov Murodbek Saparbayevich Mahalliy budjetlar xarajatlarini boshqarish mexanizmini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000174',
+  'Zal: 1 | Javon: A | Tokcha: 174',
+  TRUE,
+  '2026/8-28, 2026/9-48, 2026/9-49 (+2 ta)',
+  0,
+  336.14
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Alimov Baxtiyor Murodovich Raqamli trasformatsiyal... (4 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Alimov Baxtiyor Murodovich Raqamli trasformatsiyalash sharoitida bank risklari boshqarishni takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000175',
+  'Zal: 1 | Javon: A | Tokcha: 175',
+  TRUE,
+  '2026/8-29, 2026/9-44, 2026/9-54 (+1 ta)',
+  0,
+  336.71
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Юсупов Шохзод Махматмуродович Тижорат банкларида к... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Юсупов Шохзод Махматмуродович Тижорат банкларида кредит портфелини самарали бошқаришнинг бозор механизмларини такомиллаштириш',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000176',
+  'Zal: 1 | Javon: A | Tokcha: 176',
+  TRUE,
+  '2026/8-30',
+  0,

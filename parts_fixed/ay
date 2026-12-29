@@ -1,0 +1,100 @@
+  'Zal: 1 | Javon: A | Tokcha: 184',
+  TRUE,
+  '2026/8-38',
+  0,
+  336.713
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Axmadjonova Gulmira Xabibulla qizi O''zbekistonda ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Axmadjonova Gulmira Xabibulla qizi O''zbekistonda barqaror iqtisodiy rivojlanishni ta''minlashda yashil moliyalashtirishning roli',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000185',
+  'Zal: 1 | Javon: A | Tokcha: 185',
+  TRUE,
+  '2026/8-39',
+  0,
+  339.5
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Mirzaraximova Aziza Azimdjanovna Tijorat banklari ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Mirzaraximova Aziza Azimdjanovna Tijorat banklari tomonidan aloqa sohasini moliyalashtirish amaliyotini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000186',
+  'Zal: 1 | Javon: A | Tokcha: 186',
+  TRUE,
+  '2026/8-40',
+  0,
+  339.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Babaxanova Dildora Rustamovna Tijorat banklari mol... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Babaxanova Dildora Rustamovna Tijorat banklari moliyaviy faoliyati samaradorligini oshirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000187',
+  'Zal: 1 | Javon: A | Tokcha: 187',
+  TRUE,
+  '2026/8-41',
+  0,
+  339.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Хасанова Садокат Баходир кизи Совершенствование ст... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Хасанова Садокат Баходир кизи Совершенствование стратегии управления затратами и ценообразованием на предприятиях текстильной промышленности',
+  'Noma''lum',
+  'Ona tili va adabiyot',
+  '97899430000188',
+  'Zal: 1 | Javon: A | Tokcha: 188',
+  TRUE,
+  '2026/8-42',
+  0,
+  338.512
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ergasheva Farangiz Sherzod qizi Sug''urta kompaniy... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ergasheva Farangiz Sherzod qizi Sug''urta kompaniyalari moliyaviy barqarorligini ta''minlashda kapital va zaxiralarni muvofiqlashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000189',
+  'Zal: 1 | Javon: A | Tokcha: 189',
+  TRUE,
+  '2026/9-14, 2026/9-21, 2026/9-41',
+  0,
+  368.03
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Yuldasheva Dilara Asenaliyevna Xo''jalik yurituvch... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Yuldasheva Dilara Asenaliyevna Xo''jalik yurituvchi subyektning o''z kapitalidan foydalanish samaradorligini baholash yondashuvlarini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000190',
+  'Zal: 1 | Javon: A | Tokcha: 190',
+  TRUE,
+  '2026/9-15',
+  0,
+  330.142
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Sadikov Shoxrux Shuxratovich Oliy ta`lim muassasal... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Sadikov Shoxrux Shuxratovich Oliy ta`lim muassasalarni raqamli promo qilishda sun`iy intellektdan foydalanish metodologiyasini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000191',
+  'Zal: 1 | Javon: A | Tokcha: 191',
+  TRUE,
+  '2026/9-19',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ergashev Uyg`un Jabborovich Kameral soliq nazorati... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (

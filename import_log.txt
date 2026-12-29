@@ -1,0 +1,34 @@
+============================================================
+KitobBor — Supabase Import (Direct HTTP)
+============================================================
+URL: https://jazqfcftmoncisigezeq.supabase.co
+[INFO] 554 ta kitob yuklandi
+
+[CLEAN] Eski ma'lumotlarni o'chirish...
+  [ERROR] loans: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] reservations: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] queue: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] audit_log: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] books: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+
+[IMPORT] 554 ta kitob import qilinmoqda...
+  [ERROR] qator 0: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 50: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 100: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 150: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 200: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 250: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 300: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 350: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 400: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 450: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 500: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+  [ERROR] qator 550: 'latin-1' codec can't encode character '\u2190' in position 41: ordinal not in range(256)
+
+[RESULT]
+  Muvaffaqiyatli: 0
+  Xato: 554
+
+============================================================
+IMPORT TUGADI (xatolar bilan: 554)
+============================================================

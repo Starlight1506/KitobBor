@@ -1,0 +1,100 @@
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Silberschaatz Abraham Operating system concepts Part-I',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000269',
+  'Zal: 1 | Javon: A | Tokcha: 269',
+  TRUE,
+  '2026/13-21, 2026/13-22, 2026/13-23 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Silberschaatz Abraham Operating system concepts Pa... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Silberschaatz Abraham Operating system concepts Part-II',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000270',
+  'Zal: 1 | Javon: A | Tokcha: 270',
+  TRUE,
+  '2026/13-26, 2026/13-27, 2026/13-28 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Silberschaatz Abraham Operating system concepts Pa... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Silberschaatz Abraham Operating system concepts Part-III',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000271',
+  'Zal: 1 | Javon: A | Tokcha: 271',
+  TRUE,
+  '2026/13-31, 2026/13-32, 2026/13-33 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Silberschaatz Abraham Operating system concepts Pa... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Silberschaatz Abraham Operating system concepts Part-IV',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000272',
+  'Zal: 1 | Javon: A | Tokcha: 272',
+  TRUE,
+  '2026/13-36, 2026/13-37, 2026/13-38 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ata Elahi  Computer Systems - Digital Design, Fund... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ata Elahi  Computer Systems - Digital Design, Fundamentals of Computer Architecture and ARM Assembly Language. (2022, Springer)',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000273',
+  'Zal: 1 | Javon: A | Tokcha: 273',
+  TRUE,
+  '2026/13-41, 2026/13-42, 2026/13-43 (+2 ta)',
+  0,
+  80084.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- “Fundamentals of Software Architecture:An Engineer... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '“Fundamentals of Software Architecture:An Engineering Approach (Second Edition)”',
+  'Mark Richards & Neal Ford',
+  'Axborot texnologiyalari',
+  '97899430000274',
+  'Zal: 1 | Javon: A | Tokcha: 274',
+  TRUE,
+  '2026/13-46, 2026/13-47, 2026/13-48 (+2 ta)',
+  0,
+  119464.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Modern Computer Architecture and Organization. Pac... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Modern Computer Architecture and Organization. Packt Publishing, 2nd Edition.',
+  'Jim Ledin',
+  'Axborot texnologiyalari',
+  '97899430000275',
+  'Zal: 1 | Javon: A | Tokcha: 275',
+  TRUE,
+  '2026/13-51, 2026/13-52, 2026/13-53 (+7 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Gareth James, Daniela Witten, Trevor Hastie, Rober... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani. An Introduction to Statistical Learning with Applications in R',
+  'Noma''lum',
+  'Pedagogika',
+  '97899430000276',
+  'Zal: 1 | Javon: A | Tokcha: 276',
+  TRUE,
+  '2026/13-61, 2026/13-62, 2026/13-63 (+7 ta)',
+  0,

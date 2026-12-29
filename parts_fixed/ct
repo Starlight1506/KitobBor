@@ -1,0 +1,100 @@
+  0,
+  25700.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- B. Xalqaro intellektual mulk huquqi  o`quv qo`llan... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'B. Xalqaro intellektual mulk huquqi  o`quv qo`llanma',
+  'Yakubova I',
+  'Huquqshunoslik',
+  '97899430000507',
+  'Zal: 1 | Javon: A | Tokcha: 507',
+  TRUE,
+  '2026/46-51, 2026/46-52, 2026/46-53 (+47 ta)',
+  0,
+  47500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Vorislik va oila huquqi : darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Vorislik va oila huquqi : darslik',
+  'Yuldashev J.I',
+  'Huquqshunoslik',
+  '97899430000508',
+  'Zal: 1 | Javon: A | Tokcha: 508',
+  TRUE,
+  '2026/46-101, 2026/46-102, 2026/46-103 (+47 ta)',
+  0,
+  71600.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Baxramova  Intellektual mulk sohasida nizolarni ha... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Baxramova  Intellektual mulk sohasida nizolarni hal etish O`quv qo`llanma',
+  'M.B',
+  'Huquqshunoslik',
+  '97899430000509',
+  'Zal: 1 | Javon: A | Tokcha: 509',
+  TRUE,
+  '2026/47-1, 2026/47-2, 2026/47-3 (+47 ta)',
+  0,
+  41700.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Zoliboyev Ma''muriy sud ish yurituvi . O`quv qo`ll... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Zoliboyev Ma''muriy sud ish yurituvi . O`quv qo`llanma',
+  'J.K',
+  'Huquqshunoslik',
+  '97899430000510',
+  'Zal: 1 | Javon: A | Tokcha: 510',
+  TRUE,
+  '2026/47-51, 2026/47-52, 2026/47-53 (+47 ta)',
+  0,
+  41700.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Гулямов Саид Саидахрарович Киберправо и кибербезоп... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Гулямов Саид Саидахрарович Киберправо и кибербезопасность : руководство по современным правовым вызовам. Европейский опыт регулирования : учебное пособие',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000511',
+  'Zal: 1 | Javon: A | Tokcha: 511',
+  TRUE,
+  '2026/47-101, 2026/47-102, 2026/47-103 (+47 ta)',
+  0,
+  124300.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Narziyev  Yuridik klinik ta''lim asoslari... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Narziyev  Yuridik klinik ta''lim asoslari',
+  'O',
+  'Huquqshunoslik',
+  '97899430000512',
+  'Zal: 1 | Javon: A | Tokcha: 512',
+  TRUE,
+  '2026/48-1, 2026/48-2, 2026/48-3 (+47 ta)',
+  0,
+  41700.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Sud ekspertizasi va kriminalistika atamalari lug`a... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Sud ekspertizasi va kriminalistika atamalari lug`ati',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000513',
+  'Zal: 1 | Javon: A | Tokcha: 513',
+  TRUE,
+  '2026/48-51, 2026/48-52, 2026/48-53 (+47 ta)',
+  0,
+  31500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Criminal law : General part : textbook... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Criminal law : General part : textbook',
+  'Otajonov A.A., Salaev N.S',
+  'Huquqshunoslik',

@@ -1,0 +1,100 @@
+-- Grammar
+for IELTS. Cambridge
+University Press, 200... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Grammar
+for IELTS. Cambridge
+University Press, 2008',
+  'Diana Hopkins with
+Pauline Cullen',
+  'Ingliz tili',
+  '97899430000346',
+  'Zal: 1 | Javon: A | Tokcha: 346',
+  TRUE,
+  '2026/19-37',
+  0,
+  68000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Grammar
+for IELTS. Cambridge
+University Press, 200... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Grammar
+for IELTS. Cambridge
+University Press, 2009',
+  'Diana Hopkins with
+Pauline Cullen',
+  'Ingliz tili',
+  '97899430000347',
+  'Zal: 1 | Javon: A | Tokcha: 347',
+  TRUE,
+  '2026/19-38',
+  0,
+  68000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Grammar
+for IELTS. Cambridge
+University Press, 201... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Grammar
+for IELTS. Cambridge
+University Press, 2010',
+  'Diana Hopkins with
+Pauline Cullen',
+  'Ingliz tili',
+  '97899430000348',
+  'Zal: 1 | Javon: A | Tokcha: 348',
+  TRUE,
+  '2026/19-39',
+  0,
+  68000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Grammar
+for IELTS. Cambridge
+University Press, 201... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Grammar
+for IELTS. Cambridge
+University Press, 2011',
+  'Diana Hopkins with
+Pauline Cullen',
+  'Ingliz tili',
+  '97899430000349',
+  'Zal: 1 | Javon: A | Tokcha: 349',
+  TRUE,
+  '2026/19-40',
+  0,
+  68000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Thompson
+(author) & Dean Ford
+(author) Basic Elect... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Thompson
+(author) & Dean Ford
+(author) Basic Electricity
+and Electronics for
+Control_ Fundamentals
+and Applications (2023,
+ISA - International Society
+of Automation).',
+  'Lawrence M',
+  'Huquqshunoslik',
+  '97899430000350',
+  'Zal: 1 | Javon: A | Tokcha: 350',
+  TRUE,
+  '2026/19-46, 2026/19-47, 2026/19-48 (+2 ta)',
+  0,
+  86020.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- E., McNamara, M. J., & Rabel, W. H.
+2022y. Princip... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'E., McNamara, M. J., & Rabel, W. H.
+2022y. Principles of risk management and insurance (Global ed.).
+Pearson Education Limited.',

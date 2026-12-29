@@ -1,0 +1,100 @@
+  'Huquqshunoslik',
+  '97899430000307',
+  'Zal: 1 | Javon: A | Tokcha: 307',
+  TRUE,
+  '2026/16-56, 2026/16-57, 2026/16-58 (+17 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Joel Hass, Christopher
+Heil, Przemyslaw Bogacki,
+a... (20 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Joel Hass, Christopher
+Heil, Przemyslaw Bogacki,
+and Maurice D. Thomas’
+Calculus: Early
+Transcendentals, 15th
+Edition',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000308',
+  'Zal: 1 | Javon: A | Tokcha: 308',
+  TRUE,
+  '2026/16-76, 2026/16-77, 2026/16-78 (+17 ta)',
+  0,
+  82694.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- ICT for
+Cambridge IGCSE. Oxford
+university press... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'ICT for
+Cambridge IGCSE. Oxford
+university press',
+  'Stephen Doyle',
+  'Huquqshunoslik',
+  '97899430000309',
+  'Zal: 1 | Javon: A | Tokcha: 309',
+  TRUE,
+  '2026/16-96, 2026/16-97, 2026/16-98 (+2 ta)',
+  0,
+  76904.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Rosemary Richey, series
+editor David Bonamy,
+Engli... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Rosemary Richey, series
+editor David Bonamy,
+English for Banking and
+Finance, Pearson
+Longman',
+  'Noma''lum',
+  'Ingliz tili',
+  '97899430000310',
+  'Zal: 1 | Javon: A | Tokcha: 310',
+  TRUE,
+  '2026/17-1, 2026/17-2, 2026/17-3 (+2 ta)',
+  0,
+  43400.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Short, J., & Phillips, T.
+English for Psychologist... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Short, J., & Phillips, T.
+English for Psychologists
+(2010 ed.). Garnet
+Education',
+  'Noma''lum',
+  'Ingliz tili',
+  '97899430000311',
+  'Zal: 1 | Javon: A | Tokcha: 311',
+  TRUE,
+  '2026/17-6, 2026/17-7, 2026/17-8 (+2 ta)',
+  0,
+  125240.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Высшая
+математика для
+экономистов и
+менеджеров: Уч... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Высшая
+математика для
+экономистов и
+менеджеров: Учебное
+пособие для вузов.',
+  'Лобкова Н.И',
+  'Matematika',
+  '97899430000312',
+  'Zal: 1 | Javon: A | Tokcha: 312',
+  TRUE,
+  '2026/17-11, 2026/17-12, 2026/17-13 (+7 ta)',
+  0,
+  70120.0

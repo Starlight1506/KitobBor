@@ -1,0 +1,100 @@
+  TRUE,
+  '2026/1-14, 2026/1-15',
+  0,
+  65000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Амиров З.А.История становления международных судов... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Амиров З.А.История становления международных судов и применение международно-правовых норм в национальных судах',
+  'Noma''lum',
+  'Tarix',
+  '97899430000008',
+  'Zal: 1 | Javon: A | Tokcha: 8',
+  TRUE,
+  '2026/1-16, 2026/1-17',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Халқаро судларнинг шаклланиш тарихи ва миллий судл... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Халқаро судларнинг шаклланиш тарихи ва миллий судларда халқаро ҳуқуқ нормаларининг қўлланилиши',
+  'Амиров З.А',
+  'Huquqshunoslik',
+  '97899430000009',
+  'Zal: 1 | Javon: A | Tokcha: 9',
+  TRUE,
+  '2026/1-18',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Суд тизимида манфаатлар тўқнашуви ва коррупцияга қ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Суд тизимида манфаатлар тўқнашуви ва коррупцияга қарши курашиш',
+  'Исоқов Ҳ.-М.И',
+  'Huquqshunoslik',
+  '97899430000010',
+  'Zal: 1 | Javon: A | Tokcha: 10',
+  TRUE,
+  '2026/1-19',
+  0,
+  60000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Иқтисодий ишлар бўйича суд амалиёти... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Иқтисодий ишлар бўйича суд амалиёти',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000011',
+  'Zal: 1 | Javon: A | Tokcha: 11',
+  TRUE,
+  '2026/1-20',
+  0,
+  48000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Судлар фаолиятида ҳуқуқни қўллаш амалиёти... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Судлар фаолиятида ҳуқуқни қўллаш амалиёти',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000012',
+  'Zal: 1 | Javon: A | Tokcha: 12',
+  TRUE,
+  '2026/1-21',
+  0,
+  35000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Сулайманов О.Р.Суд ҳокимияти мустақиллигига оид ха... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Сулайманов О.Р.Суд ҳокимияти мустақиллигига оид халқаро стандартлар',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000013',
+  'Zal: 1 | Javon: A | Tokcha: 13',
+  TRUE,
+  '2026/1-22',
+  0,
+  40000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Маъмурий ишлар бўйича суд амалиёти... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Маъмурий ишлар бўйича суд амалиёти',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000014',
+  'Zal: 1 | Javon: A | Tokcha: 14',
+  TRUE,
+  '2026/1-23',
+  0,
+  35000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Маъмурий ишлар бўйича суд ҳужжатлари намуналари... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Маъмурий ишлар бўйича суд ҳужжатлари намуналари',

@@ -1,0 +1,100 @@
+-- X. Xamidov Jinoyat  ishlarini tergov qilishda sud ... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'X. Xamidov Jinoyat  ishlarini tergov qilishda sud - avtotexnika ekspertizalarini tayinlash va o`tkazish O`quv qo`llanma',
+  'B',
+  'Huquqshunoslik',
+  '97899430000499',
+  'Zal: 1 | Javon: A | Tokcha: 499',
+  TRUE,
+  '2026/43-51, 2026/43-52, 2026/43-53 (+47 ta)',
+  0,
+  19900.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- ва друг. Наследственное и семейное право : учебник... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'ва друг. Наследственное и семейное право : учебник',
+  'Бурханова Л.М',
+  'Huquqshunoslik',
+  '97899430000500',
+  'Zal: 1 | Javon: A | Tokcha: 500',
+  TRUE,
+  '2026/43-101, 2026/43-102, 2026/43-103 (+47 ta)',
+  0,
+  95200.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- V. Burxanxodjayev   Ijtimoiy   ta`minot huquqi Dar... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'V. Burxanxodjayev   Ijtimoiy   ta`minot huquqi Darslik',
+  'X',
+  'Huquqshunoslik',
+  '97899430000501',
+  'Zal: 1 | Javon: A | Tokcha: 501',
+  TRUE,
+  '2026/44-1, 2026/44-2, 2026/44-3 (+47 ta)',
+  0,
+  46100.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ma''muriy tartib-taomillar : darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ma''muriy tartib-taomillar : darslik',
+  'Nematov J.N',
+  'Huquqshunoslik',
+  '97899430000502',
+  'Zal: 1 | Javon: A | Tokcha: 502',
+  TRUE,
+  '2026/44-101, 2026/44-102, 2026/44-103 (+47 ta)',
+  0,
+  98100.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Хайрулина Гражданское процессуальное право общая ч... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Хайрулина Гражданское процессуальное право общая часть',
+  'А.Б',
+  'Huquqshunoslik',
+  '97899430000503',
+  'Zal: 1 | Javon: A | Tokcha: 503',
+  TRUE,
+  '2026/45-1, 2026/45-2, 2026/45-3 (+47 ta)',
+  0,
+  47500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ergashev Soliq majburiyatlarining huquqiy asosi Oq... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ergashev Soliq majburiyatlarining huquqiy asosi Oquv qo`llanma',
+  'I.A',
+  'Huquqshunoslik',
+  '97899430000504',
+  'Zal: 1 | Javon: A | Tokcha: 504',
+  TRUE,
+  '2026/45-51, 2026/45-52, 2026/45-53 (+47 ta)',
+  0,
+  34400.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Tadbirkorlik huquqi : darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Tadbirkorlik huquqi : darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000505',
+  'Zal: 1 | Javon: A | Tokcha: 505',
+  TRUE,
+  '2026/45-101, 2026/45-102, 2026/45-103 (+47 ta)',
+  0,
+  76300.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- С. Нарзиев  Основы клинического юридического образ... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'С. Нарзиев  Основы клинического юридического образования',
+  'О',
+  'Huquqshunoslik',
+  '97899430000506',
+  'Zal: 1 | Javon: A | Tokcha: 506',
+  TRUE,
+  '2026/46-1, 2026/46-2, 2026/46-3 (+47 ta)',

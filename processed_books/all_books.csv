@@ -1,0 +1,919 @@
+id,title,author,category,year,barcode,isbn,copies,inventory,price,pages,publisher,location
+1,Muallif va sarlavha (yozuv ikki satrli) Автор и заглавия (запись двухстрочная),,Huquqshunoslik,Nashr yili  Год издания,97899430000001,,63,"Inventar raqami Инвентарный номер, Inventar raqami Инвентарный номер, Inventar raqami Инвентарный номер (+60 ta)",0,0,Kim tomondan etkazilgan,Zal: 1 | Javon: A | Tokcha: 1
+2,Суд экспертидаси: саволларни шакллантиришнинг муҳим жиҳатлари,Туримбетов Р,Huquqshunoslik,2021,97899430000002,,3,"2026/1-1, 2026/1-2, 2026/1-3",65000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 2
+3,Жиноий-ҳуқуқий фанлар бўйича тестлар,Назаров М,Huquqshunoslik,2024,97899430000003,,2,"2026/1-4, 2026/1-5",75000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 3
+4,Фуқаролик ишлари бўйича давлат божини белгилаш ва ундириш тартиби,,Huquqshunoslik,2023,97899430000004,,2,"2026/1-6, 2026/1-7",50000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 4
+5,Фуқаролик ишлари бўйича суд амалиёти К.II,,Huquqshunoslik,2023,97899430000005,,2,"2026/1-8, 2026/1-9",65000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 5
+6,Фуқаролик ишлари бўйича судга мурожаат қилиш,,Huquqshunoslik,2023,97899430000006,,2,"2026/1-10, 2026/1-11",55000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 6
+7,Интеллектуал мулк объектларини суд орқали ҳимоя қилиш: назария ва амалиёт,,Huquqshunoslik,2023,97899430000007,,2,"2026/1-12, 2026/1-13",68000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 7
+8,Xaqnazarov Sh.X.Sudda ish yuritish tartibi,,Huquqshunoslik,2023,97899430000008,,2,"2026/1-14, 2026/1-15",65000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 8
+9,Амиров З.А.История становления международных судов и применение международно-правовых норм в национальных судах,,Huquqshunoslik,2022,97899430000009,,2,"2026/1-16, 2026/1-17",45000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 9
+10,Халқаро судларнинг шаклланиш тарихи ва миллий судларда халқаро ҳуқуқ нормаларининг қўлланилиши,Амиров З.А,Huquqshunoslik,2022,97899430000010,,1,2026/1-18,45000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 10
+11,Суд тизимида манфаатлар тўқнашуви ва коррупцияга қарши курашиш,Исоқов Ҳ.-М.И,Huquqshunoslik,2024,97899430000011,,1,2026/1-19,60000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 11
+12,Иқтисодий ишлар бўйича суд амалиёти,,Huquqshunoslik,2018,97899430000012,,1,2026/1-20,48000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 12
+13,Судлар фаолиятида ҳуқуқни қўллаш амалиёти,,Huquqshunoslik,2022,97899430000013,,1,2026/1-21,35000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 13
+14,Сулайманов О.Р.Суд ҳокимияти мустақиллигига оид халқаро стандартлар,,Huquqshunoslik,2020,97899430000014,,1,2026/1-22,40000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 14
+15,Маъмурий ишлар бўйича суд амалиёти,,Huquqshunoslik,2018,97899430000015,,1,2026/1-23,35000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 15
+16,Маъмурий ишлар бўйича суд ҳужжатлари намуналари,,Huquqshunoslik,2018,97899430000016,,1,2026/1-24,45000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 16
+17,Корпоратив низоларни судда кўришга оид айрим масалалар,,Huquqshunoslik,2023,97899430000017,,1,2026/1-25,30000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 17
+18,Инсон ҳуқуқлари бўйича халқаро шартномалар тўплами,,Huquqshunoslik,2023,97899430000018,,1,2026/1-26,28000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 18
+19,Аёллар ва болаларнинг мулкий ҳуқуқ ва манфаатларини ҳуқуқий таъминлашнинг муаммолари,,Huquqshunoslik,2020,97899430000019,,1,2026/1-27,27000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 19
+20,Gender tengligi va gender zo’ravonligi savol va javoblarda,,Huquqshunoslik,2024,97899430000020,,1,2026/1-28,57000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 20
+21,Иқтисодий ишларни биринчи инстанция судларида кўриш тартиби,,Huquqshunoslik,2020,97899430000021,,2,"2026/1-29, 2026/1-30",70000.0,0,“Юридик фанлар” кафедраси Туримбетов Р.М. ,Zal: 1 | Javon: A | Tokcha: 21
+22,The economist's world,Kurbanova N.P,Huquqshunoslik,2024,97899430000022,1,8,"2026/1-32, 2026/1-33, 2026/1-34 (+5 ta)",50000.0,0,Kurbanova N.P.,Zal: 1 | Javon: A | Tokcha: 22
+23,Umarkhujaeva Khilola Sirojiddinovna English for E-Commerce,,Ingliz tili,2024,97899430000023,1,5,"2026/1-40, 2026/1-41, 2026/1-42 (+2 ta)",50000.0,0,Nuriddinova U.,Zal: 1 | Javon: A | Tokcha: 23
+24,Ochilov X.R. Jinoyat huquqi,,Huquqshunoslik,2025,97899430000024,,1,2026/1-45,60000.0,0,Nuriddinova U.,Zal: 1 | Javon: A | Tokcha: 24
+25,Umatova   English pharasal verbs for self - study and classroom USE,M.B,Ingliz tili,2024,97899430000025,1,6,"2026/1-46, 2026/7-22, 2026/7-23 (+3 ta)",186000.0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 25
+26,М. Социал  психология,Умаров Б,Huquqshunoslik,2022,97899430000026,,24,"2026/1-47, 2026/1-48, 2026/1-49 (+21 ta)",0,0,"""Innovatsiya-Ziyo"" nashriyoti rahbari Xalsaidov Farxod",Zal: 1 | Javon: A | Tokcha: 26
+27,Maktabgacha ta`limda badiiy matn bilan ishlash metodikasi,Husanboyeva Q,Huquqshunoslik,2020,97899430000027,,24,"2026/1-71, 2026/1-72, 2026/1-73 (+21 ta)",0,0,"""Innovatsiya-Ziyo"" nashriyoti rahbari Xalsaidov Farxod",Zal: 1 | Javon: A | Tokcha: 27
+28,M. Pyhton kutubxonalari,Aripov M,Huquqshunoslik,2023,97899430000028,,22,"2026/1-95, 2026/1-96, 2026/1-97 (+19 ta)",0,0,"""Innovatsiya-Ziyo"" nashriyoti rahbari Xalsaidov Farxod",Zal: 1 | Javon: A | Tokcha: 28
+29,"T., Raximova M. A. Web dasturlash","Maxarov T.A., Maxarov Q",Axborot texnologiyalari,2022,97899430000029,,34,"2026/1-117, 2026/1-118, 2026/1-119 (+31 ta)",0,0,"""Innovatsiya-Ziyo"" nashriyoti rahbari Xalsaidov Farxod",Zal: 1 | Javon: A | Tokcha: 29
+30,Шарафутдинова Хадича  Психологик тренинг,,Huquqshunoslik,2022,97899430000030,,25,"2026/1-151, 2026/1-152, 2026/1-153 (+22 ta)",0,0,"""Innovatsiya-Ziyo"" nashriyoti rahbari Xalsaidov Farxod",Zal: 1 | Javon: A | Tokcha: 30
+31,F. C++ tilida dasturlash bo`yicha masalalar to`plami,Madraximov Sh,Axborot texnologiyalari,2023,97899430000031,,38,"2026/1-176, 2026/1-177, 2026/1-178 (+35 ta)",0,0,"""Innovatsiya-Ziyo"" nashriyoti rahbari Xalsaidov Farxod",Zal: 1 | Javon: A | Tokcha: 31
+32,"Mansur Eshov, Dildora Yusupova  Boshqaruv tafakkuri evolutsiyasi",,Huquqshunoslik,2025,97899430000032,,8,"2026/1-214, 2026/1-215, 2026/1-216 (+5 ta)",0,0,Муборак опа,Zal: 1 | Javon: A | Tokcha: 32
+33,Tili o`rganilayotgan mamlakatlar adabiyoti,Raximova Xilola Q,Ona tili va adabiyot,2023,97899430000033,,12,"2026/1-220, 2026/1-221, 2026/1-222 (+9 ta)",0,0,"""Innovatsiya-Ziyo"" nashriyoti rahbari Xalsaidov Farxod",Zal: 1 | Javon: A | Tokcha: 33
+34,Business law : textbook,Tadjibaeva M,Huquqshunoslik,2025,97899430000034,1,5,"2026/2-1, 2026/2-2, 2026/2-3 (+2 ta)",66600.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 34
+35,Qiyosiy konstitutsiyaviy huquq : darslik,,Huquqshunoslik,2025,97899430000035,,55,"2026/2-6, 2026/2-7, 2026/2-8 (+52 ta)",109850.0,978-9910-554-07-0,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 35
+36,Konstitutsiyaviy huquq : darslik,,Huquqshunoslik,2024,97899430000036,,5,"2026/2-11, 2026/2-12, 2026/2-13 (+2 ta)",177000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 36
+37,Mehnat huquqi (umumiy qism) testlar to'plami : o'quv qo'llanma,Raximov M.A,Huquqshunoslik,2024,97899430000037,,5,"2026/2-16, 2026/2-17, 2026/2-18 (+2 ta)",43500.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 37
+38,Giyohvandlik vositalari bilan bog'liq jinoyatlarni tergov qilish : o'quv qo'llanma,Baratov A.Sh,Huquqshunoslik,2024,97899430000038,,5,"2026/2-21, 2026/2-22, 2026/2-23 (+2 ta)",12300.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 38
+39,Fuqarolik jamiyati : o'quv qo'llanma,Kenjayev A,Huquqshunoslik,2025,97899430000039,,5,"2026/2-26, 2026/2-27, 2026/2-28 (+2 ta)",105000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 39
+40,Shaxsga qarshi jinoyatlar : o'quv qo'llanma,Otajonov A.A,Huquqshunoslik,2024,97899430000040,,54,"2026/2-31, 2026/2-32, 2026/2-33 (+51 ta)",77350.0,978-9910-741-91-3,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 40
+41,Jinoyatlarni kvalifikatsiya qilish muammolari (maxsus qism) : darslik,Salayev N.S,Huquqshunoslik,2025,97899430000041,,5,"2026/2-35, 2026/2-36, 2026/2-37 (+2 ta)",135500.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 41
+42,Введение в гражданское право : учебник,Иноятова С.Ф,Huquqshunoslik,2025,97899430000042,,5,"2026/2-40, 2026/2-41, 2026/2-42 (+2 ta)",29500.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 42
+43,Введение в гражданское право : учебник,Караходжаева Д.М,Huquqshunoslik,2024,97899430000043,,55,"2026/2-45, 2026/2-46, 2026/2-47 (+52 ta)",65600.0,978-9910-788-40-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 43
+44,"Юлдашев, А. Рахманов Исламское право учебник",Г,Huquqshunoslik,2025,97899430000044,,4,"2026/2-50, 2026/2-51, 2026/2-52 (+1 ta)",90000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 44
+45,"Юлдашев, А. Рахманов Исламское право учебник учебник",Г,Huquqshunoslik,2025,97899430000045,,1,2026/2-54,90000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 45
+46,"Ш. Шарахметова, Л. М. Бурханова, К. Д. Савицкая  Семейное право  учебник",У,Huquqshunoslik,2025,97899430000046,,5,"2026/2-55, 2026/2-56, 2026/2-57 (+2 ta)",111000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 46
+47,Коллектив авторов  Семейное право  учебник,,Huquqshunoslik,2021,97899430000047,,5,"2026/2-60, 2026/2-61, 2026/2-62 (+2 ta)",31000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 47
+48,Mualiflar jamoasi  Iqtisodiy protsessual  huquq darslik,,Huquqshunoslik,2025,97899430000048,,5,"2026/2-65, 2026/2-66, 2026/2-67 (+2 ta)",153000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 48
+49,Mualiflar jamoasi  Xalqaro ommaviy huquq darslik,,Huquqshunoslik,2023,97899430000049,,5,"2026/2-70, 2026/2-71, 2026/2-72 (+2 ta)",263300.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 49
+50,Коллектив авторов Уголовнопроцессуальное право (уголовный процесс) учебник,,Huquqshunoslik,2025,97899430000050,,5,"2026/2-75, 2026/2-76, 2026/2-77 (+2 ta)",233000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 50
+51,Гражданское право Часть I : учебник,,Huquqshunoslik,2021,97899430000051,,5,"2026/2-80, 2026/2-81, 2026/2-82 (+2 ta)",49000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 51
+52,"J. Gaziyev, A.A. Axrorov Ma'muriy huquq. O`quv qo`llanma",K,Huquqshunoslik,2023,97899430000052,,5,"2026/2-85, 2026/2-86, 2026/2-87 (+2 ta)",99400.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 52
+53,"T. Berdiyarov, D.Y. Xabibullayev Iqtisodiy  protsessual huquq O`quv qo`llanma",R,Huquqshunoslik,2024,97899430000053,,5,"2026/2-90, 2026/2-91, 2026/2-92 (+2 ta)",58500.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 53
+54,Ченг Конкурентное право в развивающихся странах  учебник,Toмaс K,Huquqshunoslik,2025,97899430000054,,5,"2026/2-95, 2026/2-96, 2026/2-97 (+2 ta)",150000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 54
+55,"A. Abdurashidov, Sh. X. Mamataliyeva Jinoyat protssesida amaliy ko`nikmalarni rivojlantirish bo`yicha klinil seminarlar. O`quv qo`llanam",A,Huquqshunoslik,2025,97899430000055,,5,"2026/3-1, 2026/3-2, 2026/3-3 (+2 ta)",95000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 55
+56,Jinoyat protsessida dalillar va isbot qolish : o'quv qo'llanma,Maxmudov S,Huquqshunoslik,2025,97899430000056,,5,"2026/3-6, 2026/3-7, 2026/3-8 (+2 ta)",23300.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 56
+57,Inson huquqlari : darslik,Yuldasheva G,Huquqshunoslik,2023,97899430000057,,5,"2026/3-11, 2026/3-12, 2026/3-13 (+2 ta)",131800.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 57
+58,Xalqaro moliya va bank huquqi : darslik,Davlyatov V.X,Huquqshunoslik,2019,97899430000058,,5,"2026/3-16, 2026/3-17, 2026/3-18 (+2 ta)",14000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 58
+59,Mulk huquqi va ashyoviy huquqlar (milliy va xorijiy tajriba asosida) : o'quv qo'llanma,Asadov Sh.F,Huquqshunoslik,2024,97899430000059,,5,"2026/3-21, 2026/3-22, 2026/3-23 (+2 ta)",24000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 59
+60,Ekologiya huquqi (umumiy qism) : o'quv qo'llanma,Narzullayev O.X,Huquqshunoslik,2024,97899430000060,,5,"2026/3-26, 2026/3-27, 2026/3-28 (+2 ta)",22700.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 60
+61,"Menejment, iqtisodiyot va ijtimoiy siyosat : darslik",Tuxtasinov N.I,Jahon iqtisodiyoti,2025,97899430000061,,5,"2026/3-31, 2026/3-32, 2026/3-33 (+2 ta)",36800.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 61
+62,Xalqaro migratsiya huquqi : o'quv qo'llanma,Rasulov J,Huquqshunoslik,2025,97899430000062,,55,"2026/3-36, 2026/3-37, 2026/3-38 (+52 ta)",40750.0,978-9910-554-650,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 62
+63,Kiberjinoyatchilik : o'quv qo'llanma,Niyozova S.S,Axborot texnologiyalari,2024,97899430000063,,5,"2026/3-41, 2026/3-42, 2026/3-43 (+2 ta)",51000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 63
+64,Oila huquqi : o'quv qo'llanma,Babajanova D.I,Huquqshunoslik,2024,97899430000064,,5,"2026/3-46, 2026/3-47, 2026/3-48 (+2 ta)",17000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 64
+65,Pirmatov O.Sh. Notariat : darslik,,Huquqshunoslik,2025,97899430000065,,5,"2026/3-51, 2026/3-52, 2026/3-53 (+2 ta)",27600.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 65
+66,Xalqaro ekologiya huquqi fanidan amaliy kazuslar to'plami : o'quv qo'llanma,Nishonov A.U,Huquqshunoslik,2025,97899430000066,,5,"2026/3-56, 2026/3-57, 2026/3-58 (+2 ta)",51000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 66
+67,Davlat va huquq nazariyasi modulidan praktikum : o'quv-uslubiy qo'llanma,Hayitov Sh.R,Huquqshunoslik,2025,97899430000067,,5,"2026/3-61, 2026/3-62, 2026/3-63 (+2 ta)",27000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 67
+68,Fuqarolik protsessual huquqi : o'quv qo'llanma,Esanova Z.N,Huquqshunoslik,2024,97899430000068,,5,"2026/3-66, 2026/3-67, 2026/3-68 (+2 ta)",15000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 68
+69,Iste'molchilarning huquqlarini internet tarmog'ida himoya qilish : o'quv qo'llanma,Babayev Dj.I,Huquqshunoslik,2024,97899430000069,,5,"2026/3-71, 2026/3-72, 2026/3-73 (+2 ta)",24000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 69
+70,Jinoiy javobgarlikdan va jazodan ozod qilish : o'quv qo'llanma,Altiyev R.S,Huquqshunoslik,2025,97899430000070,,5,"2026/3-76, 2026/3-77, 2026/3-78 (+2 ta)",22200.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 70
+71,М.  Гражданское право :  учебное пособие        ( общая часть),Бурханова Л,Huquqshunoslik,2024,97899430000071,,5,"2026/3-81, 2026/3-82, 2026/3-83 (+2 ta)",49000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 71
+72,С Гулямов Киберправо : учебник,,Huquqshunoslik,2024,97899430000072,,5,"2026/3-86, 2026/3-87, 2026/3-88 (+2 ta)",121200.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 72
+73,"М.  Бурханова , У.Ш.  Шарахметова, Э. Х. Эгамбердиева  Наследственное и семейное право : учебник",Л,Huquqshunoslik,2024,97899430000073,,1,2026/3-91,63000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 73
+74,"М.  Бурханова , У.Ш.  Шарахметова, Э. Х. Эгамбердиева  Наследственное и семейное право  : учебник",Л,Huquqshunoslik,2024,97899430000074,,4,"2026/3-92, 2026/3-93, 2026/3-94 (+1 ta)",63000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 74
+75,Davlat tilida ish yuritish / Akademik yozuv : darslik,Ziyamuxamedova Sh,Huquqshunoslik,2023,97899430000075,,5,"2026/3-96, 2026/3-97, 2026/3-98 (+2 ta)",25000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 75
+76,Davlat va huquq nazariyasi : darslik,Saydullayev Sh.A,Huquqshunoslik,2024,97899430000076,,5,"2026/3-101, 2026/3-102, 2026/3-103 (+2 ta)",82000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 76
+77,Huquqiy ko'nikmalar va metodologiya : darslik,,Huquqshunoslik,2024,97899430000077,,5,"2026/3-106, 2026/3-107, 2026/3-108 (+2 ta)",51300.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 77
+78,Beznes huquqi : o'quv qo'llanma,Tadjibayeva M.R,Huquqshunoslik,2025,97899430000078,,5,"2026/3-111, 2026/3-112, 2026/3-113 (+2 ta)",14000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 78
+79,Fuqarolik huquqiga kirish : o'quv qo'llanma,Yuldashev J.I,Huquqshunoslik,2025,97899430000079,,5,"2026/3-116, 2026/3-117, 2026/3-118 (+2 ta)",22500.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 79
+80,"Oila huquqi (savol-javoblar, kazuslar to'plami) : o'quv qo'llanma",Topildiyev B,Huquqshunoslik,2025,97899430000080,,5,"2026/3-121, 2026/3-122, 2026/3-123 (+2 ta)",28500.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 80
+81,Гражданское право (общая часть) : учебное пособие,Мусаев Э.Т,Huquqshunoslik,2024,97899430000081,,5,"2026/3-126, 2026/3-127, 2026/3-128 (+2 ta)",11000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 81
+82,Huquqiy ko'nikmalar va metodologiyasi : o'quv qo'llanma,Xusainova F.T,Huquqshunoslik,2022,97899430000082,,5,"2026/3-131, 2026/3-132, 2026/3-133 (+2 ta)",15300.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 82
+83,Конституционный контроль и конституционное судопроизводство : учебное пособие,Караходжаева О.Р,Huquqshunoslik,2022,97899430000083,,5,"2026/3-136, 2026/3-137, 2026/3-138 (+2 ta)",18000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 83
+84,Экономическое процессуальное право Республики Узбекистан. Общая часть Т.1 : учебник,Ибратова Ф.Б,Huquqshunoslik,2020,97899430000084,,3,"2026/3-141, 2026/3-142, 2026/3-143",71200.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 84
+85,Международное уголовное право : учебник,Умарханова Д.Ш,Huquqshunoslik,2022,97899430000085,,2,"2026/3-144, 2026/3-145",28000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 85
+86,Fuqarolik huquqiga kirish darslik,Oqyulov O,Huquqshunoslik,2025,97899430000086,,5,"2026/3-146, 2026/3-147, 2026/3-148 (+2 ta)",178000.0,0,Toshkent Davlat Yuridik Universitetining maqsadli kapital (endowment fund) jamoat fondi,Zal: 1 | Javon: A | Tokcha: 86
+87,Jahon tarixi (Eng yangi davr) : darslik,Nuriddinov E.Z,Tarix,2019,97899430000087,,5,"2026/4-1, 2026/4-2, 2026/4-3 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 87
+88,Ta'lim texnologiyalari : o'quv qo'llanma,Anorqulova G.M,Huquqshunoslik,2021,97899430000088,,5,"2026/4-6, 2026/4-7, 2026/4-8 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 88
+89,"Web dasturlash. HTML, CSS, JavaScript : o'quv qo'llanma",Maxarov T.A,Axborot texnologiyalari,2022,97899430000089,,5,"2026/4-11, 2026/4-12, 2026/4-13 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 89
+90,Umumiy sotsiologiya : darslik,Yunusov K.A,Huquqshunoslik,2025,97899430000090,,5,"2026/4-16, 2026/4-17, 2026/4-18 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 90
+91,Kiberxavfsizlik asoslari : darslik,Ganiyev S.K,Axborot texnologiyalari,2025,97899430000091,,5,"2026/4-21, 2026/4-22, 2026/4-23 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 91
+92,Masofaviy ta'limda striming texnologiyalaridan foydalanish usullari : ilmiy-uslubiy qo'llanma,Norimova G.A,Huquqshunoslik,2023,97899430000092,,5,"2026/4-26, 2026/4-27, 2026/4-28 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 92
+93,Jismoniy tarbiya va sport : darslik,Dushabayev D.Sh,Huquqshunoslik,2025,97899430000093,,5,"2026/4-31, 2026/4-32, 2026/4-33 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 93
+94,3D modellashtirish texnologiyalari : darslik,Kurbanov S.K,Huquqshunoslik,2025,97899430000094,,5,"2026/4-36, 2026/4-37, 2026/4-38 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 94
+95,Jahon sivilizatsiyalari tarixi : darslik,Urakov D.J,Tarix,2024,97899430000095,,5,"2026/4-41, 2026/4-42, 2026/4-43 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 95
+96,Ish yuritish analitikasi : o'quv qo'llanma,Otakuzieva Z.M,Huquqshunoslik,2024,97899430000096,,5,"2026/4-46, 2026/4-47, 2026/4-48 (+2 ta)",196000.0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 96
+97,Pedagogika. Psixologiya : darslik,Qodirov X.O,Pedagogika,2024,97899430000097,,5,"2026/4-51, 2026/4-52, 2026/4-53 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 97
+98,O'zbekistonning eng yangi tarixi : o'quv qo'llanma,Xomitov R,Tarix,2023,97899430000098,,5,"2026/4-56, 2026/4-57, 2026/4-58 (+2 ta)",201600.0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 98
+99,English for computer engineering professionals,Razzokova G.R,Axborot texnologiyalari,2025,97899430000099,1,5,"2026/4-61, 2026/4-62, 2026/4-63 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 99
+100,Boshlang'ich sinflarda  ona tili o'qitish metodikasi : darslik,,Huquqshunoslik,2021,97899430000100,,5,"2026/4-66, 2026/4-67, 2026/4-68 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 100
+101,English for computers : o'quv qo'llanma,Xujaniyazova G.Yu,Axborot texnologiyalari,2024,97899430000101,,5,"2026/4-71, 2026/4-72, 2026/4-73 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 101
+102,Ijtimoiy pedagogika : o'quv qo'llanma,Isayeva G.P,Pedagogika,2024,97899430000102,,5,"2026/4-76, 2026/4-77, 2026/4-78 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 102
+103,Badelbayeva Yu.O.        English,,Ingliz tili,2024,97899430000103,1,5,"2026/4-81, 2026/4-82, 2026/4-83 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 103
+104,English for digital economy,Muxitdinova M.R,Ingliz tili,2025,97899430000104,1,5,"2026/4-86, 2026/4-87, 2026/4-88 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 104
+105,English for computer engineering  2 qism,Razzokova G.R,Axborot texnologiyalari,2025,97899430000105,1,5,"2026/4-91, 2026/4-92, 2026/4-93 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 105
+106,Boshlang'ich ta'lim pedagogikasi : o'quv qo'llanma,Avliyaqulov T.X,Pedagogika,2023,97899430000106,,5,"2026/4-96, 2026/4-97, 2026/4-98 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 106
+107,C++. Obyektga yo'naltirilgan dasturlash : o'quv qo'llanma,Madraximov Sh.F,Axborot texnologiyalari,2023,97899430000107,,5,"2026/5-1, 2026/5-2, 2026/5-3 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 107
+108,База данных : учебник,Хужакулов Т.А,Huquqshunoslik,2024,97899430000108,,5,"2026/5-6, 2026/5-7, 2026/5-8 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 108
+109,Философия : учебное пособие,Кенжаев Ш,Huquqshunoslik,2024,97899430000109,,5,"2026/5-11, 2026/5-12, 2026/5-13 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 109
+110,Экология ҳуқуқи : дарслик,Нигматов А,Huquqshunoslik,2022,97899430000110,,5,"2026/5-16, 2026/5-17, 2026/5-18 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 110
+111,Communicative english. Kommunikativ ingliz tili : o'quv-uslubiy qo'llanma,Eshchanov M.U,Ingliz tili,2023,97899430000111,1,5,"2026/5-21, 2026/5-22, 2026/5-23 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 111
+112,Intellektual axborot texnologiyalari : o'quv qo'llanma,Kadirov M.M,Huquqshunoslik,2024,97899430000112,,5,"2026/5-26, 2026/5-27, 2026/5-28 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 112
+113,English for it students,Saidvaliyeva D.R,Ingliz tili,2024,97899430000113,1,5,"2026/5-31, 2026/5-32, 2026/5-33 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 113
+114,Umumiy pedagogika : o'quv qo'llanma,Maxammatova M.J,Pedagogika,2025,97899430000114,,5,"2026/5-36, 2026/5-37, 2026/5-38 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 114
+115,Jahon tarixi. Eng yangi davr (1946-2021-yillar) : o'quv qo'llanma,Nuriddinov E,Tarix,2024,97899430000115,,5,"2026/5-41, 2026/5-42, 2026/5-43 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 115
+116,Boshlang'ich ta'lim fanlari nazariyasi (matematika) : darslik,Zokirov F.M,Matematika,2023,97899430000116,,5,"2026/5-46, 2026/5-47, 2026/5-48 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 116
+117,Pedagogika nazariyasi va tarixi : darslik,Egamberdiyeva F,Pedagogika,2023,97899430000117,,5,"2026/5-51, 2026/5-52, 2026/5-53 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 117
+118,C++ tilida dasturlash bo'yicha masalalar to'plami : o'quv qo'llanma,Madraximov Sh.F,Axborot texnologiyalari,2022,97899430000118,,5,"2026/5-56, 2026/5-57, 2026/5-58 (+2 ta)",178000.0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 118
+119,Boshlang'ich ta'limda tarbiya fani : o'quv qo'llanma,Mamadjanova D.B,Huquqshunoslik,2024,97899430000119,,5,"2026/5-61, 2026/5-62, 2026/5-63 (+2 ta)",175000.0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 119
+120,Kompyuter tarmoqlari: o`quv qo`llanma,Sotvoldiyev D.M,Axborot texnologiyalari,2024,97899430000120,,5,"2026/5-66, 2026/5-67, 2026/5-68 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 120
+121,Maktabgacha oligofrenopedagogika: o`quv qo`llanma,Nurkeldiyeva D.A,Pedagogika,2024,97899430000121,,5,"2026/5-71, 2026/5-72, 2026/5-73 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 121
+122,Boshlang`ich ta`limda bolalar adabiyoti: o`quv qo`llanma,Juraxanova S.A,Ona tili va adabiyot,2024,97899430000122,,5,"2026/5-76, 2026/5-77, 2026/5-78 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 122
+123,Туленова Г.Ж. Философия: Учебник,,Huquqshunoslik,2024,97899430000123,,5,"2026/5-81, 2026/5-82, 2026/5-83 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 123
+124,Inson Falsafasi: Darslik,Shermuxamedova N,Falsafa,2021,97899430000124,,5,"2026/5-86, 2026/5-87, 2026/5-88 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 124
+125,3D texnologiyalar: o`quv qo`llanma,Ganiyev A.A,Huquqshunoslik,2025,97899430000125,,5,"2026/5-91, 2026/5-92, 2026/5-93 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 125
+126,Amaliy elektronika: o`quv qo`llanma,Turdiyev U.Sh,Huquqshunoslik,2023,97899430000126,,5,"2026/5-96, 2026/5-97, 2026/5-98 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 126
+127,Шарипов Д.Кю WEB - Дизайн: Учебное пособие,,Axborot texnologiyalari,2024,97899430000127,,5,"2026/6-1, 2026/6-2, 2026/6-3 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 127
+128,Nanotexnalogiylar asoslari: o'quv qo'llanma,,Huquqshunoslik,2025,97899430000128,,5,"2026/6-6, 2026/6-7, 2026/6-8 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 128
+129,Ekologiya  asoslari: Darslik,Nigmatov A,Huquqshunoslik,2023,97899430000129,,5,"2026/6-11, 2026/6-12, 2026/6-13 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 129
+130,Umarkhujaeva Khilola Sirojiddinovna English for E-Commerce: o'quv qo'llanma,,Ingliz tili,2024,97899430000130,1,5,"2026/6-16, 2026/6-17, 2026/6-18 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 130
+131,Falsafaga kirish: Darslik,Shermuxamedova N.A,Falsafa,2022,97899430000131,,5,"2026/6-21, 2026/6-22, 2026/6-23 (+2 ta)",201600.0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 131
+132,Allamuratov Z. J. Raximov M.F. Sun`iy yo`ldosh tasvirlarga ishlov berish,Kuchkarov T.A,Huquqshunoslik,2024,97899430000132,,5,"2026/6-26, 2026/6-27, 2026/6-28 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 132
+133,В. Турғунова Н. А. Основы дефектологии,Плиева Р,Huquqshunoslik,2024,97899430000133,,5,"2026/6-31, 2026/6-32, 2026/6-33 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 133
+134,А.  Усманова М. Ш.  Пахриддинова С. Культура речи,Халиков А,Huquqshunoslik,2025,97899430000134,,5,"2026/6-36, 2026/6-37, 2026/6-38 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 134
+135,Kenjaboyev A. E. Kasbiy pedagogika,,Pedagogika,2024,97899430000135,,5,"2026/6-41, 2026/6-42, 2026/6-43 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 135
+136,"K. kudratov, X.I. Jabborov, A.A. Temirov, X. Tuxtamatov Ma`lumotlar bazasi va axborot tizimlari",K,Huquqshunoslik,2024,97899430000136,,5,"2026/6-46, 2026/6-47, 2026/6-48 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 136
+137,F. Madraximov Sun`iy intellekt tizimlari,Sh,Huquqshunoslik,2023,97899430000137,,5,"2026/6-51, 2026/6-52, 2026/6-53 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 137
+138,"E. Delov Masofaviy ta`lim texnologiyalari  (o`zbek,rus, ingliz)",T,Ingliz tili,2024,97899430000138,,5,"2026/6-56, 2026/6-57, 2026/6-58 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 138
+139,Sh. Xorijiy mamlakatlar lingvistik nazariyasi,Turayeva U,Huquqshunoslik,2024,97899430000139,,5,"2026/6-61, 2026/6-62, 2026/6-63 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 139
+140,Kunisheva N. Geosiyosat asoslari,Raxmatullayev A,Huquqshunoslik,2025,97899430000140,,5,"2026/6-66, 2026/6-67, 2026/6-68 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 140
+141,A. Norimova Ingliz tili darslarida innovatsion texnologiyalar asosida online  vebsayytlardan foydalanish,G,Ingliz tili,2023,97899430000141,,5,"2026/6-71, 2026/6-72, 2026/6-73 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 141
+142,"Yo`ldoshev ,   S. Muhamedova,  O`. Sharipova, R. Majidova  Tilshunoslik asoslari",I,Ona tili va adabiyot,2024,97899430000142,,5,"2026/6-76, 2026/6-77, 2026/6-78 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 142
+143,Tolipov O`tkir Pedagogik texnologiyalar va pedagogik mahorat: o'quv qo'llanma,,Huquqshunoslik,2019,97899430000143,,5,"2026/6-81, 2026/6-82, 2026/6-83 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 143
+144,Kompyuter grafikasi: o'quv qo'llanma,Nuraliyev F.M,Huquqshunoslik,2024,97899430000144,,5,"2026/6-86, 2026/6-87, 2026/6-88 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 144
+145,Tarmoq xavfsizligi: o'quv qo'llanma,,Axborot texnologiyalari,2025,97899430000145,,5,"2026/6-91, 2026/6-92, 2026/6-93 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 145
+146,Методика преподавания русского языка: учебное пособие,,Huquqshunoslik,2025,97899430000146,,5,"2026/6-96, 2026/6-97, 2026/6-98 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 146
+147,English-Russian-Uzbek explanatory dictionary of multimedia terms,Safarova F.I,Ingliz tili,2024,97899430000147,1,2,"2026/7-1, 2026/7-2",201600.0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 147
+148,Badelbayeva Yu.O. English,,Ingliz tili,2024,97899430000148,1,4,"2026/7-3, 2026/7-4, 2026/7-5 (+1 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 148
+149,Оила педагогикаси: дарслик,Мухсиева А,Huquqshunoslik,2024,97899430000149,,5,"2026/7-7, 2026/7-8, 2026/7-9 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 149
+150,S. Inklyuziv ta`lim: o`quv qo`llanma,O`roqova Sh,Huquqshunoslik,2025,97899430000150,,5,"2026/7-12, 2026/7-13, 2026/7-14 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 150
+151,Raqamli va axborot texnologiyalari,,Huquqshunoslik,2025,97899430000151,,5,"2026/7-17, 2026/7-18, 2026/7-19 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 151
+152,A. Anarova Axborot kommunikatsiya tizimlarida biznes strategiya,Sh,Huquqshunoslik,2025,97899430000152,,5,"2026/7-27, 2026/7-28, 2026/7-29 (+2 ta)",177000.0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 152
+153,English for multimedia speciialits,Safarova F.I,Ingliz tili,2024,97899430000153,1,4,"2026/7-32, 2026/7-33, 2026/7-34 (+1 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 153
+154,A. English for specific purposes,Ibragimova N,Ingliz tili,2025,97899430000154,1,5,"2026/7-36, 2026/7-37, 2026/7-38 (+2 ta)",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 154
+155,R. English for digital economy,Muxitdinova M,Ingliz tili,2025,97899430000155,1,5,"2026/7-41, 2026/7-42, 2026/7-43 (+2 ta)",201600.0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 155
+156,R. English for it students,Saidaliyeva D,Ingliz tili,2024,97899430000156,1,3,"2026/7-46, 2026/7-47, 2026/7-48",0,0,INNOVATSIYA-ZIYO MCHJ Muhammad Al-Xorazmiy nomidagi Toshkent Axborot Texnologiyalar Universiteti,Zal: 1 | Javon: A | Tokcha: 156
+157,Raximov Dilshodjon Turdiali o`g`li Yo`l qurilish tashkilotlarining moliyaviy barqarorligini ta`minlash yo`llari,,Huquqshunoslik,"2025, 2026",97899430000157,,4,"2026/8-1, 2026/9-1, 2026/9-33 (+1 ta)",338.44,0,,Zal: 1 | Javon: A | Tokcha: 157
+158,Begmatova Shaxlo Faxriddin qizi Qimmatli qog'ozlar bilan bog'liq operatsiyalarni soliqqa tortishni takomillashtirish,,Huquqshunoslik,2026,97899430000158,,3,"2026/8-2, 2026/9-11, 2026/9-12",336.761,0,,Zal: 1 | Javon: A | Tokcha: 158
+159,Abdukayumov Abduvaxid Abduvasikovich Tijorat banklarining qimmatli qog'ozlar bozoridagi operasiyalarini takomillashtirish,,Huquqshunoslik,2026,97899430000159,,3,"2026/8-3, 2026/8-19, 2026/9-4",336.761,0,,Zal: 1 | Javon: A | Tokcha: 159
+160,Tashpulatov Giyos Toxirovich Baholovchi tashkilotlar reytingi va renkingi metodologiyasini takomillashtirish,,Huquqshunoslik,2026,97899430000160,,3,"2026/8-4, 2026/9-3, 2026/9-36",332.62,0,,Zal: 1 | Javon: A | Tokcha: 160
+161,Jubanova Bayramgul Aymuratovna Tadbirkorlik sub'yektlarining innovatsion loyihalarini moliyalashtirish metodologiyasini takomillashtirish,,Huquqshunoslik,2026,97899430000161,,5,"2026/8-5, 2026/9-9, 2026/9-10 (+2 ta)",335.7165,0,,Zal: 1 | Javon: A | Tokcha: 161
+162,Tugalov Bobur Qarshiboy o'g'li Tijorat banklari faoliyatidagi kredit va valyuta risklarini boshqarish amaliyotini takomillashtirish,,Tarix,2026,97899430000162,,5,"2026/8-6, 2026/9-7, 2026/9-8 (+2 ta)",336.713,0,,Zal: 1 | Javon: A | Tokcha: 162
+163,Irgasheva Nigora Akbarovna Tijorat banklari tomonidan kichik biznes subyektlarini kreditlash amaliyotini takomillashtirish,,Huquqshunoslik,2026,97899430000163,,3,"2026/8-7, 2026/9-6, 2026/9-35",336.717,0,,Zal: 1 | Javon: A | Tokcha: 163
+164,Tohirov Muhammad Bobur Tohir o'g'li Ipoteka kreditlarini davlat tomonidan qo'llab-quvvatlash yo'llari,,Tarix,2026,97899430000164,,4,"2026/8-8, 2026/9-13, 2026/9-50 (+1 ta)",336.717,0,,Zal: 1 | Javon: A | Tokcha: 164
+165,Djalilov Gayrat Kaxramanovich Banklarning moliyaviybarqarorligini ta`minlashning ustuvor yo`nalishlari,,Huquqshunoslik,2026,97899430000165,,2,"2026/8-9, 2026/9-2",336.71,0,,Zal: 1 | Javon: A | Tokcha: 165
+166,Bobojonov Xursand Qadamovich Tijorat banklarida anderrayting jarayonlarini takomillashtirish,,Huquqshunoslik,2026,97899430000166,,2,"2026/8-10, 2026/9-5",336.713,0,,Zal: 1 | Javon: A | Tokcha: 166
+167,"Эргашева Фарангиз Шерзод кизи ""Кординация капитала и резервов в обеспечении финансовой устойчивости страховых компаний""",,Huquqshunoslik,2026,97899430000167,,1,2026/8-11,368.03,0,,Zal: 1 | Javon: A | Tokcha: 167
+168,Rabbimo Jahongir Eshboyevich Tijorat banklarida operatsion risklarni baholash yo`llari,,Huquqshunoslik,2026,97899430000168,,2,"2026/8-12, 2026/9-16",336.713,0,,Zal: 1 | Javon: A | Tokcha: 168
+169,Foziljonov Ibrohimjon Sotvoldixo'ja o'g'li Korxonalar moliyaviy barqarorligini ta'minlashda pul oqimlarini boshqarish metodologiyasini takomillashtirish,,Huquqshunoslik,2026,97899430000169,,1,2026/8-13,336.722,0,,Zal: 1 | Javon: A | Tokcha: 169
+170,Ergashev Uyg'un Jabborovich Kameral soliq nazoratini takomillashtirish,,Huquqshunoslik,2026,97899430000170,,1,2026/8-14,338.22,0,,Zal: 1 | Javon: A | Tokcha: 170
+171,Umarov Jasur Tursunovich O'zbekistonda davlat xaridlari tizimini tartibga solishning metodologik asoslarini takomillashtirish,,Huquqshunoslik,2026,97899430000171,,1,2026/8-15,338.13,0,,Zal: 1 | Javon: A | Tokcha: 171
+172,Akbarov Husniddinjon Mo'ysin o'g'li Tijorat banklarida valyuta operatsiyalari metodologiyasini takomillashtirish,,Huquqshunoslik,2025,97899430000172,,1,2026/8-16,336.77,0,,Zal: 1 | Javon: A | Tokcha: 172
+173,G'afurov Olimjon G'olib o'g'li Milliy valyuta barqarorligini ta'minlashning asosiy  yo'nalishlari,,Huquqshunoslik,2025,97899430000173,,1,2026/8-17,336.7,0,,Zal: 1 | Javon: A | Tokcha: 173
+174,Kuziev Ravshan Ramazanovich Erkin iqtisodiy hududlar faoliyatini moliyaviy vositalar orqali rivojlantirishning konseptual asoslari,,Huquqshunoslik,2025,97899430000174,,1,2026/8-18,338.4,0,,Zal: 1 | Javon: A | Tokcha: 174
+175,Тажибаева Кызларгул Ажиниязовна Методология оценки финансового состояния предприятия и пути его улучшения,,Huquqshunoslik,2025,97899430000175,,4,"2026/8-20, 2026/9-37, 2026/9-38 (+1 ta)",5.52,0,,Zal: 1 | Javon: A | Tokcha: 175
+176,Юлдашева Дилара Асеналиевна Совершенствование подходов оценки эффективности собственного капитала хозяйствующего субъекта,,Huquqshunoslik,2026,97899430000176,,1,2026/8-21,336.647,0,,Zal: 1 | Javon: A | Tokcha: 176
+177,Пулатов Улугбек Хапизович Перспективы развития и повышение эффективности фондового рынка Узбекистана,,Huquqshunoslik,2025,97899430000177,,1,2026/8-22,336.761,0,,Zal: 1 | Javon: A | Tokcha: 177
+178,Djumaniyazov Ikram Karimbayevich Tijorat banklarida kredit operatsiyalarining samaradorligini ta'minlash yo'llari,,Huquqshunoslik,"2025, 2026",97899430000178,,4,"2026/8-23, 2026/8-26, 2026/9-40 (+1 ta)",336.5,0,,Zal: 1 | Javon: A | Tokcha: 178
+179,Alimov Baxtiyor Murodovich Raqamli iqqtisodiyot sharoitida aksiyadorlik banklari risklarni boshqarishni transformatsiya qilishni takomillashtirish,,Huquqshunoslik,2026,97899430000179,,1,2026/8-24,336.58,0,,Zal: 1 | Javon: A | Tokcha: 179
+180,Valiyev Umid Gulamovich O`zbekistonda yoshlar tadbirkorligini moliyalashtirish mexanizmlarini takomillashtirish,,Huquqshunoslik,2026,97899430000180,,2,"2026/8-25, 2026/9-45",334.72,0,,Zal: 1 | Javon: A | Tokcha: 180
+181,Ubaydullayev No'monjon Isroilovich O`zbekistonda yashil iqtisodiyotni rivojlantirishda fiksal siyosatdan foydalanish yo`nalishlari,,Jahon iqtisodiyoti,2026,97899430000181,,3,"2026/8-27, 2026/9-52, 2026/9-53",336.143,0,,Zal: 1 | Javon: A | Tokcha: 181
+182,Davlatov Murodbek Saparbayevich Mahalliy budjetlar xarajatlarini boshqarish mexanizmini takomillashtirish,,Huquqshunoslik,2026,97899430000182,,5,"2026/8-28, 2026/9-48, 2026/9-49 (+2 ta)",336.14,0,,Zal: 1 | Javon: A | Tokcha: 182
+183,Alimov Baxtiyor Murodovich Raqamli trasformatsiyalash sharoitida bank risklari boshqarishni takomillashtirish,,Huquqshunoslik,2026,97899430000183,,4,"2026/8-29, 2026/9-44, 2026/9-54 (+1 ta)",336.71,0,,Zal: 1 | Javon: A | Tokcha: 183
+184,Юсупов Шохзод Махматмуродович Тижорат банкларида кредит портфелини самарали бошқаришнинг бозор механизмларини такомиллаштириш,,Huquqshunoslik,2025,97899430000184,,1,2026/8-30,336.713,0,,Zal: 1 | Javon: A | Tokcha: 184
+185,Хайдарова Нигинахон Шухрат кизи Преспееееетивы применения финансовых технологий на финансовом рынке Узбекистана,,Huquqshunoslik,2026,97899430000185,,1,2026/8-31,336.76,0,,Zal: 1 | Javon: A | Tokcha: 185
+186,Nasimov Fazliddin Sirojevich Budjet tashkilotlarida ichki auditni takomillashtirish,,Huquqshunoslik,,97899430000186,,1,2026/8-32,657.6,0,,Zal: 1 | Javon: A | Tokcha: 186
+187,Yuldashev Nuriddin Toshmurzayevich O'zbekistonda hayot sug'urtasi salohiyatini oshrish va rivojlantirish yo'nalishlari,,Huquqshunoslik,,97899430000187,,1,2026/8-33,336.0,0,,Zal: 1 | Javon: A | Tokcha: 187
+188,Умматов Бекзод Хамзаевич Совершенствование финансово-кредитного  механизма  регулирования рынков высоколиквидной  и монопольной продукции,,Huquqshunoslik,2026,97899430000188,,2,"2026/8-34, 2026/9-62",336.0,0,,Zal: 1 | Javon: A | Tokcha: 188
+189,Хalilov Bekzod Axmatovich   Korxonalarning axborot xavfsizligini  ta'minlashda raqamli texnologiyalardan  foydalanish samaradorligini oshirish,,Huquqshunoslik,2026,97899430000189,,1,2026/8-35,336.71,0,,Zal: 1 | Javon: A | Tokcha: 189
+190,Muxtorov Boburmirzo Bahodir o'g'li  Raqamli platformalarning xalqaro savdoga ta'siri,,Tarix,2026,97899430000190,,1,2026/8-36,339.5,0,,Zal: 1 | Javon: A | Tokcha: 190
+191,Rasulov Doniyor Dilmurod o'g'li O'zbekistonda ipoteka kreditlarini moliyalashtirish mexanizmini takomillashtirish yo'llari,,Huquqshunoslik,2026,97899430000191,,1,2026/8-37,336.77,0,,Zal: 1 | Javon: A | Tokcha: 191
+192,Xushvaqtov Nodirbek Nomoz o'g'li Raqamli transformatsiya va inson kapitalining banklar samaradorligiga ta'siri,,Huquqshunoslik,2026,97899430000192,,1,2026/8-38,336.713,0,,Zal: 1 | Javon: A | Tokcha: 192
+193,Axmadjonova Gulmira Xabibulla qizi O'zbekistonda barqaror iqtisodiy rivojlanishni ta'minlashda yashil moliyalashtirishning roli,,Huquqshunoslik,2026,97899430000193,,1,2026/8-39,339.5,0,,Zal: 1 | Javon: A | Tokcha: 193
+194,Mirzaraximova Aziza Azimdjanovna Tijorat banklari tomonidan aloqa sohasini moliyalashtirish amaliyotini takomillashtirish,,Huquqshunoslik,2026,97899430000194,,1,2026/8-40,339.0,0,,Zal: 1 | Javon: A | Tokcha: 194
+195,Babaxanova Dildora Rustamovna Tijorat banklari moliyaviy faoliyati samaradorligini oshirish,,Huquqshunoslik,2026,97899430000195,,1,2026/8-41,339.0,0,,Zal: 1 | Javon: A | Tokcha: 195
+196,Хасанова Садокат Баходир кизи Совершенствование стратегии управления затратами и ценообразованием на предприятиях текстильной промышленности,,Huquqshunoslik,2026,97899430000196,,1,2026/8-42,338.512,0,,Zal: 1 | Javon: A | Tokcha: 196
+197,Ergasheva Farangiz Sherzod qizi Sug'urta kompaniyalari moliyaviy barqarorligini ta'minlashda kapital va zaxiralarni muvofiqlashtirish,,Huquqshunoslik,2026,97899430000197,,3,"2026/9-14, 2026/9-21, 2026/9-41",368.03,0,,Zal: 1 | Javon: A | Tokcha: 197
+198,Yuldasheva Dilara Asenaliyevna Xo'jalik yurituvchi subyektning o'z kapitalidan foydalanish samaradorligini baholash yondashuvlarini takomillashtirish,,Huquqshunoslik,2026,97899430000198,,1,2026/9-15,330.142,0,,Zal: 1 | Javon: A | Tokcha: 198
+199,Sadikov Shoxrux Shuxratovich Oliy ta`lim muassasalarni raqamli promo qilishda sun`iy intellektdan foydalanish metodologiyasini takomillashtirish,,Huquqshunoslik,2026,97899430000199,,1,2026/9-19,0,0,,Zal: 1 | Javon: A | Tokcha: 199
+200,Ergashev Uyg`un Jabborovich Kameral soliq nazoratini takomillashtirish,,Huquqshunoslik,2026,97899430000200,,2,"2026/9-22, 2026/9-23",0,0,,Zal: 1 | Javon: A | Tokcha: 200
+201,Zakirov Ansabxon Akaidinovich  Mahalliy ishlab chiqaruvchilarning mahsulotlarini xalqaro darajada muvofiqligini baholashning moliyaviy asoslarini takomillashtirish,,Huquqshunoslik,2026,97899430000201,,3,"2026/9-24, 2026/9-25, 2026/9-26",0,0,,Zal: 1 | Javon: A | Tokcha: 201
+202,Umarov Jasur Tursunovich O`zbekistonda davlat xaridlari tizimini tartibga solishning metodologik asoslarini takomillashtirish,,Huquqshunoslik,2026,97899430000202,,1,2026/9-27,0,0,,Zal: 1 | Javon: A | Tokcha: 202
+203,Xusanov Baxodir Sheraliyevich Aholini ijtimoiy ta'minotini tartibga solishning moliyaviy mexanizmini takomillashtirish,,Huquqshunoslik,2026,97899430000203,,5,"2026/9-28, 2026/9-29, 2026/9-30 (+2 ta)",0,0,,Zal: 1 | Javon: A | Tokcha: 203
+204,Xaydarova Niginaxon Shuxrat qizi O`zbekiston moliya bozorida moliya texnologiyalarini qo`llashning istiqbollari,,Huquqshunoslik,2026,97899430000204,,1,2026/9-46,336.76,0,,Zal: 1 | Javon: A | Tokcha: 204
+205,Yusupov Shoxzod Maxmutmurodovich Tijorat banklari kredit portfeli sifatini oshirish yo`llari,,Huquqshunoslik,2026,97899430000205,,1,2026/9-47,336.713,0,,Zal: 1 | Javon: A | Tokcha: 205
+206,Nasimov Fazliddin Sirojevich Budjet taskilotlarida ichki auditni takomillashtirish,,Huquqshunoslik,2026,97899430000206,,3,"2026/9-58, 2026/9-59, 2026/9-60",657.6,0,,Zal: 1 | Javon: A | Tokcha: 206
+207,Yuldashev Nuriddin Toshmurzayevich O'zbekistonda hayot sug'urtasi salohiyatini oshirish va rivojlantirish yo'nalishlari,,Huquqshunoslik,2026,97899430000207,,1,2026/9-61,336.0,0,,Zal: 1 | Javon: A | Tokcha: 207
+208,Tursunov Fariddin Mustafoyevich   Masofaviy  bank xizmatlari samaradorligini ta`minlash yo`llari,,Huquqshunoslik,,97899430000208,,1,2026/9-63,0,0,,Zal: 1 | Javon: A | Tokcha: 208
+209,Нурия Челлен Қалб иффати,,Huquqshunoslik,2022,97899430000209,,1,2026/10-1,0,0,Soibjonova  Ruxshona (talaba),Zal: 1 | Javon: A | Tokcha: 209
+210,Агата Кристи Шарқий экспрессдаги қотиллик,,Huquqshunoslik,2022,97899430000210,,1,2026/10-2,0,0,Умурзоқова Мадина(talaba) ,Zal: 1 | Javon: A | Tokcha: 210
+211,Lev Nikolay Tolstoy Urush va Tinchlik,,Huquqshunoslik,2020,97899430000211,,1,2026/10-3,0,0,Zokirova Madina (talaba),Zal: 1 | Javon: A | Tokcha: 211
+212,Убайдулла Мингбоев Покланиш палласи,,Huquqshunoslik,2024,97899430000212,,3,"2026/10-4, 2026/10-5, 2026/10-6",0,0,Рихсибоев Н. Юриспруденсия деканати,Zal: 1 | Javon: A | Tokcha: 212
+213,Axunova Gulchehra Nazarovna Shamsiyeva Nargizaxon Nosirxo`ja qizi Global marketing,,Huquqshunoslik,2026,97899430000213,,1,2026/10-9,0,0,Муборак опа,Zal: 1 | Javon: A | Tokcha: 213
+214,P. Kurbanova The economist`s world,N,Huquqshunoslik,2024,97899430000214,1,1,2026/10-10,0,0,,Zal: 1 | Javon: A | Tokcha: 214
+215,The Warsaw East Law,,Huquqshunoslik,2025,97899430000215,,2,"2026/10-11, 2026/10-12",0,0,,Zal: 1 | Javon: A | Tokcha: 215
+216,Axmedova Muqaddasxon Tursunovna       Moliya huquqi : darslik,,Huquqshunoslik,2026,97899430000216,,5,"2026/10-13, 2026/10-14, 2026/10-15 (+2 ta)",67.4,0,Axmedova Muqaddasxon,Zal: 1 | Javon: A | Tokcha: 216
+217,Ахмедова Муқаддасхон Турсуновна Амир Темур давлатида хавфсизликни таъминлашнинг ташкилий-ҳуқуқий асослари (монография),,Huquqshunoslik,2026,97899430000217,,5,"2026/10-18, 2026/10-19, 2026/10-20 (+2 ta)",66.2,0,Axmedova Muqaddasxon,Zal: 1 | Javon: A | Tokcha: 217
+218,Йўлдошев Жаҳонгир Тўрабоевич Молия бозорлари ва институтлари фанидан практикум (ўқув қўлланма),,Huquqshunoslik,2026,97899430000218,,10,"2026/10-23, 2026/10-24, 2026/10-25 (+7 ta)",74.3,0,Йўлдошев Жаҳонгир Тўрабоевич,Zal: 1 | Javon: A | Tokcha: 218
+219,Сувонов Ўктам Соя ва ёруғлик орасидаги ҳаёт : гиёҳвандлик муаммосига ички ва ташқи қарашлар,,Huquqshunoslik,2026,97899430000219,,5,"2026/10-33, 2026/10-34, 2026/10-35 (+2 ta)",77.8,0,Сувонов Ўктам,Zal: 1 | Javon: A | Tokcha: 219
+220,Globallashuv asoslari : darslik,,Huquqshunoslik,2025,97899430000220,,1,2026/10-38,57.2,0,,Zal: 1 | Javon: A | Tokcha: 220
+221,Saurov Ravshonbek Davlat xizmatlari ko'rsatish institutlarining ijtimoiy funksiyalari : monografiya,,Huquqshunoslik,2026,97899430000221,,1,2026/10-39,35.2,0,,Zal: 1 | Javon: A | Tokcha: 221
+222,Ilmiy tadqiqot metodologiyasi : darslik,,Huquqshunoslik,2026,97899430000222,,1,2026/10-40,47.2,0,,Zal: 1 | Javon: A | Tokcha: 222
+223,Ijtimoiy falsafa : darslik,Xajiyeva M.S,Falsafa,2025,97899430000223,,1,2026/10-41,46.1,0,,Zal: 1 | Javon: A | Tokcha: 223
+224,Финансовый механизм регулирования социального обеспечения населения : теория и практика (монография),Хусанов Б.Ш,Huquqshunoslik,2021,97899430000224,,1,2026/10-42,30.2,0,,Zal: 1 | Javon: A | Tokcha: 224
+225,Gender-huquqiy ekspertiza o'tkazish bo'yicha o'quv qo'llanma,,Huquqshunoslik,2024,97899430000225,,1,2026/10-43,112.0,0,,Zal: 1 | Javon: A | Tokcha: 225
+226,Озод ватан саодати Ж.1,,Huquqshunoslik,2013,97899430000226,,1,2026/10-44,20.3,0,,Zal: 1 | Javon: A | Tokcha: 226
+227,Аъзам Эркин Танланган асарлар Ж.5,,Huquqshunoslik,2025,97899430000227,,1,2026/10-45,30.3,0,,Zal: 1 | Javon: A | Tokcha: 227
+228,Брион Марсель Амир Темур,,Huquqshunoslik,2018,97899430000228,,1,2026/10-46,20.0,0,,Zal: 1 | Javon: A | Tokcha: 228
+229,Tven Mark Yanki va qirol Artur,,Huquqshunoslik,2019,97899430000229,,1,2026/10-47,30.3,0,,Zal: 1 | Javon: A | Tokcha: 229
+230,Хуа Юй Яшамоқ,,Huquqshunoslik,2024,97899430000230,,1,2026/10-48,106.624,0,,Zal: 1 | Javon: A | Tokcha: 230
+231,Шомурод Ғулом Буюклар қадри,,Huquqshunoslik,2023,97899430000231,,1,2026/10-49,44.3,0,,Zal: 1 | Javon: A | Tokcha: 231
+232,Мирзо Акбар Сўнгги нидо,,Huquqshunoslik,2017,97899430000232,,1,2026/10-50,20.0,0,,Zal: 1 | Javon: A | Tokcha: 232
+233,Холмуҳаммад Аҳадқули ўғли Ҳақиқий омад калити ёхуд савдогарлар устози 2,,Huquqshunoslik,2023,97899430000233,,1,2026/10-51,55.3,0,,Zal: 1 | Javon: A | Tokcha: 233
+234,Ҳошимов Набижон Келгинди,,Huquqshunoslik,2018,97899430000234,,1,2026/10-52,25.0,0,,Zal: 1 | Javon: A | Tokcha: 234
+235,Тоқаев Кемел Махфий из,,Huquqshunoslik,2023,97899430000235,,1,2026/10-53,30.0,0,,Zal: 1 | Javon: A | Tokcha: 235
+236,Oybek  Qutlug' qon,,Huquqshunoslik,2023,97899430000236,,1,2026/10-54,45000.0,0,,Zal: 1 | Javon: A | Tokcha: 236
+237,O  А Юсупов  Налогообложение физических лиц. Учебник,,Huquqshunoslik,2024,97899430000237,,1,2026/10-55,150000.0,0,O  А Юсупов ,Zal: 1 | Javon: A | Tokcha: 237
+238,S A Abduvaliyev Tijorat banklari investitsiya  faoliyatini rivojlantirish  metodologiyasini  takomilashtirish,,Huquqshunoslik,2026,97899430000238,,1,2026/10-56,45000.0,0,S A Abduvaliyev,Zal: 1 | Javon: A | Tokcha: 238
+239,S A Abduvaliyev Tijorat banklari investitsiya  faoliyatini rivojlantirish  metodologiyasini  takomilashtirish  Monografiya,,Huquqshunoslik,2026,97899430000239,,4,"2026/10-57, 2026/10-58, 2026/10-59 (+1 ta)",45000.0,0,S A Abduvaliyev,Zal: 1 | Javon: A | Tokcha: 239
+240,N R Ismatov Bank kredit portfeli riskini baholash va boshqarishning metodoligik asoslari Monografiya,,Huquqshunoslik,2026,97899430000240,,4,"2026/10-61, 2026/10-62, 2026/10-63 (+1 ta)",75000.0,0,N R Ismatov ,Zal: 1 | Javon: A | Tokcha: 240
+241,A. Abdiyeva MARKETING  darslik,D,Huquqshunoslik,2025,97899430000241,,1,2026/10-65,100000.0,0,D. A. Abdiyeva,Zal: 1 | Javon: A | Tokcha: 241
+242,Sharipov Innovatsion bank xizmatlarini rivojlantirish istiqbollari monografuya,T.M,Huquqshunoslik,2025,97899430000242,,1,2026/10-66,45000.0,0,T.M. Sharipov,Zal: 1 | Javon: A | Tokcha: 242
+243,R. Ismatov  Bank kreditlari foiziga ta'sir etuvchi omillarni baholashing ustuvor yo`nashilari monografiya,N,Huquqshunoslik,2025,97899430000243,,1,2026/10-67,45000.0,0,N. R. Ismatov,Zal: 1 | Javon: A | Tokcha: 243
+244,Нормухамедов Синдикалашган кредитлар орқали инвестицион лойҳаларни молиялаштиришни ривожлантириш monografiya,С.Р,Huquqshunoslik,2025,97899430000244,,1,2026/10-68,45000.0,0,С.Р. Нормухамедов ,Zal: 1 | Javon: A | Tokcha: 244
+245,O. Axmedova Tijorat banklarda komplayens - nazorat tizimini takomillashtirish yo`llari   monografiya,X,Huquqshunoslik,2025,97899430000245,,1,2026/10-69,45000.0,0,X. O. Axmedova,Zal: 1 | Javon: A | Tokcha: 245
+246,Axrorov Moliyaviy tizin va inqirozlar O`quv qollanma,Z,Huquqshunoslik,2026,97899430000246,,1,2026/10-70,45000.0,0,Z. Axrorov,Zal: 1 | Javon: A | Tokcha: 246
+247,Korxonalar moliyaviy barqarorligini ta`minlashda pul oqimlarini boshqarish metodologiyasini takomillashtirish monografiya,Foziljonov I,Huquqshunoslik,2025,97899430000247,,1,2026/10-71,45000.0,0,Foziljonov I. ,Zal: 1 | Javon: A | Tokcha: 247
+248,P. Kurbanova  S. O. Sapayeva  Business english for professionals,N,Jahon iqtisodiyoti,2026,97899430000248,1,1,2026/10-72,95000.0,0,N. P. Kurbanova,Zal: 1 | Javon: A | Tokcha: 248
+249,А. Юсупов Налоговое право Учебник,О,Huquqshunoslik,2024,97899430000249,,1,2026/10-73,150000.0,0,О. А. Юсупов,Zal: 1 | Javon: A | Tokcha: 249
+250,Абдужаббор Обидов Сийрат,,Huquqshunoslik,2018,97899430000250,,1,2026/10-74,25000.0,0,кафедра,Zal: 1 | Javon: A | Tokcha: 250
+251,""" Milliy qadriyatlar va ma'naviy merosning jamiyati taraqqiyotidagi o`rni"" mavzusidagi respublika ilmiy amaliy anjuman materiallar to`plami",,Huquqshunoslik,2026,97899430000251,,1,2026/10-75,150000.0,0,Prorektor B. N. Qurbanov,Zal: 1 | Javon: A | Tokcha: 251
+252,"""Tong yulduzi"" yoritgan olam birinchi kitob",,Huquqshunoslik,2024,97899430000252,,1,2026/10-76,250000.0,0,rektorat,Zal: 1 | Javon: A | Tokcha: 252
+253,"""Тонг юлдузи"" ёритган олам биринчи китоб",,Huquqshunoslik,2024,97899430000253,,1,2026/10-77,250000.0,0,rektorat,Zal: 1 | Javon: A | Tokcha: 253
+254,Bolalaik kunlarimda … ikkinchi kitob,,Huquqshunoslik,2025,97899430000254,,1,2026/10-78,250000.0,0,rektorat,Zal: 1 | Javon: A | Tokcha: 254
+255,Мирзиёев Ватан ва ҳалқ ҳақида ўйлар,Ш,Huquqshunoslik,2025,97899430000255,,1,2026/10-79,300000.0,0,Бекмурадов Адҳам Шарипович,Zal: 1 | Javon: A | Tokcha: 255
+256,V.S.Volkenshteyn «Umumiy fizika kursidan masalalar to‘plami»,,Fizika,2008,97899430000256,,5,"2026/11-1, 2026/11-2, 2026/11-3 (+2 ta)",88352.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 256
+257,Introduction to Maple,Heck A,Axborot texnologiyalari,2023,97899430000257,1,10,"2026/11-6, 2026/11-7, 2026/11-8 (+7 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 257
+258,"Kathy Sierra, Bert Bates Trisha Gee. “Head First Java”",,Axborot texnologiyalari,2022,97899430000258,1,10,"2026/11-16, 2026/11-17, 2026/11-18 (+7 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 258
+259,"“Modern C++ Programming Cookbook: Master modern C++ including the latest features of C++23 with 140+ practical recipes, 3rd Edition.”",Marius Bancila,Axborot texnologiyalari,2024,97899430000259,1,20,"2026/11-26, 2026/11-27, 2026/11-28 (+17 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 259
+260,Reed Mark                                C++ programming the ultimate beginners guide to learn C++ programming step-by-step                                   kitob asli shu nomda kelgan Mark Reed. “C++: 2 books in 1 - The Ultimate Beginners Guide to Master C++ Programming Quickly with NoPrior Experience (Computer Programming).”,,Axborot texnologiyalari,2022,97899430000260,1,5,"2026/11-46            , 2026/11-47, 2026/11-48 (+2 ta)",73196.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 260
+261,"Management Information Systems: Managing the Digital Firm., 17th ed. Part-II","Kenneth C. Laudon, Jane P. Laudon",Jahon iqtisodiyoti,2022,97899430000261,1,5,"2026/11-51, 2026/11-52, 2026/11-53 (+2 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 261
+262,"Management Information Systems: Managing the Digital Firm., 17th ed. Part-I","Kenneth C. Laudon, Jane P. Laudon",Jahon iqtisodiyoti,2022,97899430000262,1,5,"2026/11-56, 2026/11-57, 2026/11-58 (+2 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 262
+263,Elements of Discrete Mathematics. De Gruyter,"Volker Diekert, Manfred Kufleitner, Gerhard Rosenberger, Ulrich Hertrampf",Matematika,2024,97899430000263,1,5,"2026/11-61, 2026/11-62, 2026/11-63 (+2 ta)",74784.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 263
+264,Discrete Mathematics an open introduction fourth edition,Oscar Levin,Matematika,2025,97899430000264,1,5,"2026/11-66, 2026/11-67, 2026/11-68 (+2 ta)",146388.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 264
+265,Cybersecurity Ethics: An Introduction.,"Manjikian, Mary",Axborot texnologiyalari,2023,97899430000265,1,5,"2026/11-71, 2026/11-72, 2026/11-73 (+2 ta)",75208.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 265
+266,"Encyclopedia of Cryptography, Security and Privacy.","Jajodia, Sushil, Pierangela Samarati, and Moti Yung",Axborot texnologiyalari,2025,97899430000266,1,25,"2026/11-76, 2026/11-77, 2026/11-78 (+22 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 266
+267,Security Engineering: A Guide to Building Dependable Distributed Systems.,"Anderson, Ross",Axborot texnologiyalari,2020,97899430000267,1,20,"2026/12-1, 2026/12-2, 2026/12-3 (+17 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 267
+268,Data Structures and Algorithms in Python,"Michael T. Goodrich, Roberto Tamassia, Michael H. Goldwasser",Axborot texnologiyalari,2022,97899430000268,1,10,"2026/12-21, 2026/12-22, 2026/12-23 (+7 ta)",100778.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 268
+269,Myers. Data Structures and Algorithms in Java,Dan S,Axborot texnologiyalari,2024,97899430000269,1,10,"2026/12-31, 2026/12-32, 2026/12-33 (+7 ta)",83052.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 269
+270,Introduction to Linear Algebra,Gilbert Strang,Matematika,2023,97899430000270,1,10,"2026/12-41, 2026/12-42, 2026/12-43 (+7 ta)",61640.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 270
+271,A Course in Linear Algebra,"Raju K. George, Abhijith Ajayakumar",Matematika,2024,97899430000271,1,10,"2026/12-51, 2026/12-52, 2026/12-53 (+7 ta)",73830.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 271
+272,MapleSoft. Maple User Manual,,Axborot texnologiyalari,2024,97899430000272,1,5,"2026/12-61, 2026/12-62, 2026/12-63 (+2 ta)",91744.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 272
+273,J. Introduction to MATLAB for Engineers,"Palm, W",Axborot texnologiyalari,2022,97899430000273,1,10,"2026/12-66, 2026/12-67, 2026/12-68 (+7 ta)",76162.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 273
+274,“Professional JavaScript for Web Developers (Tech Today) 5th Edition”,Matt Frisbie,Axborot texnologiyalari,2023,97899430000274,1,25,"2026/12-76, 2026/12-77, 2026/12-78 (+22 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 274
+275,"Database Security: Problems and Solutions. Dulles, VA; Boston, MA; New Delhi: Mercury Learning and Information.","Diaz, Christopher",Axborot texnologiyalari,2022,97899430000275,1,5,"2026/13-1, 2026/13-2, 2026/13-3 (+2 ta)",70332.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 275
+276,"Barbara Illowsky, De Anza College, Susan Dean, De Anza College Introductory Statistics 2e. OpenStax, Rice University. Digital version",,Huquqshunoslik,2023,97899430000276,1,15,"2026/13-6, 2026/13-7, 2026/13-8 (+12 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 276
+277,Silberschaatz Abraham Operating system concepts Part-I,,Huquqshunoslik,2020,97899430000277,1,5,"2026/13-21, 2026/13-22, 2026/13-23 (+2 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 277
+278,Silberschaatz Abraham Operating system concepts Part-II,,Huquqshunoslik,2020,97899430000278,1,5,"2026/13-26, 2026/13-27, 2026/13-28 (+2 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 278
+279,Silberschaatz Abraham Operating system concepts Part-III,,Huquqshunoslik,2020,97899430000279,1,5,"2026/13-31, 2026/13-32, 2026/13-33 (+2 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 279
+280,Silberschaatz Abraham Operating system concepts Part-IV,,Huquqshunoslik,2020,97899430000280,1,5,"2026/13-36, 2026/13-37, 2026/13-38 (+2 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 280
+281,"Ata Elahi  Computer Systems - Digital Design, Fundamentals of Computer Architecture and ARM Assembly Language. (2022, Springer)",,Axborot texnologiyalari,2022,97899430000281,1,5,"2026/13-41, 2026/13-42, 2026/13-43 (+2 ta)",80084.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 281
+282,“Fundamentals of Software Architecture:An Engineering Approach (Second Edition)”,Mark Richards & Neal Ford,Axborot texnologiyalari,2025,97899430000282,1,5,"2026/13-46, 2026/13-47, 2026/13-48 (+2 ta)",119464.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 282
+283,"Modern Computer Architecture and Organization. Packt Publishing, 2nd Edition.",Jim Ledin,Axborot texnologiyalari,2020,97899430000283,1,10,"2026/13-51, 2026/13-52, 2026/13-53 (+7 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 283
+284,An Introduction to Statistical Learning with Applications in R,"Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani",Huquqshunoslik,2023,97899430000284,1,10,"2026/13-61, 2026/13-62, 2026/13-63 (+7 ta)",79024.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 284
+285,(Eds.). 2022y. Green economy and sustainable development (Special Issue Reprint from Energies). MDPI.,"Zhironkin, S., & Cehlar, M",Huquqshunoslik,2022,97899430000285,1,5,"2026/13-71, 2026/13-72, 2026/13-73 (+2 ta)",91532.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 285
+286,Barron · John G. Del Greco Probability and Statistics for STEM A Course in One Semester Second Edition,Emmanuel N,Huquqshunoslik,2024,97899430000286,1,5,"2026/13-76, 2026/13-77, 2026/13-78 (+2 ta)",79872.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 286
+287,"Christopher M.Bishop, Hugh Bishop  Deep Learning (Fundaments and Consepts) Microsoft Research Cambridge, UK Wayve Technologies Ltd London",,Huquqshunoslik,2024,97899430000287,1,10,"2026/13-81, 2026/13-82, 2026/13-83 (+7 ta)",92036.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 287
+288,Stylistics. A resource book for students,"Simpson, P",Huquqshunoslik,,97899430000288,1,5,"2026/13-91, 2026/13-92, 2026/13-93 (+2 ta)",73300.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 288
+289,"Graph Theory and Additive Combinatorics. Cambridge, 2023, MA: MIT Press",Zhao Y,Huquqshunoslik,2023,97899430000289,1,5,"2026/13-96, 2026/13-97, 2026/13-98 (+2 ta)",87716.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 289
+290,"Artificial
+Intelligence: A Modern
+Approach, Fourth Global
+Edition [4th Ed] (Instructor
+Res. n. 1 of 2, Solution
+Manual, Solutions). 2021,
+Published by Pearson
+Education Limited.","Stuart Russell and Peter
+Norvig",Pedagogika,2021,97899430000290,1,20,"2026/14-1, 2026/14-2, 2026/14-3 (+17 ta)",69298.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 290
+291,"SQL Server
+2022 Query Performance
+Tuning: Troubleshoot and
+Optimize Query
+Performance.",Grant Fritchey,Huquqshunoslik,2022,97899430000291,1,10,"2026/14-21, 2026/14-22, 2026/14-23 (+7 ta)",98970.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 291
+292,"Addy Osmani “Learning
+JavaScript Design
+Patterns”",,Axborot texnologiyalari,2023,97899430000292,1,5,"2026/14-31, 2026/14-32, 2026/14-33 (+2 ta)",64820.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 292
+293,"Building Microservices.
+ 2021.
+O'Reilly Media.",Sam Newman,Huquqshunoslik,2021,97899430000293,1,10,"2026/14-36, 2026/14-37, 2026/14-38 (+7 ta)",77377.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 293
+294,"Alexander Benedikt
+Kuttig.”Professional React
+Native”",,Huquqshunoslik,2022,97899430000294,1,5,"2026/14-46, 2026/14-47, 2026/14-48 (+2 ta)",72028.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 294
+295,"Hands-on
+Machine Learning with
+Scikit-Learn, Keras, and
+TensorFlow Concepts,
+Tools, and Techniques to
+Build Intelligent Systems.
+2023, Published by
+O’Reilly Media",Aurelion Geron,Huquqshunoslik,2023,97899430000295,1,10,"2026/14-51, 2026/14-52, 2026/14-53 (+7 ta)",64060.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 295
+296,"“Modern
+Full-Stack React Projects”",Daniel Bugl,Huquqshunoslik,2024,97899430000296,1,5,"2026/14-61, 2026/14-62, 2026/14-63 (+2 ta)",137060.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 296
+297,"Fabrizio Riguzzi
+“Foundations of
+Probabilistic Logic
+Programming”",,Axborot texnologiyalari,2023,97899430000297,1,10,"2026/14-66, 2026/14-67, 2026/14-68 (+7 ta)",78088.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 297
+298,"Abdukhafizova. Law
+in Context",N.A,Huquqshunoslik,2025,97899430000298,1,5,"2026/14-76, 2026/14-77, 2026/14-78 (+2 ta)",73936.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 298
+299,"Andrew Hoffman “Web
+Application Security:
+Exploitation and
+Countermeasures for
+Modern Web Applications”",,Axborot texnologiyalari,2024,97899430000299,1,10,"2026/14-81, 2026/14-82, 2026/14-83 (+7 ta)",78388.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 299
+300,"2024.
+Understanding
+Cryptography: From
+Established Symmetric
+and Asymmetric Ciphers
+to Post-Quantum
+Algorithms. 2nd ed. Berlin,
+Germany","Paar, Christof, Jan Pelzl and Tim Güneysu",Axborot texnologiyalari,2024,97899430000300,1,10,"2026/14-91, 2026/14-92, 2026/14-93 (+7 ta)",73838.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 300
+301,“Node.js Cookbook”,"Bethany Griggs, Manuel Spigolon",Huquqshunoslik,2024,97899430000301,1,10,"2026/15-1, 2026/15-2, 2026/15-3 (+7 ta)",55836.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 301
+302,“Beginning Software Engineering”,Rod Stephens,Axborot texnologiyalari,2023,97899430000302,1,10,"2026/15-11, 2026/15-12, 2026/15-13 (+7 ta)",91532.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 302
+303,"2022. Modern Cryptography, Volume 1: A Classical Introduction to Informational and Mathematical Principles.","Zheng, Zhiyong",Matematika,2022,97899430000303,1,5,"2026/15-21, 2026/15-22, 2026/15-23 (+2 ta)",92168.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 303
+304,"Chasnov  Applied Linear Algebra and Differential Equations, Hong Kong University of Science and Technology, LibreTexts",Jeffrey R,Matematika,2024,97899430000304,1,15,"2026/15-26, 2026/15-27, 2026/15-28 (+12 ta)",16730.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 304
+305,Patreek Bhatia - Machine learning with Python Principles and practical techniqies. Cmabridge University Press,,Axborot texnologiyalari,2024,97899430000305,1,20,"2026/15-41, 2026/15-42, 2026/15-43 (+17 ta)",72677.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 305
+306,"Cornelis van Kooten,
+Linda Voss. International
+Trade in Forest Products:
+Lumber Trade Disputes,
+Models and Examples",G,Huquqshunoslik,2021,97899430000306,1,5,"2026/15-61, 2026/15-62, 2026/15-63 (+2 ta)",55704.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 306
+307,"Stylistics:
+Theory and practice. Part
+I","Fabian, M",Huquqshunoslik,2021,97899430000307,1,5,"2026/15-66, 2026/15-67, 2026/15-68 (+2 ta)",50828.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 307
+308,"Methods
+of Teaching. Tashkent",Agzamova D.B,Pedagogika,2016,97899430000308,1,5,"2026/15-71, 2026/15-72, 2026/15-73 (+2 ta)",63760.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 308
+309,Mankiw (2024). Principles of economics. 10th edition. Cengage Learning. Harvard University.,Grigory N,Jahon iqtisodiyoti,2024,97899430000309,1,15,"2026/15-76, 2026/15-77, 2026/15-78 (+12 ta)",74390.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 309
+310,Evans Virginia Information technology,,Huquqshunoslik,2019,97899430000310,1,10,"2026/15-91, 2026/15-92, 2026/15-93 (+7 ta)",70332.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 310
+311,"Myers 
+Probability and Statistics
+for Engineers and
+Scientists, Updated 9th
+Edition, by Pearson (2024,
+Pearson) - libgen.li","Keying Ye Ronald E.
+Walpole, Raymond H.
+Myers, Sharon L",Huquqshunoslik,2024,97899430000311,1,30,"2026/16-1, 2026/16-2, 2026/16-3 (+27 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 311
+312,"А., Ветров И.
+А. - Электроника и
+схемотехника. Ч. 1_
+Электроника (2022,
+Балтийский
+федеральный
+университет им.
+И.Канта).",Горбачев А,Huquqshunoslik,2022,97899430000312,1,5,"2026/16-31, 2026/16-32, 2026/16-33 (+2 ta)",27260.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 312
+313,"Douglas Comer 
+Essentials of Computer
+Architecture (2024).",,Axborot texnologiyalari,2024,97899430000313,1,10,"2026/16-36, 2026/16-37, 2026/16-38 (+7 ta)",72452.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 313
+314,Fundamentals of Busines,,Huquqshunoslik,2024,97899430000314,1,10,"2026/16-46, 2026/16-47, 2026/16-48 (+7 ta)",120868.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 314
+315,"2023. A Graduate
+Course in Applied
+Cryptography (Version
+0.6). Available at
+https://cryptobook.us.","Boneh, Dan, and Victor
+Shoup",Huquqshunoslik,2023,97899430000315,1,20,"2026/16-56, 2026/16-57, 2026/16-58 (+17 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 315
+316,"Joel Hass, Christopher
+Heil, Przemyslaw Bogacki,
+and Maurice D. Thomas’
+Calculus: Early
+Transcendentals, 15th
+Edition",,Huquqshunoslik,2023,97899430000316,1,20,"2026/16-76, 2026/16-77, 2026/16-78 (+17 ta)",82694.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 316
+317,"ICT for
+Cambridge IGCSE. Oxford
+university press",Stephen Doyle,Huquqshunoslik,2023,97899430000317,1,5,"2026/16-96, 2026/16-97, 2026/16-98 (+2 ta)",76904.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 317
+318,"Rosemary Richey, series
+editor David Bonamy,
+English for Banking and
+Finance, Pearson
+Longman",,Jahon iqtisodiyoti,2011,97899430000318,1,5,"2026/17-1, 2026/17-2, 2026/17-3 (+2 ta)",43400.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 318
+319,"Short, J., & Phillips, T.
+English for Psychologists
+(2010 ed.). Garnet
+Education",,Pedagogika,2010,97899430000319,1,5,"2026/17-6, 2026/17-7, 2026/17-8 (+2 ta)",125240.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 319
+320,"Высшая
+математика для
+экономистов и
+менеджеров: Учебное
+пособие для вузов.",Лобкова Н.И,Huquqshunoslik,2024,97899430000320,,10,"2026/17-11, 2026/17-12, 2026/17-13 (+7 ta)",70120.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 320
+321,"Axborot
+kommunikatsiya
+texnologiyalar. O’quv
+qo’llanma.","Mirzayeva M.B.,
+O’lmasxo’jayev Z, Olimov
+N.N",Huquqshunoslik,2025,97899430000321,,5,"2026/17-21, 2026/17-22, 2026/17-23 (+2 ta)",45528.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 321
+322,"Atamuradov, S.S.
+Salimov. Mobil ilovalar
+yaratish. Oʻquv qoʻllanma.",J.J,Huquqshunoslik,2024,97899430000322,,5,"2026/17-26, 2026/17-27, 2026/17-28 (+2 ta)",52736.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 322
+323,"В.
+Информационные
+технологии в 2 т. Том 1 :
+учебник для вузов",Трофимов В,Huquqshunoslik,2023,97899430000323,,5,"2026/17-31, 2026/17-32, 2026/17-33 (+2 ta)",65456.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 323
+324,Информатика базовый курс Часть-1,,Huquqshunoslik,2020/2011,97899430000324,,5,"2026/17-36, 2026/17-37, 2026/17-38 (+2 ta)",72664.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 324
+325,Информатика базовый курс Часть-2,,Huquqshunoslik,2020/2011,97899430000325,,5,"2026/17-41, 2026/17-42, 2026/17-43 (+2 ta)",72664.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 325
+326,"“React and React
+Native”","Mikhail Sakhniuk, Adam
+Boduch",Huquqshunoslik,2024,97899430000326,1,5,"2026/17-46, 2026/17-47, 2026/17-48 (+2 ta)",137908.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 326
+327,"(2016). Fundamentals
+of Database Systems (7th
+ed.). Pearson.","Elmasri, R., & Navathe, S.
+B",Huquqshunoslik,2016,97899430000327,1,20,"2026/17-51, 2026/17-52, 2026/17-53 (+17 ta)",78714.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 327
+328,"Data
+Structures & Algorithms in
+Java (Sixth Edition), John
+Wiley & Sons, Inc","Michael Goodrich, Roberto
+Tamassia, Michael
+Goldwasser",Axborot texnologiyalari,2010,97899430000328,1,10,"2026/17-71, 2026/17-72, 2026/17-73 (+7 ta)",86320.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 328
+329,"O., & Hsu, L. S.
+(2017). PostgreSQL: Up
+and Running (3rd ed.).
+O’Reilly Media.","Obe, R",Huquqshunoslik,2017,97899430000329,1,5,"2026/17-81, 2026/17-82, 2026/17-83 (+2 ta)",81568.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 329
+330,"”Collaborative
+Software Design”","Evelyn van Kelle & Gien
+Verschatse & Kenny Baas-
+Schwegler",Axborot texnologiyalari,2024,97899430000330,1,5,"2026/17-86, 2026/17-87, 2026/17-88 (+2 ta)",118192.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 330
+331,"C., &
+Shaw, P. A. The English
+language: A historical
+introduction (3rd ed.),
+Cambridge University
+Press, 2012","Barber, C., Beal, J",Ingliz tili,2012,97899430000331,1,1,2026/17-91,60580.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 331
+332,"C., &
+Shaw, P. A. The English
+language: A historical
+introduction (3rd ed.),
+Cambridge University
+Press, 2013","Barber, C., Beal, J",Ingliz tili,2012,97899430000332,1,1,2026/17-92,60580.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 332
+333,"C., &
+Shaw, P. A. The English
+language: A historical
+introduction (3rd ed.),
+Cambridge University
+Press, 2014","Barber, C., Beal, J",Ingliz tili,2012,97899430000333,1,1,2026/17-93,60580.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 333
+334,"C., &
+Shaw, P. A. The English
+language: A historical
+introduction (3rd ed.),
+Cambridge University
+Press, 2015","Barber, C., Beal, J",Ingliz tili,2012,97899430000334,1,1,2026/17-94,60580.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 334
+335,"C., &
+Shaw, P. A. The English
+language: A historical
+introduction (3rd ed.),
+Cambridge University
+Press, 2016","Barber, C., Beal, J",Ingliz tili,2012,97899430000335,1,1,2026/17-95,60580.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 335
+336,"2023. Database
+Principles and
+Technologies: Based on
+Huawei GaussDB","Huawei Technologies Co.,
+Ltd",Huquqshunoslik,2023,97899430000336,1,5,"2026/17-96, 2026/17-97, 2026/17-98 (+2 ta)",83264.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 336
+337,"Machine
+Learning with Python:
+Principles and Practical
+Techniques. 2025,
+Published by Cmabridge
+University Press.",Patreek Bhatia,Axborot texnologiyalari,2025,97899430000337,1,20,"2026/18-1, 2026/18-2, 2026/18-3 (+17 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 337
+338,"“Full
+Stack Web Development”",Philip Ackermann,Axborot texnologiyalari,2023,97899430000338,1,25,"2026/18-21, 2026/18-22, 2026/18-23 (+22 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 338
+339,"Hernandez.
+Database Design for Mere
+Mortals® A Hands-on
+Guide to Relational
+Database Design. 4th
+Edition.",Michael J,Huquqshunoslik,2020,97899430000339,1,9,"2026/18-46, 2026/18-47, 2026/18-48 (+6 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 339
+340,"Hernandez.
+Database Design for Mere
+Mortals® A Hands-on
+Guide to Relational
+Database Design.4th
+Edition.",Michael J,Huquqshunoslik,2020,97899430000340,1,1,2026/18-52,0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 340
+341,"Oscar Levin// Discrete Mathematics an open introduction fourth edition, CRC Press is an imprint of Taylor & Francis Group, LLC",,Matematika,2025,97899430000341,1,10,"2026/18-56, 2026/18-57, 2026/18-58 (+7 ta)",73194.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 341
+342,"Zemach (2009) Academic writing from paragraph to essay,
+Macmillan",Drothy E,Huquqshunoslik,2009,97899430000342,1,5,"2026/18-66, 2026/18-67, 2026/18-68 (+2 ta)",56340.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 342
+343,"Bruce E., Ron L.,Calculus.
+12e. Boston, USA.",,Matematika,2023,97899430000343,1,20,"2026/18-71, 2026/18-72, 2026/18-73 (+17 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 343
+344,"Sahu //
+Introduction to Probability,
+Statistics & R under
+exclusive license to
+Springer Nature
+Switzerland AG",Sujit K,Huquqshunoslik,2024,97899430000344,1,10,"2026/18-91, 2026/18-92, 2026/18-93 (+7 ta)",79572.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 344
+345,"English for
+Information Technology
+Book 1. Pearson Longman,
+UK","Maja Olejniczak, series
+editor David Bonamy P.
+(2019)",Ingliz tili,2019,97899430000345,1,5,"2026/19-1, 2026/19-2, 2026/19-3 (+2 ta)",69696.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 345
+346,"Mo‘minov va
+boshqalar. Practical
+Course of Translation,
+Volume I, II.",O,Huquqshunoslik,2011,97899430000346,1,15,"2026/19-6, 2026/19-7, 2026/19-8 (+12 ta)",57612.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 346
+347,"Richards.
+Approaches and Methods
+in Language Teaching.
+Cambridge University
+Press, 2001",Jack C,Pedagogika,2001,97899430000347,1,1,2026/19-21,56340.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 347
+348,"Richards.
+Approaches and Methods
+in Language Teaching.
+Cambridge University
+Press, 2002",Jack C,Pedagogika,2001,97899430000348,1,1,2026/19-22,56340.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 348
+349,"Richards.
+Approaches and Methods
+in Language Teaching.
+Cambridge University
+Press, 2003",Jack C,Pedagogika,2001,97899430000349,1,1,2026/19-23,56340.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 349
+350,"Richards.
+Approaches and Methods
+in Language Teaching.
+Cambridge University
+Press, 2004",Jack C,Pedagogika,2001,97899430000350,1,1,2026/19-24,56340.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 350
+351,"Richards.
+Approaches and Methods
+in Language Teaching.
+Cambridge University
+Press, 2005",Jack C,Pedagogika,2001,97899430000351,1,1,2026/19-25,56340.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 351
+352,"Modern
+Statistics with R (2025).
+Second edition. | Boca
+Raton, FL : CRC Press.",Måns Thulin,Huquqshunoslik,2025,97899430000352,1,10,"2026/19-26, 2026/19-27, 2026/19-28 (+7 ta)",134304.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 352
+353,"Grammar
+for IELTS. Cambridge
+University Press, 2007","Diana Hopkins with
+Pauline Cullen",Ingliz tili,2007,97899430000353,1,1,2026/19-36,68000.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 353
+354,"Grammar
+for IELTS. Cambridge
+University Press, 2008","Diana Hopkins with
+Pauline Cullen",Ingliz tili,2007,97899430000354,1,1,2026/19-37,68000.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 354
+355,"Grammar
+for IELTS. Cambridge
+University Press, 2009","Diana Hopkins with
+Pauline Cullen",Ingliz tili,2007,97899430000355,1,1,2026/19-38,68000.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 355
+356,"Grammar
+for IELTS. Cambridge
+University Press, 2010","Diana Hopkins with
+Pauline Cullen",Ingliz tili,2007,97899430000356,1,1,2026/19-39,68000.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 356
+357,"Grammar
+for IELTS. Cambridge
+University Press, 2011","Diana Hopkins with
+Pauline Cullen",Ingliz tili,2007,97899430000357,1,1,2026/19-40,68000.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 357
+358,"Methods
+of Teaching. Tashkent китоб номи асли  D. B. Agzamov  ENGLISH TEACHING METHODOLOGY",счёт фактурада Agzamova D.B,Pedagogika,2016,97899430000358,1,5,"2026/19-41, 2026/19-42, 2026/19-43 (+2 ta)",61640.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 358
+359,"Thompson
+(author) & Dean Ford
+(author) Basic Electricity
+and Electronics for
+Control_ Fundamentals
+and Applications (2023,
+ISA - International Society
+of Automation).",Lawrence M,Huquqshunoslik,2023,97899430000359,1,5,"2026/19-46, 2026/19-47, 2026/19-48 (+2 ta)",86020.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 359
+360,"E., McNamara, M. J., & Rabel, W. H.
+2022y. Principles of risk management and insurance (Global ed.).
+Pearson Education Limited.","Rejda, G",Jahon iqtisodiyoti,2022,97899430000360,1,5,"2026/19-51, 2026/19-52, 2026/19-53 (+2 ta)",185608.0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 360
+361,"Database System
+Concepts (7th ed.).
+McGraw-Hill.","Silberschatz, A., Korth, H.
+F., & Sudarshan, S.
+(2020)",Huquqshunoslik,2020,97899430000361,1,25,"2026/19-56, 2026/19-57, 2026/19-58 (+22 ta)",0,0,ERGASHEV AXRORJON AXADJON O‘G‘LI,Zal: 1 | Javon: A | Tokcha: 361
+362,"Mikroiqtisodiyot
+Darslik","B.T.Salimov,
+M.S.Yusupov,
+B.B.Salimov",Jahon iqtisodiyoti,2023,97899430000362,,5,"2026/20-1, 2026/20-2, 2026/20-3 (+2 ta)",183000.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 362
+363,"S. Institutsional
+iqtisodiyot","Oblomuradov N.
+N., Ochilov I",Jahon iqtisodiyoti,2025,97899430000363,,5,"2026/20-6, 2026/20-7, 2026/20-8 (+2 ta)",162500.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 363
+364,"Soliq va Soliqqa
+tortish","A.
+Taniyev, S.
+Alikulov,Z.
+Axrorov,
+Sh.Tuychiyev",Huquqshunoslik,2024,97899430000364,,5,"2026/20-11, 2026/20-12, 2026/20-13 (+2 ta)",164800.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 364
+365,"N.I.Iminovа Rаqаmli
+Iqtisodiyot vа
+Innovаtsiyа",,Jahon iqtisodiyoti,2025,97899430000365,,5,"2026/20-16, 2026/20-17, 2026/20-18 (+2 ta)",158000.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 365
+366,"B.B.
+Berkinov,
+O.Q.Xatamov Ekonometrika",,Huquqshunoslik,2024,97899430000366,,5,"2026/20-21, 2026/20-22, 2026/20-23 (+2 ta)",135900.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 366
+367,"A.B.Taniyev ,
+S.A.Alikulov,
+I.S.Shukurov,
+R.X.Kushatov,
+O.M.Pardayeva  Biznesga kirish",,Huquqshunoslik,2024,97899430000367,,10,"2026/20-26, 2026/20-27, 2026/20-28 (+7 ta)",154800.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 367
+368,"Xulq-atvor
+iqtisodiyoti
+Kasimov A.A.",,Jahon iqtisodiyoti,2023,97899430000368,,5,"2026/20-31, 2026/20-32, 2026/20-33 (+2 ta)",145800.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 368
+369,"Иктисодий
+таълимотлар
+тарихи 1- китоб",Ташматов Ш,Huquqshunoslik,2022,97899430000369,,5,"2026/20-41, 2026/20-42, 2026/20-43 (+2 ta)",145000.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 369
+370,"Iqtisodiyot
+nazariyasi 1-kitob",Shodmonov SH,Jahon iqtisodiyoti,2022,97899430000370,,5,"2026/20-46, 2026/20-47, 2026/20-48 (+2 ta)",185000.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 370
+371,"Иктисодий
+таълимотлар
+тарихи 2- китоб",Ташматов Ш,Huquqshunoslik,2023,97899430000371,,5,"2026/20-51, 2026/20-52, 2026/20-53 (+2 ta)",145000.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 371
+372,"Iqtisodiyot
+nazariyasi 2-kitob",Shodmonov SH,Jahon iqtisodiyoti,2022,97899430000372,,5,"2026/20-56, 2026/20-57, 2026/20-58 (+2 ta)",185000.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 372
+373,"Ibragimova
+Shahnoza
+Turgunovna Business English",,Jahon iqtisodiyoti,2025,97899430000373,1,5,"2026/20-61, 2026/20-62, 2026/20-63 (+2 ta)",158400.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 373
+374,"Z.Sagdillayeva, I.
+Choriyev, S.
+Hamidova, U.
+Yo‘ldasheva Iqtisodiy tahlil",,Huquqshunoslik,2023,97899430000374,,5,"2026/20-66, 2026/20-67, 2026/20-68 (+2 ta)",176500.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 374
+375,"Soliqlar va soliqqa
+tortish (4-modul).
+Yuridik shaxslarni
+soliqqa tortish
+O.A. Shodiyev.",,Huquqshunoslik,2023,97899430000375,,5,"2026/20-71, 2026/20-72, 2026/20-73 (+2 ta)",189500.0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 375
+376,Inson huquqi : darslik,,Huquqshunoslik,2023,97899430000376,,5,"2026/20-76, 2026/20-77, 2026/20-78 (+2 ta)",0,0,METODIST NASHRIYOTI MCHJ,Zal: 1 | Javon: A | Tokcha: 376
+377,M G'aniyeva Inklyuziv ta'lim gospital pedagogika.            O`quv qo`llanma,,Pedagogika,2026,97899430000377,,25,"2026/21-1, 2026/21-2, 2026/21-3 (+22 ta)",411264.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 377
+378,"R. Abdurazzoqov,    B.F. Abduraximov  Simmetrik kalitli shifrlash algoritmlarining  nochiziqli komponenlarini tasniflash  va shakllantirishda intelektual algoritmlarni qo`llash masalalar.i Monografiya",J,Axborot texnologiyalari,2026,97899430000378,,25,"2026/21-26, 2026/21-27, 2026/21-28 (+22 ta)",209664.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 378
+379,Rixsiboyev Transport - logistika tizimining iqtisodiy mexanizmini takomillashtirish. Monografiya,N.A,Huquqshunoslik,2026,97899430000379,,25,"2026/21-51, 2026/21-52, 2026/21-53 (+22 ta)",231840.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 379
+380,"NISHANOV SARVAR
+YULDIBOY O’G’LI
+YOLG’ON VA ALDOV
+PSIXOLOGIYASINI
+FENOMENOLOGIK
+XUSUSIYATLARI
+Monografiya",,Huquqshunoslik,2026,97899430000380,,25,"2026/21-76, 2026/21-77, 2026/21-78 (+22 ta)",209664.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 380
+381,"BOBOKULOV
+SHOXNAZAR
+OCHILOVICH    BARQAROR
+RIVOJLANISH
+SHAROITIDA YERLARNI
+MUHOFAZA QILISH VA
+ULARDAN
+FOYDALANISHNI
+HUQUQIY TARTIBGA
+SOLISHNING DOLZARB
+MASALALARI
+MONOGRAFIYA",,Huquqshunoslik,2026,97899430000381,,25,"2026/22-1, 2026/22-2, 2026/22-3 (+22 ta)",342720.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 381
+382,Z.О‘LMАSХО‘JАYEV   FАLSАFА DARSLIK,,Huquqshunoslik,2026,97899430000382,,25,"2026/22-26, 2026/22-27, 2026/22-28 (+22 ta)",356832.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 382
+383,O‘LMASXO‘JAYEV  N.Q. XUSANOVA FАLSАFА (2-qism) О‘QUV QО‘LLАNMА,Z.A,Huquqshunoslik,2026,97899430000383,,25,"2026/22-51, 2026/22-52, 2026/22-53 (+22 ta)",209664.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 383
+384,A.  Abdukhafizova Law in context (study guyde)    счёт фактурада  шу номда FOREIGN LANGUAGE  FOR LAWYERS II ENGLISH LANGUAGE),N,Huquqshunoslik,2026,97899430000384,1,25,"2026/22-76, 2026/22-77, 2026/22-78 (+22 ta)",403200.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 384
+385,"А.  Улмасхужаев , К. У. Саидова ФИЛОСОФИЯ учебник",З,Huquqshunoslik,2026,97899430000385,,25,"2026/23-1, 2026/23-2, 2026/23-3 (+22 ta)",435456.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 385
+386,А.  Улмасхужаев ФИЛОСОФИЯ учебное пособие,З,Huquqshunoslik,2026,97899430000386,,25,"2026/23-26, 2026/23-27, 2026/23-28 (+22 ta)",231840.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 386
+387,"MIRZAYEVA, Z. O‘LMASXO‘JAYEV, N.N. OLIMOV AXBOROTKOMMUNIKATSIYA TEXNOLOGIYALARI O‘QUV QO‘LLAMNA",M.B,Huquqshunoslik,2026,97899430000387,,25,"2026/23-51, 2026/23-52, 2026/23-53 (+22 ta)",231840.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 387
+388,"MURODOV ADHAM
+ILHOM OʻGʻLI          JADIDLAR
+ILMIY MEROSI ASOSIDA
+OLIY TA’LIM
+TASHKILOTLARI
+TALABALARINI KASBIY
+KO‘NIKMALARINI
+RIVOJLANTIRISHNING
+TARIXIY AHAMIYATI
+(Monografiya)",,Tarix,2026,97899430000388,,25,"2026/23-76, 2026/23-77, 2026/23-78 (+22 ta)",231840.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 388
+389,"ALIMOVA SOFIYA
+ROZUMBAYEVNA BIZNES
+JARAYONLARDA
+INNOVATSION
+LOYIHALARNI
+MOLIYALASHTIRISH
+MEXANIZMLARINI
+TAKOMILLASHTIRISH
+MONOGRAFIYA",,Huquqshunoslik,2026,97899430000389,,24,"2026/24-1, 2026/24-2, 2026/24-3 (+21 ta)",231840.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 389
+390,,,Huquqshunoslik,2026,97899430000390,,1,2026/24-23,231840.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 390
+391,"ENGLISH : READING
+COMPREHENSION
+BUSINESS AND
+INNOVATIVE EDUCATION
+FACULTY FOREIGN
+LANGUAGES
+DEPARTMENT счёт фактурада шу номда китоб асли бу номда D.  Sh. Nuriddinova ENGLISH : READING
+COMPREHENSION  study guide",,Jahon iqtisodiyoti,2026,97899430000391,1,25,"2026/24-26, 2026/24-27, 2026/24-28 (+22 ta)",302400.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 391
+392,"ALLABERGANOV
+SIROJALI SAHATOVICH
+TIJORAT BANKLARI
+RESURS BAZASINING
+BARQARORLIGINI
+TA’MINLASH YO‘LLARI o`quv qo`llanma",,Huquqshunoslik,2026,97899430000392,,25,"2026/24-51, 2026/24-52, 2026/24-53 (+22 ta)",231840.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 392
+393,S.  Biznes kommunikatsiya. O`quv qo`llanma,Allaberganov S,Huquqshunoslik,2026,97899430000393,,25,"2026/24-76, 2026/24-77, 2026/24-78 (+22 ta)",420000.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 393
+394,"Б. Юлдашев,  Д. П. Хашимова  Олий таълим тизимида интерфаол таълим усулларидан самарали фойдаланиш  ўқув методик қўлланма",И,Huquqshunoslik,2026,97899430000394,,22,"2026/24-101, 2026/24-102, 2026/24-103 (+19 ta)",621000.0,0,Ilm - fan va innovatsiya,Zal: 1 | Javon: A | Tokcha: 394
+395,Charles van Marrewijk and Steven Brakman THE ECONOMICS OF DEVELOPING AND EMERGING MARKETS,,Jahon iqtisodiyoti,2023,97899430000395,1,1,2026/25-1,805000.0,978-1-107-61858-9,Edu-press,Zal: 1 | Javon: A | Tokcha: 395
+396,Kenneth Winston Quantitave Risk and Potfolio Management Theory and practice,,Jahon iqtisodiyoti,2023,97899430000396,1,1,2026/25-2,965000.0,978-1-00-92904-5,Edu-press,Zal: 1 | Javon: A | Tokcha: 396
+397,"Bovee,  Jon V. Thill Business in Action Tenth edition",Сourtland L,Jahon iqtisodiyoti,2024,97899430000397,1,1,2026/25-3,1547000.0,978-1-292--72165-1,Edu-press,Zal: 1 | Javon: A | Tokcha: 397
+398,Paul Deitel  Harvey Deitel     C ++ How to program An objeects - Natural Approach  Eleventh edition,,Huquqshunoslik,2025,97899430000398,1,1,2026/25-4,1460000.0,978-1-292--45998-1,Edu-press,Zal: 1 | Javon: A | Tokcha: 398
+399,Oliver Linton Financial Econometrcs Models and methods,,Huquqshunoslik,2019,97899430000399,1,1,2026/25-5,840000.0,978-1-316--63033-1,Edu-press,Zal: 1 | Javon: A | Tokcha: 399
+400,Christopher Decker Second Edition  MODERN ECONOMIC REGULATION An introduction to theory and practice,,Huquqshunoslik,2023,97899430000400,1,1,2026/25-6,840000.0,978-1-00-908773-5,Edu-press,Zal: 1 | Javon: A | Tokcha: 400
+401,Yuval Noah Harari MONEY Vintage minis,,Huquqshunoslik,2014,97899430000401,1,1,2026/25-7,105000.0,978-1-78487-402-5,Edu-press,Zal: 1 | Javon: A | Tokcha: 401
+402,Jamie Bartlett How to talk to AI (and how not to)  The instant Sunday Times bestseller  Jamie Bartlett is an expert guide Independent,,Huquqshunoslik,2019,97899430000402,1,1,2026/25-8,205000.0,978-0-7535-6198-0,Edu-press,Zal: 1 | Javon: A | Tokcha: 402
+403,"Thomas Erikson  How to Effectively Recognize, Avoid and Defend Yourself Against Toxic  People (and  Not Lose your mind)",,Huquqshunoslik,2019,97899430000403,1,1,2026/25-9,205000.0,978-1-250-862617,Edu-press,Zal: 1 | Javon: A | Tokcha: 403
+404,Bill Burnett & Dave Evans Desing Your new Work Life,,Huquqshunoslik,2021,97899430000404,1,1,2026/25-10,205000.0,978-1-529-19729-7,Edu-press,Zal: 1 | Javon: A | Tokcha: 404
+405,Backhouse Brilliant in its insight and originality Times Higher Education The Penguin history of Economics New and Revised,Roger E,Jahon iqtisodiyoti,2023,97899430000405,1,1,2026/25-11,260000.0,978-1-802-06301-1,Edu-press,Zal: 1 | Javon: A | Tokcha: 405
+406,Nial Ferguson The Ascent of Money A Financial History of the World,,Tarix,2019,97899430000406,1,1,2026/25-12,260000.0,978-0-141-99026-2,Edu-press,Zal: 1 | Javon: A | Tokcha: 406
+407,Julie Zhuo The Making of a manager what to do when everyone looks to you,,Huquqshunoslik,2019,97899430000407,1,1,2026/25-13,200000.0,978-0-75355-289-6,Edu-press,Zal: 1 | Javon: A | Tokcha: 407
+408,Thomas Erikson Surrounded by Psychopaths How to Protect Yourself from being Manilated and Exploited in Business (and in Life),,Jahon iqtisodiyoti,2017,97899430000408,1,1,2026/25-14,220000.0,978-1-250-78603-6,Edu-press,Zal: 1 | Javon: A | Tokcha: 408
+409,Carmine Gallo Talk Like TED The 9 public- speaking secrets of the world's  top minds.,,Huquqshunoslik,2015,97899430000409,1,1,2026/25-15,220000.0,978-1-250-06153-9,Edu-press,Zal: 1 | Javon: A | Tokcha: 409
+410,Jean Tirole Economics for the common good,,Jahon iqtisodiyoti,2019,97899430000410,1,1,2026/25-16,350000.0,978-0-691-19225-3,Edu-press,Zal: 1 | Javon: A | Tokcha: 410
+411,"Thomas Erikson Surrounded by  Liars How to Stop Half - Truths, Deception , and Gaslighting from Ruining Your Life",,Huquqshunoslik,2017,97899430000411,1,1,2026/25-17,240000.0,978-1-250-33918-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 411
+412,"Case, Ray C. Fair, Sharon M. Oster Principles of Economics Fourteenth edition",Karl E,Jahon iqtisodiyoti,2026,97899430000412,1,1,2026/25-18,1216000.0,978-1-292-48847-6,Edu-press,Zal: 1 | Javon: A | Tokcha: 412
+413,"Gregory Claeys,Marie le Mouel, Simone Tagliapietra, Guntram B. Wolf Georg Zachmann The Macroeconomics of Decarbonisation Implication and Policies",,Jahon iqtisodiyoti,2024,97899430000413,1,1,2026/25-19,464000.0,978-1-009-43839-1,Edu-press,Zal: 1 | Javon: A | Tokcha: 413
+414,Ian Mcleod Key Concepts in Law 2 nd edition,,Huquqshunoslik,2010,97899430000414,1,1,2026/25-20,680000.0,978-1-4039-3210-5,Edu-press,Zal: 1 | Javon: A | Tokcha: 414
+415,Clennon Doyle Abby Wambach Amanda Doyle We can Do Hard Things answers to life's 20 qvestions,,Huquqshunoslik,2025,97899430000415,1,1,2026/25-21,300000.0,978-1-78504-576-9,Edu-press,Zal: 1 | Javon: A | Tokcha: 415
+416,Scarborough Willam Henry Scott III Professor of Entepreneurship Presbyterian Collge Essentials of Entrepreneurship and  Small Business Management Tenth Edition,Norman M,Jahon iqtisodiyoti,2026,97899430000416,1,1,2026/25-22,1725000.0,978-1-292-48267-5,Edu-press,Zal: 1 | Javon: A | Tokcha: 416
+417,"Zimbardo Robert  L Johnson, Vivivan McCann Hamiton PSYCHOLOGY: Core Consepts Seventh edition",Philip G,Huquqshunoslik,2026,97899430000417,1,1,2026/25-23,1790000.0,978-1-292-02124-9,Edu-press,Zal: 1 | Javon: A | Tokcha: 417
+418,Ray Fells & Noa Sheer Efective negotiation from Research to Resuits 4 th edition,,Huquqshunoslik,2020,97899430000418,1,1,2026/25-24,1110000.0,978-1-108-70129-7,Edu-press,Zal: 1 | Javon: A | Tokcha: 418
+419,Rudd  A practical  Guide to  Macroeconomics,Jeremy B,Jahon iqtisodiyoti,2024,97899430000419,1,1,2026/25-25,535000.0,978-1-108-70129-7,Edu-press,Zal: 1 | Javon: A | Tokcha: 419
+420,Jean Tiroli  Nobel Laureate in Economics  The Theory of Corporate finance,,Jahon iqtisodiyoti,2006,97899430000420,1,1,2026/25-26,1750000.0,978-0-691-12556-5,Edu-press,Zal: 1 | Javon: A | Tokcha: 420
+421,"Green Simpson colllege Warren J Keegan Late, Pace University Global Marketing Tenth edition",Mark C,Huquqshunoslik,2014,97899430000421,1,1,2026/25-27,1760000.0,978-1-292-30402-2,Edu-press,Zal: 1 | Javon: A | Tokcha: 421
+422,Arnold Tom L. Beauchamp Norman E. Bowie Ethikal Theory and Business,Denis G,Jahon iqtisodiyoti,2013,97899430000422,1,1,2026/25-28,930000.0,978-1-108-42297-0,Edu-press,Zal: 1 | Javon: A | Tokcha: 422
+423,"Philip Kotler, Gary Armstrong Sridhar Balasubramanian Principles of Marketing Nineteenth edition",,Huquqshunoslik,2024,97899430000423,1,1,2026/25-29,1700000.0,978-1-292-44936-4,Edu-press,Zal: 1 | Javon: A | Tokcha: 423
+424,Pauline Weetman & Darren Jubb Ninth Edition Financial and management Accounting an introduction,,Jahon iqtisodiyoti,2019,97899430000424,1,1,2026/25-30,1700000.0,978-1-292-45704-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 424
+425,"Michael Maschler, Eilon Solan, Shmuel Zamir  Second Edition   Game Theory",,Huquqshunoslik,2020,97899430000425,1,1,2026/25-31,930000.0,978-1-107-00548-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 425
+426,"Management and Cost Accounting  student Manual
+​Twelfth Edition (12th Edition)  
+ Colin Drury, Mike Tayles",,Jahon iqtisodiyoti,2025,97899430000426,1,1,2026/25-32,860000.0,978-1-473-79124-4,Edu-press,Zal: 1 | Javon: A | Tokcha: 426
+427,"Management and Cost Accounting  Twelfth Edition (12th Edition)  
+​ Colin Drury, Mike Tayles  
+​ 
+​",,Jahon iqtisodiyoti,2024,97899430000427,1,1,2026/25-33,930000.0, 978-1-473-79125-1,Edu-press,Zal: 1 | Javon: A | Tokcha: 427
+428,"The Political Economy of Education  
+ Martin Carnoy  
+
+​",,Pedagogika,2024,97899430000428,1,1,2026/25-34,895000.0, 978-1-009-36447-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 428
+429,"Corporate Sustainability: Managing Responsible Business in a Globalised World  
+​ Second Edition  
+​ Andreas Rasche, Mette Morsing, Jeremy Moon, Arno Kourula",,Jahon iqtisodiyoti,2023,97899430000429,1,1,2026/25-35,805000.0, 978-1-009-11492-9,Edu-press,Zal: 1 | Javon: A | Tokcha: 429
+430,"Industrial Organization: Markets and Strategies  
+​ Second Edition  
+ Paul Belleflamme, Martin Peitz",,Huquqshunoslik,2015,97899430000430,1,1,2026/25-36,840000.0, 978-1-107-06997-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 430
+431,"Borowiecki, Charles M. Gray, James Heilbrun  
+​","The Economics of Art and Culture  
+Third Edition   Karol J",Jahon iqtisodiyoti,2024,97899430000431,1,1,2026/25-37,715000.0, 978-0-521-87030-6,Edu-press,Zal: 1 | Javon: A | Tokcha: 431
+432,"​ Managerial Economics: Problem-Solving in a Digital World  
+​ Second Edition  
+​ Nick Wilkinson  
+​
+​",,Jahon iqtisodiyoti,2022,97899430000432,1,1,2026/25-38,895000.0,978-1-108-98450-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 432
+433,"Modeling Monetary Economies Fifth Edition Bruce Champ, Scott Freeman, Joseph H. Haslag",,Huquqshunoslik,2022,97899430000433,1,1,2026/25-39,852000.0,978-1-009-09650-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 433
+434,Integrated Digital Marketing in Practice Andrew Corcoran,,Huquqshunoslik,2023,97899430000434,1,1,2026/25-40,715000.0,978-1-00-920437-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 434
+435,Artificial Intelligence: A Guide to Intelligent Systems  Fourth Edition Michael Negnevitsky,,Huquqshunoslik,2025,97899430000435,1,1,2026/25-41,1750000.0,978-1-292-73085-1,Edu-press,Zal: 1 | Javon: A | Tokcha: 435
+436,When Everyone Knows That Everyone Knows… Steven Pinker,,Huquqshunoslik,2025,97899430000436,1,1,2026/25-42,330000.0,978-0-241-61883-7,Edu-press,Zal: 1 | Javon: A | Tokcha: 436
+437,"​Writing Research Papers: A Complete Guide   Sixteenth Edition  James D. Lester, James D. Lester, Jr",,Huquqshunoslik,2026,97899430000437,1,1,2026/25-43,1393000.0,978-1-292-74264-9,Edu-press,Zal: 1 | Javon: A | Tokcha: 437
+438,The Diary of a CEO: The 33 Laws of Business & Life  Steven Bartlett,,Huquqshunoslik,2025,97899430000438,1,1,2026/25-44,190000.0,978-1-529-14652-3,Edu-press,Zal: 1 | Javon: A | Tokcha: 438
+439,"Designing Your Life: Build the Perfect Career, Step by Step Bill Burnett & Dave Evans",,Huquqshunoslik,2016,97899430000439,1,1,2026/25-45,220000.0,978-1-107-00548-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 439
+440,Our Final Invention: Artificial Intelligence and the End of the Human Era   James Barrat,,Huquqshunoslik,2023,97899430000440,1,1,2026/25-46,190000.0,978-1-52943-462-0,Edu-press,Zal: 1 | Javon: A | Tokcha: 440
+441,"Research Methods in Business Studies  Fifth Edition  
+ Pervez Ghauri, Kjell Grønhaug, Roger Strange",,Jahon iqtisodiyoti,2020,97899430000441,1,1,2026/25-47,750000.0,978-1-108-70824-1,Edu-press,Zal: 1 | Javon: A | Tokcha: 441
+442,The Economics of Platforms: Concepts and Strategy   Paul Belleflamme and Martin Peitz,,Jahon iqtisodiyoti,2023,97899430000442,1,1,2026/25-48,482000.0,978-1-108-71074-9,Edu-press,Zal: 1 | Javon: A | Tokcha: 442
+443,Essential  Managers Management Handbook  New Edition,,Jahon iqtisodiyoti,2022,97899430000443,1,1,2026/25-49,930000.0,978-0-2415-1579-2,Edu-press,Zal: 1 | Javon: A | Tokcha: 443
+444,"Critical Thinking Skills: Effective Analysis, Argument and Reflection   4th Edition  
+​ Stella Cottrell  
+​ Study Skills",,Huquqshunoslik,2023,97899430000444,1,1,2026/25-50,930000.0,978-1-3503-2260-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 444
+445,"Financial Markets and Institutions: A European Perspective Fourth Edition   Jakob de Haan, Dirk Schoenmaker, Peter Wierts",,Huquqshunoslik,2020,97899430000445,1,1,2026/25-51,820000.0,978-1-108-71392-4,Edu-press,Zal: 1 | Javon: A | Tokcha: 445
+446,"Entrepreneurial Finance: The Art and Science of Growing Ventures  
+ Luisa Alemany and Job J. Andreoli",,Jahon iqtisodiyoti,2020,97899430000446,1,1,2026/25-52,770000.0,978-1-108-43185-9,Edu-press,Zal: 1 | Javon: A | Tokcha: 446
+447,"Sargent and John Stachurski  
+ Structural Analysis in the Social Sciences 53","Economic Networks: Theory and Computation  
+ Thomas J",Huquqshunoslik,2024,97899430000447,1,1,2026/25-53,553000.0,978-1-00-945636-4,Edu-press,Zal: 1 | Javon: A | Tokcha: 447
+448,"Gregory Mankiw and Mark P. Taylor  
+​ Sixth Edition","Microeconomics  
+​ N",Jahon iqtisodiyoti,2023,97899430000448,1,1,2026/25-54,1070000.0,978-1-4737-8700-1,Edu-press,Zal: 1 | Javon: A | Tokcha: 448
+449,"Microeconomics for Managers: Principles and Applications  
+​ Richard B. McKenzie, D. Eric Schansberg, Dwight R. Lee  
+ Fourth Edition",,Jahon iqtisodiyoti,2024,97899430000449,1,1,2026/25-55,1785000.0,978-1-009-50719-6,Edu-press,Zal: 1 | Javon: A | Tokcha: 449
+450,"Key Concepts in Politics and International Relations  Sekond edition
+​ Andrew Heywood  
+​",,Huquqshunoslik,2021,97899430000450,1,1,2026/25-56,552000.0,978-1-137-48961-6,Edu-press,Zal: 1 | Javon: A | Tokcha: 450
+451,"Thinking, Fast and Slow  
+ Daniel Kahneman",,Huquqshunoslik,2013,97899430000451,1,1,2026/25-57,265000.0,978-0-374-53355-7,Edu-press,Zal: 1 | Javon: A | Tokcha: 451
+452,"Studying Law  
+​ Simon Askey & Ian McLeod  
+​ Fourth Edition (Macmillan Study Skills)",,Huquqshunoslik,2019,97899430000452,1,1,2026/25-58,580000.0,978-1-137-41268-3,Edu-press,Zal: 1 | Javon: A | Tokcha: 452
+453,"Transnational Management: Text and Cases in Cross-Border Management  
+​Christopher A. Bartlett & Paul W. Beamish  
+​ Eighth Edition",,Jahon iqtisodiyoti,2018,97899430000453,1,1,2026/25-59,893000.0,978-1-108-43669-4,Edu-press,Zal: 1 | Javon: A | Tokcha: 453
+454,"​The Cambridge Handbook of Consumer Psychology  
+​ Cait Lamberton, Derek D. Rucker and Stephen A. Spiller  
+​ Second Edition",,Huquqshunoslik,2023,97899430000454,1,1,2026/25-60,950000.0,978-1-00-924396-4,Edu-press,Zal: 1 | Javon: A | Tokcha: 454
+455,"Routledge Handbook of Contemporary Central Asia  
+ Rico Isaacs and Erica Marat  
+​Routledge Handbooks",,Huquqshunoslik,2021,97899430000455,1,1,2026/25-61,760000.0,978-1-032-05009-6,Edu-press,Zal: 1 | Javon: A | Tokcha: 455
+456,"Robbins, Timothy A. Judge  
+​ Sixteenth Edition Global Edition","​Essentials of Organizational Behavior  
+​ Stephen P",Huquqshunoslik,2026,97899430000456,1,1,2026/25-62,1420000.0,978-1-292-48762-5,Edu-press,Zal: 1 | Javon: A | Tokcha: 456
+457,"Java™ How to Program: Late Objects  
+ Paul Deitel, Harvey Deitel  
+​Eleventh Edition Global Edition",,Axborot texnologiyalari,2020,97899430000457,1,1,2026/25-63,1690000.0,978-1-292-27373-9,Edu-press,Zal: 1 | Javon: A | Tokcha: 457
+458,"Economics of Healthcare  A Brief Introduction  
+​Andrew Friedson",,Jahon iqtisodiyoti,2024,97899430000458,1,1,2026/25-64,625000.0,978-1-00-925843-2,Edu-press,Zal: 1 | Javon: A | Tokcha: 458
+459,"International Business Strategy Rethinking the Foundations of Global Corporate Success  
+​ Alain Verbeke and I. H. Ian Lee  
+​ Third Edition",,Jahon iqtisodiyoti,2023,97899430000459,1,1,2026/25-65,805000.0,978-1-108-73837-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 459
+460,"Marketing  An IntroductionGary Armstrong, Philip Kotler, Sridhar Balasubramanian16th Edition (Global Edition)",,Huquqshunoslik,2026,97899430000460,1,1,2026/25-66,1620000.0,978-1-292-72365-2,Edu-press,Zal: 1 | Javon: A | Tokcha: 460
+461,"Supply Chain Management: Strategy, Planning, and Operation Sunil Chopra  7th Edition (Global Edition",,Jahon iqtisodiyoti,2019,97899430000461,1,1,2026/25-67,1210000.0,)978-1-292-25789-1,Edu-press,Zal: 1 | Javon: A | Tokcha: 461
+462,"Czinkota, Ilkka A. Ronkainen, Suraksha Gupta 9th Edition",International Business  Michael R,Jahon iqtisodiyoti,2021,97899430000462,1,1,2026/25-68,893000.0,978-1108457002,Edu-press,Zal: 1 | Javon: A | Tokcha: 462
+463,"Data Analysis for Business, Economics, and Policy  Gábor Békés, Gábor Kézd",,Jahon iqtisodiyoti,2021,97899430000463,1,1,2026/25-69,895000.0,i978-1-108-71620-8,Edu-press,Zal: 1 | Javon: A | Tokcha: 463
+464,"Natural Resource Economics: Analysis, Theory, and Applications Jon M. Conrad, Daniel Rondeau",,Jahon iqtisodiyoti,2020,97899430000464,1,1,2026/25-70,770000.0,978-1108488037,Edu-press,Zal: 1 | Javon: A | Tokcha: 464
+465,Ўзбекистон Республикасининг СУДЛАР тўғрисидаги қонуни,,Huquqshunoslik,2026,97899430000465,,50,"2026/26-1, 2026/26-2, 2026/26-3 (+47 ta)",30000.0,978-0910-5006-4-0,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 465
+466,O`zbekiston Respublikasining Jinoyat kodeksi ( 2026 yil 20 sentyabrgaqcha  bo`lgan o`zgartirish va qo`shimchalar bilan),,Huquqshunoslik,2026,97899430000466,,60,"2026/26-51, 2026/26-52, 2026/26-53 (+57 ta)",70000.0,978-9910-8291-5-4,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 466
+467,Конститутция Республики Узбекистан,,Huquqshunoslik,2025,97899430000467,,25,"2026/27-1, 2026/27-2, 2026/27-3 (+22 ta)",25000.0,978-9910-8601-4-0,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 467
+468,Уголовно процессуальный кодекс Республики Узбекистан,,Huquqshunoslik,2026,97899430000468,,40,"2026/27-26, 2026/27-27, 2026/27-28 (+37 ta)",90000.0,978-9910-8601-4-0,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 468
+469,O`zbekiston Respublkasining Jinoyat -protsessual kodeksi,,Huquqshunoslik,2026,97899430000469,,60,"2026/27-66, 2026/27-67, 2026/27-68 (+57 ta)",90000.0,978-9910-8601-4-0,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 469
+470,Nurmuhammedova G.B. Jinoyat Huquqi (Umumiy va maxsus qism Darslik  № 1,RustamboyevM.N,Huquqshunoslik,2025,97899430000470,,5,"2026/28-1, 2026/28-3, 2026/28-5 (+2 ta)",125000.0,978-9910-5327-4-0,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 470
+471,Nurmuhammedova G.B. Jinoyat Huquqi (Umumiy va maxsus qism Darslik  № 2,RustamboyevM.N,Huquqshunoslik,2025,97899430000471,,5,"2026/28-2, 2026/28-4, 2026/28-6 (+2 ta)",125000.0,978-9910-5327-4-0,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 471
+472,Х. Ўзбекистон Республикасининг жиноят кодексига шарҳлар Умумий қисм № 1,Рустамбаев М,Huquqshunoslik,2025,97899430000472,,3,"2026/28-11, 2026/28-14, 2026/28-17",150000.0,978-9910-8213-9-4,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 472
+473,Х. Ўзбекистон Республикасининг жиноят кодексига шарҳлар Умумий қисм № 2,Рустамбаев М,Huquqshunoslik,2025,97899430000473,,3,"2026/28-12, 2026/28-15, 2026/28-18",150000.0,978-9910-8213-9-4,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 473
+474,Х. Ўзбекистон Республикасининг жиноят кодексига шарҳлар Умумий қисм № 3,Рустамбаев М,Huquqshunoslik,2025,97899430000474,,3,"2026/28-13, 2026/28-16, 2025+F28:T28",150000.0,978-9910-8213-9-4,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 474
+475,Новая редакция конститутции Республики Узбекистан Учебное пособие,,Huquqshunoslik,2025,97899430000475,,5,"2026/28-20, 2026/28-21, 2026/28-22 (+2 ta)",70000.0,978-9910-8213-9-4,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 475
+476,Ўзбекистон Республикасининг  Фуқаролик кодекси,,Huquqshunoslik,2025,97899430000476,,60,"2026/28-25, 2026/28-26, 2026/28-27 (+57 ta)",95000.0,978-9910-5005-8-9,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 476
+477,Гражданский кодекс Республики  Узбекистан,,Huquqshunoslik,2026,97899430000477,,40,"2026/28-85, 2026/28-86, 2026/28-87 (+37 ta)",95000.0,978-9910-8290-8-6,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 477
+478,"Oqyulov, N. Imomov , j. Yuldashev  FUQAROLIK HUQUQI  Umumiy qoidalar  Darslik",O,Huquqshunoslik,2026,97899430000478,,50,"2026/29-1, 2026/29-2, 2026/29-3 (+47 ta)",85000.0,978-9910-5327-5-7,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 478
+479,Уголовно-процессуальное право (уголовный процесс),,Huquqshunoslik,2025,97899430000479,,50,"2026/29-51, 2026/29-52, 2026/29-53 (+47 ta)",182500.0,978-9910-666-91-9,Yuridik adabiyotlar publish,Zal: 1 | Javon: A | Tokcha: 479
+480,Мусаев Гражданское право (Общая часть)  Учебное пособие,Э.Т,Huquqshunoslik,2024,97899430000480,,40,"2026/30-1, 2026/30-2, 2026/30-3 (+37 ta)",11970.0,978-9910-788-36-9,TDYU,Zal: 1 | Javon: A | Tokcha: 480
+481,П. Холм рзаев Отвественность контролирующих лиц по обязательствам хозяйственных обществ Учебное пособие,У,Huquqshunoslik,2024,97899430000481,,86,"2026/30-41, 2026/30-42, 2026/30-43 (+83 ta)",131898.0,978-9910-788-44-4,TDYU,Zal: 1 | Javon: A | Tokcha: 481
+482,М. Бурханов Договорное право  Учебник,Л,Huquqshunoslik,2025,97899430000482,,50,"2026/30-77, 2026/30-78, 2026/30-79 (+47 ta)",64624.0,978-9910-666-18-6,TDYU,Zal: 1 | Javon: A | Tokcha: 482
+483,Авторский коллектив Право собственности Учебник,,Huquqshunoslik,2025,97899430000483,,32,"2026/31-1, 2026/31-2, 2026/31-3 (+29 ta)",75040.0,978-9910-666-89-6,TDYU,Zal: 1 | Javon: A | Tokcha: 483
+484,Х. Хурсанов Юридическая служба  учебник,Р,Huquqshunoslik,2025,97899430000484,,29,"2026/31-33, 2026/31-34, 2026/31-35 (+26 ta)",43120.0,978-9910-554-78-0,TDYU,Zal: 1 | Javon: A | Tokcha: 484
+485,"Хабибуллаев, А.А. Хакбердиев, А. Б. Хайрулина Альтернативные способы разрешения споров Учебник",Д.Ю,Huquqshunoslik,2026,97899430000485,,23,"2026/31-62, 2026/31-63, 2026/31-64 (+20 ta)",104832.0,978-9910-239-27-4,TDYU,Zal: 1 | Javon: A | Tokcha: 485
+486,Р. Топилдиев Доверительное управление имуществом учебное пособие,Б,Huquqshunoslik,2026,97899430000486,,9,"2026/31-85, 2026/31-86, 2026/31-87 (+6 ta)",39760.0,978-9910-239-29-8,TDYU,Zal: 1 | Javon: A | Tokcha: 486
+487,I. Babajanova Oila huquqi O`quv qo`llanma,D,Huquqshunoslik,2024,97899430000487,,50,"2026/32-1, 2026/32-2, 2026/32-3 (+47 ta)",75040.0,978-9910-788-38-3,TDYU,Zal: 1 | Javon: A | Tokcha: 487
+488,"Ниязова, Д. Хашимова Психология и педагогика Учебник",Н,Huquqshunoslik,2024,97899430000488,,50,"2026/32-51, 2026/32-52, 2026/32-53 (+47 ta)",63728.0,978-9910-788-31-4,TDYU,Zal: 1 | Javon: A | Tokcha: 488
+489,Исламское право  учебник,,Huquqshunoslik,2025,97899430000489,,50,"2026/33-1, 2026/33-2, 2026/33-3 (+47 ta)",63616.0,978-9910-666-37-7,TDYU,Zal: 1 | Javon: A | Tokcha: 489
+490,Конституционное право  учебник,,Huquqshunoslik,2026,97899430000490,,50,"2026/33-51, 2026/33-52, 2026/33-53 (+47 ta)",130480.0,978-9910-239-35-9,TDYU,Zal: 1 | Javon: A | Tokcha: 490
+491,A. Saydullayev Davlat va huquq nazariyasi  darslik,Sh,Huquqshunoslik,2024,97899430000491,,50,"2026/34-1, 2026/34-2, 2026/34-3 (+47 ta)",59920.0,978-9910-666-20-9,TDYU,Zal: 1 | Javon: A | Tokcha: 491
+492,Konstitutsiyaviy huquq darslik,,Huquqshunoslik,2024,97899430000492,,50,"2026/34-51, 2026/34-52, 2026/34-53 (+47 ta)",126896.0,978-9910-666-25-4,TDYU,Zal: 1 | Javon: A | Tokcha: 492
+493,"Berdiyarov, D.Y. Xabibullayev Iqtisodiy protsessual huquq O`quv qo`llanma",R.T,Huquqshunoslik,2024,97899430000493,,50,"2026/35-1, 2026/35-2, 2026/35-3 (+47 ta)",80528.0,978-9910-788-63-5,TDYU,Zal: 1 | Javon: A | Tokcha: 493
+494,Ўзбекистон Республикаси Фуқаролик кодексигашарҳлар 1- жилд,,Huquqshunoslik,2025,97899430000494,,5,"2026/36-1, 2026/36-4, 2026/36-7 (+2 ta)",160000.0,978-9910-8290-4-7,Yuridik adabiyotlar publish MCHJ,Zal: 1 | Javon: A | Tokcha: 494
+495,Ўзбекистон Республикаси Фуқаролик кодексигашарҳлар 2- жилд,,Huquqshunoslik,2026,97899430000495,,5,"2026/36-2, 2026/36-5, 2026/36-8 (+2 ta)",160000.0,978-9910-8290-4-7,Yuridik adabiyotlar publish MCHJ,Zal: 1 | Javon: A | Tokcha: 495
+496,Ўзбекистон Республикаси Фуқаролик кодексигашарҳлар 3- жилд,,Huquqshunoslik,2026,97899430000496,,5,"2026/36-3, 2026/36-6, 2026/36-9 (+2 ta)",160000.0,978-9910-8290-4-7,Yuridik adabiyotlar publish MCHJ,Zal: 1 | Javon: A | Tokcha: 496
+497,Huquqiy ko`nikmalar metodologiya darslik,,Huquqshunoslik,2023,97899430000497,,100,"2026/36-16, 2026/36-17, 2026/36-18 (+97 ta)",70000.0,978-9943-9190-9-9,Yuridik adabiyotlar publish MCHJ,Zal: 1 | Javon: A | Tokcha: 497
+498,R. Jinoyat huquqi (Umumiy qism) O`quv qo`llanma,Ochilov X,Huquqshunoslik,2025,97899430000498,,100,"2026/37-1, 2026/37-2, 2026/37-3 (+97 ta)",60000.0,978-9910-8213-7-0,Yuridik adabiyotlar publish MCHJ,Zal: 1 | Javon: A | Tokcha: 498
+499,Ўзбекистон Республикаси Фуқаролик процессуал  кодекси,,Huquqshunoslik,2026,97899430000499,,100,"2026/38-1, 2026/38-2, 2026/38-3 (+97 ta)",85000.0,978-9910-8291-8-5,Yuridik adabiyotlar publish MCHJ,Zal: 1 | Javon: A | Tokcha: 499
+500,Ўзбекистон Республикасининг Жиноят кодекси (2026 йил 25 сентябргача бўлган ўзгартиш ва қўшимчалар билан),,Huquqshunoslik,2026,97899430000500,,40,"2026/39-1, 2026/39-2, 2026/39-3 (+37 ta)",90000.0,978-9910-5005-9-6,Yuridik adabiyotlar publish MCHJ,Zal: 1 | Javon: A | Tokcha: 500
+501,Nurmuhammedova C. B.  Jinoyat huquqi (umumiy va maxsus qism) darslik 1 -qism,Rustambayev M.H,Huquqshunoslik,2026,97899430000501,,50,"2026/39-41, 2026/39-43, 2026/39-45 (+47 ta)",125000.0,978-9910-5327-4-0,Yuridik adabiyotlar publish MCHJ,Zal: 1 | Javon: A | Tokcha: 501
+502,Nurmuhammedova C. B.  Jinoyat huquqi (umumiy va maxsus qism) darslik 2 -qism,Rustambayev M.H,Huquqshunoslik,2026,97899430000502,,50,"2026/39-42, 2026/39-44, 2026/39-46 (+47 ta)",125000.0,978-9910-5327-4-0,Yuridik adabiyotlar publish MCHJ,Zal: 1 | Javon: A | Tokcha: 502
+503,Ўзбекистон Республикасининг Оила кодекси (2026 йил 15 октябргача бўлган ўзгартиш ва қўшимчалар билан),,Huquqshunoslik,2026,97899430000503,,100,"2026/40-1, 2026/40-2, 2026/40-3 (+97 ta)",0,978-9910-8290-6-2,Yuridik adabiyotlar publish MCHJ,Zal: 1 | Javon: A | Tokcha: 503
+504,Ashyoviy huquqlar tizimi O`quv qo`llanma B. U. Koryog`diyev,,Huquqshunoslik,2024,97899430000504,,50,"2026/41-1, 2026/41-2, 2026/41-3 (+47 ta)",27200.0,978-9910-666-24-7,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 504
+505,Qosimov Sud hokimiyatining konstitutsiyaviy asoslari  O`quv qo`llanma,B,Huquqshunoslik,2023,97899430000505,,50,"2026/41-51, 2026/41-52, 2026/41-53 (+47 ta)",25700.0,978-9910-741-45-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 505
+506,va boshq. Sud va huquqni muhofaza qiluvchi organlar : darslik,Djurayev I.B,Huquqshunoslik,2025,97899430000506,,50,"2026/41-101, 2026/41-102, 2026/41-103 (+47 ta)",93800.0,978-9910-666-49-0,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 506
+507,T.  Xazratqulov Xalqaro xususiy huquqda kollizion normalari O`quv qo`llanma,O,Huquqshunoslik,2024,97899430000507,,50,"2026/42-1, 2026/42-2, 2026/42-3 (+47 ta)",28600.0,978-9910-788-27-8,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 507
+508,Abdullayev  Ayrim  turdagi tergov harakatlarning  krinalistik taktikasi va texnologiyasi O`quv qo`llanma,R.K,Huquqshunoslik,2024,97899430000508,,50,"2026/42-51, 2026/42-52, 2026/42-53 (+47 ta)",31500.0,978-9910-788-62-8,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 508
+509,Гулямов С. Киберправо : учебник,,Huquqshunoslik,2024,97899430000509,,50,"2026/42-101, 2026/42-102, 2026/42-103 (+47 ta)",166500.0,978-9910-666-19-3,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 509
+510,"Niyozova, K. Hakimov, Sh. Xaydarov, D. Israilov Ma'muriy  javobgarlik (Umumiy qism) Darslik",S,Huquqshunoslik,2024,97899430000510,,50,"2026/43-1, 2026/43-2, 2026/43-3 (+47 ta)",30000.0,978-9910-788-76-5,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 510
+511,X. Xamidov Jinoyat  ishlarini tergov qilishda sud - avtotexnika ekspertizalarini tayinlash va o`tkazish O`quv qo`llanma,B,Huquqshunoslik,2024,97899430000511,,50,"2026/43-51, 2026/43-52, 2026/43-53 (+47 ta)",19900.0,978-9910-788-43-7,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 511
+512,ва друг. Наследственное и семейное право : учебник,Бурханова Л.М,Huquqshunoslik,2024,97899430000512,,50,"2026/43-101, 2026/43-102, 2026/43-103 (+47 ta)",95200.0,978-9910-788-53-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 512
+513,V. Burxanxodjayev   Ijtimoiy   ta`minot huquqi Darslik,X,Huquqshunoslik,2024,97899430000513,,50,"2026/44-1, 2026/44-2, 2026/44-3 (+47 ta)",46100.0,978-9910-788-83-3,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 513
+514,Ma'muriy tartib-taomillar : darslik,Nematov J.N,Huquqshunoslik,2024,97899430000514,,50,"2026/44-101, 2026/44-102, 2026/44-103 (+47 ta)",98100.0,978-9910-788-64-2,TDYU,Zal: 1 | Javon: A | Tokcha: 514
+515,Хайрулина Гражданское процессуальное право общая часть,А.Б,Huquqshunoslik,2025,97899430000515,,50,"2026/45-1, 2026/45-2, 2026/45-3 (+47 ta)",47500.0,978-9910-666-01-8,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 515
+516,Ergashev Soliq majburiyatlarining huquqiy asosi Oquv qo`llanma,I.A,Huquqshunoslik,2025,97899430000516,,50,"2026/45-51, 2026/45-52, 2026/45-53 (+47 ta)",34400.0,978-9910-666-66-7,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 516
+517,Tadbirkorlik huquqi : darslik,,Huquqshunoslik,2024,97899430000517,,50,"2026/45-101, 2026/45-102, 2026/45-103 (+47 ta)",76300.0,978-9910-788-80-2,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 517
+518,С. Нарзиев  Основы клинического юридического образования,О,Huquqshunoslik,2022,97899430000518,,50,"2026/46-1, 2026/46-2, 2026/46-3 (+47 ta)",25700.0,978-9943-9006-4-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 518
+519,B. Xalqaro intellektual mulk huquqi  o`quv qo`llanma,Yakubova I,Huquqshunoslik,2023,97899430000519,,50,"2026/46-51, 2026/46-52, 2026/46-53 (+47 ta)",47500.0,978-9943-9298-8-3,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 519
+520,Vorislik va oila huquqi : darslik,Yuldashev J.I,Huquqshunoslik,2024,97899430000520,,50,"2026/46-101, 2026/46-102, 2026/46-103 (+47 ta)",71600.0,978-9910-788-18-5,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 520
+521,Baxramova  Intellektual mulk sohasida nizolarni hal etish O`quv qo`llanma,M.B,Huquqshunoslik,2023,97899430000521,,50,"2026/47-1, 2026/47-2, 2026/47-3 (+47 ta)",41700.0,978-9943-9006-4-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 521
+522,Zoliboyev Ma'muriy sud ish yurituvi . O`quv qo`llanma,J.K,Huquqshunoslik,2023,97899430000522,,50,"2026/47-51, 2026/47-52, 2026/47-53 (+47 ta)",41700.0,978-9910-788-08-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 522
+523,Гулямов Саид Саидахрарович Киберправо и кибербезопасность : руководство по современным правовым вызовам. Европейский опыт регулирования : учебное пособие,,Huquqshunoslik,2026,97899430000523,,50,"2026/47-101, 2026/47-102, 2026/47-103 (+47 ta)",124300.0,978-9910-239-66-3,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 523
+524,Narziyev  Yuridik klinik ta'lim asoslari,O,Huquqshunoslik,2024,97899430000524,,50,"2026/48-1, 2026/48-2, 2026/48-3 (+47 ta)",41700.0,978-9943-8112-4-9,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 524
+525,Sud ekspertizasi va kriminalistika atamalari lug`ati,,Huquqshunoslik,2024,97899430000525,,50,"2026/48-51, 2026/48-52, 2026/48-53 (+47 ta)",31500.0,978-9943-788-50-5,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 525
+526,Criminal law : General part : textbook,"Otajonov A.A., Salaev N.S",Huquqshunoslik,2026,97899430000526,1,50,"2026/48-101, 2026/48-102, 2026/48-103 (+47 ta)",138900.0,978-9910-239-01-4,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 526
+527,Fuqarolik huquqi II qism  darslik Mualliflar jamoasi,,Huquqshunoslik,2023,97899430000527,,50,"2026/49-1, 2026/49-2, 2026/49-3 (+47 ta)",188300.0,978-9943-7537-2-3,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 527
+528,Ergashev Soliq intizomini buzish bilan bog`liq huquqbuzarliklar va ularning turlari O`quv qo`llanma,I.A,Huquqshunoslik,2025,97899430000528,,50,"2026/49-51, 2026/49-52, 2026/49-53 (+47 ta)",30100.0,678-9910-666-67-4,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 528
+529,Legal tech : учебник,,Huquqshunoslik,2026,97899430000529,,50,"2026/49-101, 2026/49-102, 2026/49-103 (+47 ta)",93800.0,978-9910-239-22-9,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 529
+530,R. Hayitov Davlat va huquq nazariyasi modulidan praktikum. O`quv uslubiy qo`llanma,Sh,Huquqshunoslik,2025,97899430000530,,50,"2026/50-1, 2026/50-2, 2026/50-3 (+47 ta)",28600.0,978-9910-666-70-4,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 530
+531,T. Allayorov  Xalqaro xususiy huquqda yurisdiksiya. O`quv  qo`llanma,Sj,Huquqshunoslik,2024,97899430000531,,50,"2026/50-51, 2026/50-52, 2026/50-53 (+47 ta)",28600.0,978-9910-788-16-1,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 531
+532,Sud hokimiyati : darslik,,Huquqshunoslik,2025,97899430000532,,50,"2026/50-101, 2026/50-102, 2026/50-103 (+47 ta)",90900.0,978-9910-666-84-1,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 532
+533,F. Asadov  Mulk huquqi va ashyoviy huquqlar (milliy va horijiy tajriba asosida) O`quv qo`llanma,Sh,Huquqshunoslik,2024,97899430000533,,50,"2026/51-1, 2026/51-2, 2026/51-3 (+47 ta)",28600.0,978-9910-788-56-7,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 533
+534,Jinoyatlarni kvalifikatsiya qilish muammolari (umumiy qism) : darslik,"Salayev N.S., Niyozova S.S",Huquqshunoslik,2023,97899430000534,,50,"2026/51-51, 2026/51-52, 2026/51-53 (+47 ta)",0,978-9910-741-16-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 534
+535,Kasbiy ko'nikmalar va metodologiya : darslik,"Tadjibayeva D.O., Oblomuradova X.N",Huquqshunoslik,2025,97899430000535,,50,"2026/51-101, 2026/51-102, 2026/51-103 (+47 ta)",0,978-9910-666-93-3,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 535
+536,Ma'muriy huquq Qism I : o'quv qo'llanma,Nematov J.N,Huquqshunoslik,2023,97899430000536,,50,"2026/52-1, 2026/52-2, 2026/52-3 (+47 ta)",89400.0,978-9910-741-30-2,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 536
+537,K. Kiberjinoyat huquqi : o'quv qo'llanma,G'ulommamatova P.A,Huquqshunoslik,2025,97899430000537,,50,"2026/52-51, 2026/52-52, 2026/52-53 (+47 ta)",33000.0,978-9910-554-39-1,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 537
+538,Zamonaviy yurist uchun legal tech vositalari : o'quv qo'llanma,Inoyatov N.X,Huquqshunoslik,2025,97899430000538,,50,"2026/52-101, 2026/52-102, 2026/52-103 (+47 ta)",24300.0,978-9910-554-41-4,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 538
+539,Xalqaro xavfsizlik asoslari : o'quv qo'llanma,Madaminova D.I,Huquqshunoslik,2025,97899430000539,,50,"2026/53-51, 2026/53-52, 2026/53-53 (+47 ta)",33000.0,978-9910-554-82-7,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 539
+540,"""Legal tech"" : o'quv qo'llanma",Eshonqulov J.F,Huquqshunoslik,2026,97899430000540,,50,"2026/53-101, 2026/53-102, 2026/53-103 (+47 ta)",35900.0,978-9910-239-06-9,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 540
+541,Введение в уголовно-исполнительное право : учебное пособие,Фазилов Ф.М,Huquqshunoslik,2026,97899430000541,,50,"2026/54-1, 2026/54-2, 2026/54-3 (+47 ta)",22800.0,978-9910-239-25-0,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 541
+542,Islom huquqi fanidan masalalar-kazuslar va testlar to'plami : o'quv qo'llanma,Raxmanov A,Huquqshunoslik,2026,97899430000542,,50,"2026/54-51, 2026/54-52, 2026/54-53 (+47 ta)",28600.0,978-9910-239-46-5,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 542
+543,Diplomatik va konsullik huquqi : darslik,Yuldasheva G,Huquqshunoslik,2024,97899430000543,,50,"2026/54-101, 2026/54-102, 2026/54-103 (+47 ta)",47500.0,978-9910-741-94-4,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 543
+544,Iqtisodiy protsessual huquq : darslik,,Huquqshunoslik,2025,97899430000544,,50,"2026/55-1, 2026/55-2, 2026/55-3 (+47 ta)",125800.0,978-9910-554-29-2,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 544
+545,Xalqaro ommaviy huquq : darslik,,Huquqshunoslik,2023,97899430000545,,50,"2026/55-51, 2026/55-52, 2026/55-53 (+47 ta)",198500.0,978-9943-7537-6-1,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 545
+546,Inson huquqlari : darslik,"Yuldasheva G., Gafurova N",Huquqshunoslik,2023,97899430000546,,50,"2026/55-101, 2026/55-102, 2026/55-103 (+47 ta)",98100.0,978-9943-9298-1-4,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 546
+547,Xalqaro huquq bo'yicha keyslar to'plami : o'quv qo'llanma,,Huquqshunoslik,2024,97899430000547,,50,"2026/56-1, 2026/56-2, 2026/56-3 (+47 ta)",95200.0,978-9910-741-32-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 547
+548,Jinoyat-ijroiya huquqi : darslik,,Huquqshunoslik,2024,97899430000548,,50,"2026/56-51, 2026/56-52, 2026/56-53 (+47 ta)",80700.0,978-9910-741-96-8,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 548
+549,Финансовое право Республики Узбекистан : учебник,Юсупов С,Huquqshunoslik,2024,97899430000549,,50,"2026/57-1, 2026/57-2, 2026/57-3 (+47 ta)",77800.0,978-9943-9300-5-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 549
+550,O'zbekiston Respublikasi moliya huquqi : darslik,Li A,Huquqshunoslik,2024,97899430000550,,50,"2026/57-51, 2026/57-52, 2026/57-53 (+47 ta)",76300.0,978-9943-9675-2-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 550
+551,Soliq  huquqi : darslik,Isayeva F.B,Huquqshunoslik,2024,97899430000551,,50,"2026/57-101, 2026/57-102, 2026/57-103 (+47 ta)",74800.0,978-9943-9675-1-9,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 551
+552,"Ma'muriy javobgarlik (maxsus qism, Jild-1)","Niyozova S.S., Hakimov  K.B",Huquqshunoslik,2024,97899430000552,,50,"2026/58-51, 2026/58-52, 2026/58-53 (+47 ta)",77800.0,978-9910-788-79-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 552
+553,Prokurorlik faoliyati (Qism I) : darslik,,Huquqshunoslik,2026,97899430000553,,50,"2026/58-101, 2026/58-102, 2026/58-103 (+47 ta)",86500.0,978-9910-239-14-4,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 553
+554,Intellektual mulk huquqi : darslik,,Huquqshunoslik,2025,97899430000554,,50,"2026/59-1, 2026/59-2, 2026/59-3 (+47 ta)",73800.0,978-9910-554-34-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 554
+555,Sud ekspertizasi : darslik,,Huquqshunoslik,2025,97899430000555,,50,"2026/59-51, 2026/59-52, 2026/59-53 (+47 ta)",112700.0,978-9910-666-99-5,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 555
+556,Biznes huquqi : darslik,,Huquqshunoslik,2026,97899430000556,,50,"2026/59-101, 2026/59-102, 2026/59-103 (+47 ta)",130100.0,978-9910-239-10-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 556
+557,va boshq. Konstitutsiyaviy huquq : darslik,Bekov I,Huquqshunoslik,2025,97899430000557,,50,"2026/60-1, 2026/60-2, 2026/60-3 (+47 ta)",77800.0,978-9910-239-04-5,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 557
+558,Maxsus qism : darslik,Jinoyat-protsessual huquqi,Huquqshunoslik,2025,97899430000558,,50,"2026/60-51, 2026/60-52, 2026/60-53 (+47 ta)",112700.0,978-9910-666-96-4,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 558
+559,(umumiy qism) : darslik,Jinoyat-protsessual huquqi,Huquqshunoslik,2025,97899430000559,,50,"2026/60-101, 2026/60-102, 2026/60-103 (+47 ta)",108300.0,978-9910-554-77-3,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 559
+560,Inson huquqlari asoslari : darslik,,Huquqshunoslik,2025,97899430000560,,50,"2026/61-51, 2026/61-52, 2026/61-53 (+47 ta)",74800.0,978-9910-554-44-5,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 560
+561,"Askarov J., Kalandarov A. Business law",,Huquqshunoslik,2026,97899430000561,,50,"2026/61-101, 2026/61-102, 2026/61-103 (+47 ta)",76300.0,978-9910-239-11-3,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 561
+562,Kriminalistika  Jild I : darslik,,Huquqshunoslik,2025,97899430000562,,50,"2026/62-1, 2026/62-2, 2026/62-3 (+47 ta)",96700.0,978-9910-666-76-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 562
+563,Право собственности : учебник,,Huquqshunoslik,2025,97899430000563,,50,"2026/62-51, 2026/62-52, 2026/62-53 (+47 ta)",102500.0,978-9910-666-89-6,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 563
+564,Raqobat huquqi : darslik,,Huquqshunoslik,2025,97899430000564,,50,"2026/62-101, 2026/62-102, 2026/62-103 (+47 ta)",95200.0,978-9910-666-38-4,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 564
+565,Профессиональные навыки и методология : учебное пособие,Носирходжаева Г.А,Huquqshunoslik,2025,97899430000565,,50,"2026/63-1, 2026/63-2, 2026/63-3 (+47 ta)",66100.0,978-9910-666-41-4,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 565
+566,Jon Henri Merriman Kontinental huquq an'anasi : darslik,,Huquqshunoslik,2025,97899430000566,,50,"2026/63-51, 2026/63-52, 2026/63-53 (+47 ta)",64700.0,978-9910-666-77-3,Toshkent Davlat yuridik universiteti,Zal: 1 | Javon: A | Tokcha: 566

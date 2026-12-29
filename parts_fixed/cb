@@ -1,0 +1,100 @@
+  'А.  Улмасхужаев , К. У. Саидова ФИЛОСОФИЯ учебник',
+  'З',
+  'Falsafa',
+  '97899430000375',
+  'Zal: 1 | Javon: A | Tokcha: 375',
+  TRUE,
+  '2026/23-1, 2026/23-2, 2026/23-3 (+22 ta)',
+  0,
+  435456.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- А.  Улмасхужаев ФИЛОСОФИЯ учебное пособие... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'А.  Улмасхужаев ФИЛОСОФИЯ учебное пособие',
+  'З',
+  'Falsafa',
+  '97899430000376',
+  'Zal: 1 | Javon: A | Tokcha: 376',
+  TRUE,
+  '2026/23-26, 2026/23-27, 2026/23-28 (+22 ta)',
+  0,
+  231840.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- MIRZAYEVA, Z. O‘LMASXO‘JAYEV, N.N. OLIMOV AXBOROTK... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'MIRZAYEVA, Z. O‘LMASXO‘JAYEV, N.N. OLIMOV AXBOROTKOMMUNIKATSIYA TEXNOLOGIYALARI O‘QUV QO‘LLAMNA',
+  'M.B',
+  'Huquqshunoslik',
+  '97899430000377',
+  'Zal: 1 | Javon: A | Tokcha: 377',
+  TRUE,
+  '2026/23-51, 2026/23-52, 2026/23-53 (+22 ta)',
+  0,
+  231840.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- MURODOV ADHAM
+ILHOM OʻGʻLI          JADIDLAR
+ILMIY... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'MURODOV ADHAM
+ILHOM OʻGʻLI          JADIDLAR
+ILMIY MEROSI ASOSIDA
+OLIY TA’LIM
+TASHKILOTLARI
+TALABALARINI KASBIY
+KO‘NIKMALARINI
+RIVOJLANTIRISHNING
+TARIXIY AHAMIYATI
+(Monografiya)',
+  'Noma''lum',
+  'Tarix',
+  '97899430000378',
+  'Zal: 1 | Javon: A | Tokcha: 378',
+  TRUE,
+  '2026/23-76, 2026/23-77, 2026/23-78 (+22 ta)',
+  0,
+  231840.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- ALIMOVA SOFIYA
+ROZUMBAYEVNA BIZNES
+JARAYONLARDA
+IN... (24 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'ALIMOVA SOFIYA
+ROZUMBAYEVNA BIZNES
+JARAYONLARDA
+INNOVATSION
+LOYIHALARNI
+MOLIYALASHTIRISH
+MEXANIZMLARINI
+TAKOMILLASHTIRISH
+MONOGRAFIYA',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000379',
+  'Zal: 1 | Javon: A | Tokcha: 379',
+  TRUE,
+  '2026/24-1, 2026/24-2, 2026/24-3 (+21 ta)',
+  0,
+  231840.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- ALLABERGANOV
+SIROJALI SAHATOVICH
+TIJORAT BANKLARI
+... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'ALLABERGANOV
+SIROJALI SAHATOVICH
+TIJORAT BANKLARI
+RESURS BAZASINING
+BARQARORLIGINI
+TA’MINLASH YO‘LLARI o`quv qo`llanma',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000380',
+  'Zal: 1 | Javon: A | Tokcha: 380',

@@ -1,0 +1,100 @@
+
+-- Ниязова, Д. Хашимова Психология и педагогика Учебн... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ниязова, Д. Хашимова Психология и педагогика Учебник',
+  'Н',
+  'Pedagogika',
+  '97899430000476',
+  'Zal: 1 | Javon: A | Tokcha: 476',
+  TRUE,
+  '2026/32-51, 2026/32-52, 2026/32-53 (+47 ta)',
+  0,
+  63728.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Исламское право  учебник... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Исламское право  учебник',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000477',
+  'Zal: 1 | Javon: A | Tokcha: 477',
+  TRUE,
+  '2026/33-1, 2026/33-2, 2026/33-3 (+47 ta)',
+  0,
+  63616.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Конституционное право  учебник... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Конституционное право  учебник',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000478',
+  'Zal: 1 | Javon: A | Tokcha: 478',
+  TRUE,
+  '2026/33-51, 2026/33-52, 2026/33-53 (+47 ta)',
+  0,
+  130480.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- A. Saydullayev Davlat va huquq nazariyasi  darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'A. Saydullayev Davlat va huquq nazariyasi  darslik',
+  'Sh',
+  'Huquqshunoslik',
+  '97899430000479',
+  'Zal: 1 | Javon: A | Tokcha: 479',
+  TRUE,
+  '2026/34-1, 2026/34-2, 2026/34-3 (+47 ta)',
+  0,
+  59920.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Konstitutsiyaviy huquq darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Konstitutsiyaviy huquq darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000480',
+  'Zal: 1 | Javon: A | Tokcha: 480',
+  TRUE,
+  '2026/34-51, 2026/34-52, 2026/34-53 (+47 ta)',
+  0,
+  126896.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Berdiyarov, D.Y. Xabibullayev Iqtisodiy protsessua... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Berdiyarov, D.Y. Xabibullayev Iqtisodiy protsessual huquq O`quv qo`llanma',
+  'R.T',
+  'Huquqshunoslik',
+  '97899430000481',
+  'Zal: 1 | Javon: A | Tokcha: 481',
+  TRUE,
+  '2026/35-1, 2026/35-2, 2026/35-3 (+47 ta)',
+  0,
+  80528.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ўзбекистон Республикаси Фуқаролик кодексигашарҳлар... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ўзбекистон Республикаси Фуқаролик кодексигашарҳлар 1- жилд',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000482',
+  'Zal: 1 | Javon: A | Tokcha: 482',
+  TRUE,
+  '2026/36-1, 2026/36-4, 2026/36-7 (+2 ta)',
+  0,
+  160000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ўзбекистон Республикаси Фуқаролик кодексигашарҳлар... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ўзбекистон Республикаси Фуқаролик кодексигашарҳлар 2- жилд',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000483',
+  'Zal: 1 | Javon: A | Tokcha: 483',
+  TRUE,

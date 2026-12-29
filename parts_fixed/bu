@@ -1,0 +1,100 @@
+12e. Boston, USA.',
+  'Noma''lum',
+  'Matematika',
+  '97899430000335',
+  'Zal: 1 | Javon: A | Tokcha: 335',
+  TRUE,
+  '2026/18-71, 2026/18-72, 2026/18-73 (+17 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Sahu //
+Introduction to Probability,
+Statistics & ... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Sahu //
+Introduction to Probability,
+Statistics & R under
+exclusive license to
+Springer Nature
+Switzerland AG',
+  'Sujit K',
+  'Huquqshunoslik',
+  '97899430000336',
+  'Zal: 1 | Javon: A | Tokcha: 336',
+  TRUE,
+  '2026/18-91, 2026/18-92, 2026/18-93 (+7 ta)',
+  0,
+  79572.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Maja Olejniczak, series
+editor David Bonamy P.
+(20... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Maja Olejniczak, series
+editor David Bonamy P.
+(2019). English for
+Information Technology
+Book 1. Pearson Longman,
+UK',
+  'Noma''lum',
+  'Ingliz tili',
+  '97899430000337',
+  'Zal: 1 | Javon: A | Tokcha: 337',
+  TRUE,
+  '2026/19-1, 2026/19-2, 2026/19-3 (+2 ta)',
+  0,
+  69696.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Mo‘minov va
+boshqalar. Practical
+Course of Transla... (15 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Mo‘minov va
+boshqalar. Practical
+Course of Translation,
+Volume I, II.',
+  'O',
+  'Huquqshunoslik',
+  '97899430000338',
+  'Zal: 1 | Javon: A | Tokcha: 338',
+  TRUE,
+  '2026/19-6, 2026/19-7, 2026/19-8 (+12 ta)',
+  0,
+  57612.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Richards.
+Approaches and Methods
+in Language Teach... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Richards.
+Approaches and Methods
+in Language Teaching.
+Cambridge University
+Press, 2001',
+  'Jack C',
+  'Pedagogika',
+  '97899430000339',
+  'Zal: 1 | Javon: A | Tokcha: 339',
+  TRUE,
+  '2026/19-21',
+  0,
+  56340.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Richards.
+Approaches and Methods
+in Language Teach... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Richards.
+Approaches and Methods
+in Language Teaching.
+Cambridge University
+Press, 2002',
+  'Jack C',
+  'Pedagogika',
+  '97899430000340',

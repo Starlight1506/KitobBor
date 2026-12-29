@@ -1,0 +1,100 @@
+  '2026/36-2, 2026/36-5, 2026/36-8 (+2 ta)',
+  0,
+  160000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ўзбекистон Республикаси Фуқаролик кодексигашарҳлар... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ўзбекистон Республикаси Фуқаролик кодексигашарҳлар 3- жилд',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000484',
+  'Zal: 1 | Javon: A | Tokcha: 484',
+  TRUE,
+  '2026/36-3, 2026/36-6, 2026/36-9 (+2 ta)',
+  0,
+  160000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Huquqiy ko`nikmalar metodologiya darslik... (100 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Huquqiy ko`nikmalar metodologiya darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000485',
+  'Zal: 1 | Javon: A | Tokcha: 485',
+  TRUE,
+  '2026/36-16, 2026/36-17, 2026/36-18 (+97 ta)',
+  0,
+  70000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- R. Jinoyat huquqi (Umumiy qism) O`quv qo`llanma... (100 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'R. Jinoyat huquqi (Umumiy qism) O`quv qo`llanma',
+  'Ochilov X',
+  'Huquqshunoslik',
+  '97899430000486',
+  'Zal: 1 | Javon: A | Tokcha: 486',
+  TRUE,
+  '2026/37-1, 2026/37-2, 2026/37-3 (+97 ta)',
+  0,
+  60000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ўзбекистон Республикаси Фуқаролик процессуал  коде... (100 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ўзбекистон Республикаси Фуқаролик процессуал  кодекси',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000487',
+  'Zal: 1 | Javon: A | Tokcha: 487',
+  TRUE,
+  '2026/38-1, 2026/38-2, 2026/38-3 (+97 ta)',
+  0,
+  85000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ўзбекистон Республикасининг Жиноят кодекси (2026 й... (40 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ўзбекистон Республикасининг Жиноят кодекси (2026 йил 25 сентябргача бўлган ўзгартиш ва қўшимчалар билан)',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000488',
+  'Zal: 1 | Javon: A | Tokcha: 488',
+  TRUE,
+  '2026/39-1, 2026/39-2, 2026/39-3 (+37 ta)',
+  0,
+  90000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Nurmuhammedova C. B.  Jinoyat huquqi (umumiy va ma... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Nurmuhammedova C. B.  Jinoyat huquqi (umumiy va maxsus qism) darslik 1 -qism',
+  'Rustambayev M.H',
+  'Huquqshunoslik',
+  '97899430000489',
+  'Zal: 1 | Javon: A | Tokcha: 489',
+  TRUE,
+  '2026/39-41, 2026/39-43, 2026/39-45 (+47 ta)',
+  0,
+  125000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Nurmuhammedova C. B.  Jinoyat huquqi (umumiy va ma... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Nurmuhammedova C. B.  Jinoyat huquqi (umumiy va maxsus qism) darslik 2 -qism',
+  'Rustambayev M.H',
+  'Huquqshunoslik',
+  '97899430000490',
+  'Zal: 1 | Javon: A | Tokcha: 490',
+  TRUE,
+  '2026/39-42, 2026/39-44, 2026/39-46 (+47 ta)',
+  0,
+  125000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ўзбекистон Республикасининг Оила кодекси (2026 йил... (100 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ўзбекистон Республикасининг Оила кодекси (2026 йил 15 октябргача бўлган ўзгартиш ва қўшимчалар билан)',
+  'Noma''lum',

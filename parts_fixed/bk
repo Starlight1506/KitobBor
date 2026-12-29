@@ -1,0 +1,100 @@
+  79024.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- (Eds.). 2022y. Green economy and sustainable devel... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '(Eds.). 2022y. Green economy and sustainable development (Special Issue Reprint from Energies). MDPI.',
+  'Zhironkin, S., & Cehlar, M',
+  'Huquqshunoslik',
+  '97899430000277',
+  'Zal: 1 | Javon: A | Tokcha: 277',
+  TRUE,
+  '2026/13-71, 2026/13-72, 2026/13-73 (+2 ta)',
+  0,
+  91532.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Barron · John G. Del Greco Probability and Statist... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Barron · John G. Del Greco Probability and Statistics for STEM A Course in One Semester Second Edition',
+  'Emmanuel N',
+  'Huquqshunoslik',
+  '97899430000278',
+  'Zal: 1 | Javon: A | Tokcha: 278',
+  TRUE,
+  '2026/13-76, 2026/13-77, 2026/13-78 (+2 ta)',
+  0,
+  79872.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Christopher M.Bishop, Hugh Bishop  Deep Learning (... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Christopher M.Bishop, Hugh Bishop  Deep Learning (Fundaments and Consepts) Microsoft Research Cambridge, UK Wayve Technologies Ltd London',
+  'Noma''lum',
+  'Pedagogika',
+  '97899430000279',
+  'Zal: 1 | Javon: A | Tokcha: 279',
+  TRUE,
+  '2026/13-81, 2026/13-82, 2026/13-83 (+7 ta)',
+  0,
+  92036.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Stylistics. A resource book for students... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Stylistics. A resource book for students',
+  'Simpson, P',
+  'Huquqshunoslik',
+  '97899430000280',
+  'Zal: 1 | Javon: A | Tokcha: 280',
+  TRUE,
+  '2026/13-91, 2026/13-92, 2026/13-93 (+2 ta)',
+  0,
+  73300.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Graph Theory and Additive Combinatorics. Cambridge... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Graph Theory and Additive Combinatorics. Cambridge, 2023, MA: MIT Press',
+  'Zhao Y',
+  'Huquqshunoslik',
+  '97899430000281',
+  'Zal: 1 | Javon: A | Tokcha: 281',
+  TRUE,
+  '2026/13-96, 2026/13-97, 2026/13-98 (+2 ta)',
+  0,
+  87716.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Artificial
+Intelligence: A Modern
+Approach, Fourth... (20 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Artificial
+Intelligence: A Modern
+Approach, Fourth Global
+Edition [4th Ed] (Instructor
+Res. n. 1 of 2, Solution
+Manual, Solutions). 2021,
+Published by Pearson
+Education Limited.',
+  'Stuart Russell and Peter
+Norvig',
+  'Pedagogika',
+  '97899430000282',
+  'Zal: 1 | Javon: A | Tokcha: 282',
+  TRUE,
+  '2026/14-1, 2026/14-2, 2026/14-3 (+17 ta)',
+  0,
+  69298.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- SQL Server
+2022 Query Performance
+Tuning: Troubles... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'SQL Server
+2022 Query Performance
+Tuning: Troubleshoot and
+Optimize Query
+Performance.',

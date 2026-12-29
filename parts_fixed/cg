@@ -1,0 +1,100 @@
+  'Jahon iqtisodiyoti',
+  '97899430000411',
+  'Zal: 1 | Javon: A | Tokcha: 411',
+  TRUE,
+  '2026/25-29',
+  0,
+  1700000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Pauline Weetman & Darren Jubb Ninth Edition Financ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Pauline Weetman & Darren Jubb Ninth Edition Financial and management Accounting an introduction',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000412',
+  'Zal: 1 | Javon: A | Tokcha: 412',
+  TRUE,
+  '2026/25-30',
+  0,
+  1700000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Michael Maschler, Eilon Solan, Shmuel Zamir  Secon... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Michael Maschler, Eilon Solan, Shmuel Zamir  Second Edition   Game Theory',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000413',
+  'Zal: 1 | Javon: A | Tokcha: 413',
+  TRUE,
+  '2026/25-31',
+  0,
+  930000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Management and Cost Accounting  student Manual
+​Tw... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Management and Cost Accounting  student Manual
+​Twelfth Edition (12th Edition)  
+ Colin Drury, Mike Tayles',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000414',
+  'Zal: 1 | Javon: A | Tokcha: 414',
+  TRUE,
+  '2026/25-32',
+  0,
+  860000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Management and Cost Accounting  Twelfth Edition (1... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Management and Cost Accounting  Twelfth Edition (12th Edition)  
+​ Colin Drury, Mike Tayles  
+​ 
+​',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000415',
+  'Zal: 1 | Javon: A | Tokcha: 415',
+  TRUE,
+  '2026/25-33',
+  0,
+  930000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- The Political Economy of Education  
+ Martin Carno... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'The Political Economy of Education  
+ Martin Carnoy  
+
+​',
+  'Noma''lum',
+  'Pedagogika',
+  '97899430000416',
+  'Zal: 1 | Javon: A | Tokcha: 416',
+  TRUE,
+  '2026/25-34',
+  0,
+  895000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Corporate Sustainability: Managing Responsible Bus... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Corporate Sustainability: Managing Responsible Business in a Globalised World  
+​ Second Edition  
+​ Andreas Rasche, Mette Morsing, Jeremy Moon, Arno Kourula',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000417',
+  'Zal: 1 | Javon: A | Tokcha: 417',
+  TRUE,
+  '2026/25-35',
+  0,
+  805000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Industrial Organization: Markets and Strategies  

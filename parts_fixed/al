@@ -1,0 +1,100 @@
+  'Zal: 1 | Javon: A | Tokcha: 84',
+  TRUE,
+  '2026/4-6, 2026/4-7, 2026/4-8 (+2 ta)',
+  0,
+  193760.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Web dasturlash. HTML, CSS, JavaScript : o''quv qo'... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Web dasturlash. HTML, CSS, JavaScript : o''quv qo''llanma',
+  'Maxarov T.A',
+  'Axborot texnologiyalari',
+  '97899430000085',
+  'Zal: 1 | Javon: A | Tokcha: 85',
+  TRUE,
+  '2026/4-11, 2026/4-12, 2026/4-13 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Umumiy sotsiologiya : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Umumiy sotsiologiya : darslik',
+  'Yunusov K.A',
+  'Huquqshunoslik',
+  '97899430000086',
+  'Zal: 1 | Javon: A | Tokcha: 86',
+  TRUE,
+  '2026/4-16, 2026/4-17, 2026/4-18 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Kiberxavfsizlik asoslari : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Kiberxavfsizlik asoslari : darslik',
+  'Ganiyev S.K',
+  'Axborot texnologiyalari',
+  '97899430000087',
+  'Zal: 1 | Javon: A | Tokcha: 87',
+  TRUE,
+  '2026/4-21, 2026/4-22, 2026/4-23 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Masofaviy ta''limda striming texnologiyalaridan fo... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Masofaviy ta''limda striming texnologiyalaridan foydalanish usullari : ilmiy-uslubiy qo''llanma',
+  'Norimova G.A',
+  'Huquqshunoslik',
+  '97899430000088',
+  'Zal: 1 | Javon: A | Tokcha: 88',
+  TRUE,
+  '2026/4-26, 2026/4-27, 2026/4-28 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jismoniy tarbiya va sport : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jismoniy tarbiya va sport : darslik',
+  'Dushabayev D.Sh',
+  'Huquqshunoslik',
+  '97899430000089',
+  'Zal: 1 | Javon: A | Tokcha: 89',
+  TRUE,
+  '2026/4-31, 2026/4-32, 2026/4-33 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- 3D modellashtirish texnologiyalari : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '3D modellashtirish texnologiyalari : darslik',
+  'Kurbanov S.K',
+  'Huquqshunoslik',
+  '97899430000090',
+  'Zal: 1 | Javon: A | Tokcha: 90',
+  TRUE,
+  '2026/4-36, 2026/4-37, 2026/4-38 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jahon sivilizatsiyalari tarixi : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jahon sivilizatsiyalari tarixi : darslik',
+  'Urakov D.J',
+  'Tarix',
+  '97899430000091',
+  'Zal: 1 | Javon: A | Tokcha: 91',
+  TRUE,
+  '2026/4-41, 2026/4-42, 2026/4-43 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ish yuritish analitikasi : o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (

@@ -1,0 +1,100 @@
+Shaw, P. A. The English
+language: A historical
+introduction (3rd ed.),
+Cambridge University
+Press, 2013',
+  'Barber, C., Beal, J',
+  'Ingliz tili',
+  '97899430000324',
+  'Zal: 1 | Javon: A | Tokcha: 324',
+  TRUE,
+  '2026/17-92',
+  0,
+  60580.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- C., &
+Shaw, P. A. The English
+language: A historic... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'C., &
+Shaw, P. A. The English
+language: A historical
+introduction (3rd ed.),
+Cambridge University
+Press, 2014',
+  'Barber, C., Beal, J',
+  'Ingliz tili',
+  '97899430000325',
+  'Zal: 1 | Javon: A | Tokcha: 325',
+  TRUE,
+  '2026/17-93',
+  0,
+  60580.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- C., &
+Shaw, P. A. The English
+language: A historic... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'C., &
+Shaw, P. A. The English
+language: A historical
+introduction (3rd ed.),
+Cambridge University
+Press, 2015',
+  'Barber, C., Beal, J',
+  'Ingliz tili',
+  '97899430000326',
+  'Zal: 1 | Javon: A | Tokcha: 326',
+  TRUE,
+  '2026/17-94',
+  0,
+  60580.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- C., &
+Shaw, P. A. The English
+language: A historic... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'C., &
+Shaw, P. A. The English
+language: A historical
+introduction (3rd ed.),
+Cambridge University
+Press, 2016',
+  'Barber, C., Beal, J',
+  'Ingliz tili',
+  '97899430000327',
+  'Zal: 1 | Javon: A | Tokcha: 327',
+  TRUE,
+  '2026/17-95',
+  0,
+  60580.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- 2023. Database
+Principles and
+Technologies: Based ... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '2023. Database
+Principles and
+Technologies: Based on
+Huawei GaussDB',
+  'Huawei Technologies Co.,
+Ltd',
+  'Huquqshunoslik',
+  '97899430000328',
+  'Zal: 1 | Javon: A | Tokcha: 328',
+  TRUE,
+  '2026/17-96, 2026/17-97, 2026/17-98 (+2 ta)',
+  0,
+  83264.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Machine
+Learning with Python:
+Principles and Pract... (20 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Machine
+Learning with Python:

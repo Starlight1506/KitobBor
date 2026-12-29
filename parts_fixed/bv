@@ -1,0 +1,100 @@
+  'Zal: 1 | Javon: A | Tokcha: 340',
+  TRUE,
+  '2026/19-22',
+  0,
+  56340.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Richards.
+Approaches and Methods
+in Language Teach... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Richards.
+Approaches and Methods
+in Language Teaching.
+Cambridge University
+Press, 2003',
+  'Jack C',
+  'Pedagogika',
+  '97899430000341',
+  'Zal: 1 | Javon: A | Tokcha: 341',
+  TRUE,
+  '2026/19-23',
+  0,
+  56340.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Richards.
+Approaches and Methods
+in Language Teach... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Richards.
+Approaches and Methods
+in Language Teaching.
+Cambridge University
+Press, 2004',
+  'Jack C',
+  'Pedagogika',
+  '97899430000342',
+  'Zal: 1 | Javon: A | Tokcha: 342',
+  TRUE,
+  '2026/19-24',
+  0,
+  56340.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Richards.
+Approaches and Methods
+in Language Teach... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Richards.
+Approaches and Methods
+in Language Teaching.
+Cambridge University
+Press, 2005',
+  'Jack C',
+  'Pedagogika',
+  '97899430000343',
+  'Zal: 1 | Javon: A | Tokcha: 343',
+  TRUE,
+  '2026/19-25',
+  0,
+  56340.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Modern
+Statistics with R (2025).
+Second edition. |... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Modern
+Statistics with R (2025).
+Second edition. | Boca
+Raton, FL : CRC Press.',
+  'Måns Thulin',
+  'Huquqshunoslik',
+  '97899430000344',
+  'Zal: 1 | Javon: A | Tokcha: 344',
+  TRUE,
+  '2026/19-26, 2026/19-27, 2026/19-28 (+7 ta)',
+  0,
+  134304.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Grammar
+for IELTS. Cambridge
+University Press, 200... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Grammar
+for IELTS. Cambridge
+University Press, 2007',
+  'Diana Hopkins with
+Pauline Cullen',
+  'Ingliz tili',
+  '97899430000345',
+  'Zal: 1 | Javon: A | Tokcha: 345',
+  TRUE,
+  '2026/19-36',
+  0,
+  68000.0
+) ON CONFLICT (barcode) DO NOTHING;
+

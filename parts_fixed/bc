@@ -1,0 +1,100 @@
+  'Xajiyeva M.S',
+  'Falsafa',
+  '97899430000215',
+  'Zal: 1 | Javon: A | Tokcha: 215',
+  TRUE,
+  '2026/10-41',
+  0,
+  46.1
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Финансовый механизм регулирования социального обес... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Финансовый механизм регулирования социального обеспечения населения : теория и практика (монография)',
+  'Хусанов Б.Ш',
+  'Jahon iqtisodiyoti',
+  '97899430000216',
+  'Zal: 1 | Javon: A | Tokcha: 216',
+  TRUE,
+  '2026/10-42',
+  0,
+  30.2
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Gender-huquqiy ekspertiza o''tkazish bo''yicha o''... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Gender-huquqiy ekspertiza o''tkazish bo''yicha o''quv qo''llanma',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000217',
+  'Zal: 1 | Javon: A | Tokcha: 217',
+  TRUE,
+  '2026/10-43',
+  0,
+  112.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Озод ватан саодати Ж.1... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Озод ватан саодати Ж.1',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000218',
+  'Zal: 1 | Javon: A | Tokcha: 218',
+  TRUE,
+  '2026/10-44',
+  0,
+  20.3
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Аъзам Эркин Танланган асарлар Ж.5... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Аъзам Эркин Танланган асарлар Ж.5',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000219',
+  'Zal: 1 | Javon: A | Tokcha: 219',
+  TRUE,
+  '2026/10-45',
+  0,
+  30.3
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Брион Марсель Амир Темур... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Брион Марсель Амир Темур',
+  'Noma''lum',
+  'Tarix',
+  '97899430000220',
+  'Zal: 1 | Javon: A | Tokcha: 220',
+  TRUE,
+  '2026/10-46',
+  0,
+  20.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Tven Mark Yanki va qirol Artur... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Tven Mark Yanki va qirol Artur',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000221',
+  'Zal: 1 | Javon: A | Tokcha: 221',
+  TRUE,
+  '2026/10-47',
+  0,
+  30.3
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Хуа Юй Яшамоқ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Хуа Юй Яшамоқ',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000222',
+  'Zal: 1 | Javon: A | Tokcha: 222',
+  TRUE,
+  '2026/10-48',
+  0,
+  106.624
+) ON CONFLICT (barcode) DO NOTHING;

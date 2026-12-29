@@ -1,0 +1,100 @@
+-- A. English for specific purposes... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'A. English for specific purposes',
+  'Ibragimova N',
+  'Ingliz tili',
+  '97899430000146',
+  'Zal: 1 | Javon: A | Tokcha: 146',
+  TRUE,
+  '2026/7-36, 2026/7-37, 2026/7-38 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- R. English for digital economy... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'R. English for digital economy',
+  'Muxitdinova M',
+  'Ingliz tili',
+  '97899430000147',
+  'Zal: 1 | Javon: A | Tokcha: 147',
+  TRUE,
+  '2026/7-41, 2026/7-42, 2026/7-43 (+2 ta)',
+  0,
+  201600.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- R. English for it students... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'R. English for it students',
+  'Saidaliyeva D',
+  'Ingliz tili',
+  '97899430000148',
+  'Zal: 1 | Javon: A | Tokcha: 148',
+  TRUE,
+  '2026/7-46, 2026/7-47, 2026/7-48',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Raximov Dilshodjon Turdiali o`g`li Yo`l qurilish t... (4 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Raximov Dilshodjon Turdiali o`g`li Yo`l qurilish tashkilotlarining moliyaviy barqarorligini ta`minlash yo`llari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000149',
+  'Zal: 1 | Javon: A | Tokcha: 149',
+  TRUE,
+  '2026/8-1, 2026/9-1, 2026/9-33 (+1 ta)',
+  0,
+  338.44
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Begmatova Shaxlo Faxriddin qizi Qimmatli qog''ozla... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Begmatova Shaxlo Faxriddin qizi Qimmatli qog''ozlar bilan bog''liq operatsiyalarni soliqqa tortishni takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000150',
+  'Zal: 1 | Javon: A | Tokcha: 150',
+  TRUE,
+  '2026/8-2, 2026/9-11, 2026/9-12',
+  0,
+  336.761
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Abdukayumov Abduvaxid Abduvasikovich Tijorat bankl... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Abdukayumov Abduvaxid Abduvasikovich Tijorat banklarining qimmatli qog''ozlar bozoridagi operasiyalarini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000151',
+  'Zal: 1 | Javon: A | Tokcha: 151',
+  TRUE,
+  '2026/8-3, 2026/8-19, 2026/9-4',
+  0,
+  336.761
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Tashpulatov Giyos Toxirovich Baholovchi tashkilotl... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Tashpulatov Giyos Toxirovich Baholovchi tashkilotlar reytingi va renkingi metodologiyasini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000152',
+  'Zal: 1 | Javon: A | Tokcha: 152',
+  TRUE,
+  '2026/8-4, 2026/9-3, 2026/9-36',
+  0,
+  332.62
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jubanova Bayramgul Aymuratovna Tadbirkorlik sub''y... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jubanova Bayramgul Aymuratovna Tadbirkorlik sub''yektlarining innovatsion loyihalarini moliyalashtirish metodologiyasini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000153',
+  'Zal: 1 | Javon: A | Tokcha: 153',
+  TRUE,
+  '2026/8-5, 2026/9-9, 2026/9-10 (+2 ta)',

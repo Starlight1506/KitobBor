@@ -1,0 +1,100 @@
+  28500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Гражданское право (общая часть) : учебное пособие... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Гражданское право (общая часть) : учебное пособие',
+  'Мусаев Э.Т',
+  'Huquqshunoslik',
+  '97899430000077',
+  'Zal: 1 | Javon: A | Tokcha: 77',
+  TRUE,
+  '2026/3-126, 2026/3-127, 2026/3-128 (+2 ta)',
+  0,
+  11000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Huquqiy ko''nikmalar va metodologiyasi : o''quv qo... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Huquqiy ko''nikmalar va metodologiyasi : o''quv qo''llanma',
+  'Xusainova F.T',
+  'Huquqshunoslik',
+  '97899430000078',
+  'Zal: 1 | Javon: A | Tokcha: 78',
+  TRUE,
+  '2026/3-131, 2026/3-132, 2026/3-133 (+2 ta)',
+  0,
+  15300.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Конституционный контроль и конституционное судопро... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Конституционный контроль и конституционное судопроизводство : учебное пособие',
+  'Караходжаева О.Р',
+  'Huquqshunoslik',
+  '97899430000079',
+  'Zal: 1 | Javon: A | Tokcha: 79',
+  TRUE,
+  '2026/3-136, 2026/3-137, 2026/3-138 (+2 ta)',
+  0,
+  18000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Экономическое процессуальное право Республики Узбе... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Экономическое процессуальное право Республики Узбекистан. Общая часть Т.1 : учебник',
+  'Ибратова Ф.Б',
+  'Huquqshunoslik',
+  '97899430000080',
+  'Zal: 1 | Javon: A | Tokcha: 80',
+  TRUE,
+  '2026/3-141, 2026/3-142, 2026/3-143',
+  0,
+  71200.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Международное уголовное право : учебник... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Международное уголовное право : учебник',
+  'Умарханова Д.Ш',
+  'Huquqshunoslik',
+  '97899430000081',
+  'Zal: 1 | Javon: A | Tokcha: 81',
+  TRUE,
+  '2026/3-144, 2026/3-145',
+  0,
+  28000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Fuqarolik huquqiga kirish darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Fuqarolik huquqiga kirish darslik',
+  'Oqyulov O',
+  'Huquqshunoslik',
+  '97899430000082',
+  'Zal: 1 | Javon: A | Tokcha: 82',
+  TRUE,
+  '2026/3-146, 2026/3-147, 2026/3-148 (+2 ta)',
+  0,
+  178000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jahon tarixi (Eng yangi davr) : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jahon tarixi (Eng yangi davr) : darslik',
+  'Nuriddinov E.Z',
+  'Tarix',
+  '97899430000083',
+  'Zal: 1 | Javon: A | Tokcha: 83',
+  TRUE,
+  '2026/4-1, 2026/4-2, 2026/4-3 (+2 ta)',
+  0,
+  194880.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ta''lim texnologiyalari : o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ta''lim texnologiyalari : o''quv qo''llanma',
+  'Anorqulova G.M',
+  'Huquqshunoslik',
+  '97899430000084',

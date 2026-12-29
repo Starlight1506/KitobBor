@@ -1,0 +1,100 @@
+-- KitobBor: To'liq Import (Tuzatilgan)
+-- Yaratilgan: 2026-12-16T22:40:23.068426
+-- Jami noyob kitoblar: 554
+-- Jami nusxalar: 7315
+
+BEGIN;
+
+-- Eski ma'lumotlarni tozalash
+DELETE FROM loans;
+DELETE FROM reservations;
+DELETE FROM queue;
+DELETE FROM audit_log;
+DELETE FROM books;
+ALTER SEQUENCE books_id_seq RESTART WITH 1;
+
+-- Суд экспертидаси: саволларни шакллантиришнинг муҳи... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Суд экспертидаси: саволларни шакллантиришнинг муҳим жиҳатлари',
+  'Туримбетов Р',
+  'Huquqshunoslik',
+  '97899430000001',
+  'Zal: 1 | Javon: A | Tokcha: 1',
+  TRUE,
+  '2026/1-1, 2026/1-2, 2026/1-3',
+  0,
+  65000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Жиноий-ҳуқуқий фанлар бўйича тестлар... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Жиноий-ҳуқуқий фанлар бўйича тестлар',
+  'Назаров М',
+  'Huquqshunoslik',
+  '97899430000002',
+  'Zal: 1 | Javon: A | Tokcha: 2',
+  TRUE,
+  '2026/1-4, 2026/1-5',
+  0,
+  75000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Фуқаролик ишлари бўйича давлат божини белгилаш ва ... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Фуқаролик ишлари бўйича давлат божини белгилаш ва ундириш тартиби',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000003',
+  'Zal: 1 | Javon: A | Tokcha: 3',
+  TRUE,
+  '2026/1-6, 2026/1-7',
+  0,
+  50000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Фуқаролик ишлари бўйича суд амалиёти К.II... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Фуқаролик ишлари бўйича суд амалиёти К.II',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000004',
+  'Zal: 1 | Javon: A | Tokcha: 4',
+  TRUE,
+  '2026/1-8, 2026/1-9',
+  0,
+  65000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Фуқаролик ишлари бўйича судга мурожаат қилиш... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Фуқаролик ишлари бўйича судга мурожаат қилиш',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000005',
+  'Zal: 1 | Javon: A | Tokcha: 5',
+  TRUE,
+  '2026/1-10, 2026/1-11',
+  0,
+  55000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Интеллектуал мулк объектларини суд орқали ҳимоя қи... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Интеллектуал мулк объектларини суд орқали ҳимоя қилиш: назария ва амалиёт',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000006',
+  'Zal: 1 | Javon: A | Tokcha: 6',
+  TRUE,
+  '2026/1-12, 2026/1-13',
+  0,
+  68000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Xaqnazarov Sh.X.Sudda ish yuritish tartibi... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Xaqnazarov Sh.X.Sudda ish yuritish tartibi',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000007',
+  'Zal: 1 | Javon: A | Tokcha: 7',

@@ -1,0 +1,100 @@
+  'va boshq. Konstitutsiyaviy huquq : darslik',
+  'Bekov I',
+  'Huquqshunoslik',
+  '97899430000545',
+  'Zal: 1 | Javon: A | Tokcha: 545',
+  TRUE,
+  '2026/60-1, 2026/60-2, 2026/60-3 (+47 ta)',
+  0,
+  77800.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Maxsus qism : darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Maxsus qism : darslik',
+  'Jinoyat-protsessual huquqi',
+  'Huquqshunoslik',
+  '97899430000546',
+  'Zal: 1 | Javon: A | Tokcha: 546',
+  TRUE,
+  '2026/60-51, 2026/60-52, 2026/60-53 (+47 ta)',
+  0,
+  112700.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- (umumiy qism) : darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '(umumiy qism) : darslik',
+  'Jinoyat-protsessual huquqi',
+  'Huquqshunoslik',
+  '97899430000547',
+  'Zal: 1 | Javon: A | Tokcha: 547',
+  TRUE,
+  '2026/60-101, 2026/60-102, 2026/60-103 (+47 ta)',
+  0,
+  108300.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Inson huquqlari asoslari : darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Inson huquqlari asoslari : darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000548',
+  'Zal: 1 | Javon: A | Tokcha: 548',
+  TRUE,
+  '2026/61-51, 2026/61-52, 2026/61-53 (+47 ta)',
+  0,
+  74800.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Askarov J., Kalandarov A. Business law... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Askarov J., Kalandarov A. Business law',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000549',
+  'Zal: 1 | Javon: A | Tokcha: 549',
+  TRUE,
+  '2026/61-101, 2026/61-102, 2026/61-103 (+47 ta)',
+  0,
+  76300.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Kriminalistika  Jild I : darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Kriminalistika  Jild I : darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000550',
+  'Zal: 1 | Javon: A | Tokcha: 550',
+  TRUE,
+  '2026/62-1, 2026/62-2, 2026/62-3 (+47 ta)',
+  0,
+  96700.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Право собственности : учебник... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Право собственности : учебник',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000551',
+  'Zal: 1 | Javon: A | Tokcha: 551',
+  TRUE,
+  '2026/62-51, 2026/62-52, 2026/62-53 (+47 ta)',
+  0,
+  102500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Raqobat huquqi : darslik... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Raqobat huquqi : darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000552',
+  'Zal: 1 | Javon: A | Tokcha: 552',
+  TRUE,
+  '2026/62-101, 2026/62-102, 2026/62-103 (+47 ta)',
+  0,
+  95200.0

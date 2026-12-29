@@ -1,0 +1,100 @@
+
+-- Umarkhujaeva Khilola Sirojiddinovna English for E-... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Umarkhujaeva Khilola Sirojiddinovna English for E-Commerce: o''quv qo''llanma',
+  'Noma''lum',
+  'Ingliz tili',
+  '97899430000123',
+  'Zal: 1 | Javon: A | Tokcha: 123',
+  TRUE,
+  '2026/6-16, 2026/6-17, 2026/6-18 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Falsafaga kirish: Darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Falsafaga kirish: Darslik',
+  'Shermuxamedova N.A',
+  'Falsafa',
+  '97899430000124',
+  'Zal: 1 | Javon: A | Tokcha: 124',
+  TRUE,
+  '2026/6-21, 2026/6-22, 2026/6-23 (+2 ta)',
+  0,
+  201600.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Allamuratov Z. J. Raximov M.F. Sun`iy yo`ldosh tas... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Allamuratov Z. J. Raximov M.F. Sun`iy yo`ldosh tasvirlarga ishlov berish',
+  'Kuchkarov T.A',
+  'Huquqshunoslik',
+  '97899430000125',
+  'Zal: 1 | Javon: A | Tokcha: 125',
+  TRUE,
+  '2026/6-26, 2026/6-27, 2026/6-28 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- В. Турғунова Н. А. Основы дефектологии... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'В. Турғунова Н. А. Основы дефектологии',
+  'Плиева Р',
+  'Huquqshunoslik',
+  '97899430000126',
+  'Zal: 1 | Javon: A | Tokcha: 126',
+  TRUE,
+  '2026/6-31, 2026/6-32, 2026/6-33 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- А.  Усманова М. Ш.  Пахриддинова С. Культура речи... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'А.  Усманова М. Ш.  Пахриддинова С. Культура речи',
+  'Халиков А',
+  'Huquqshunoslik',
+  '97899430000127',
+  'Zal: 1 | Javon: A | Tokcha: 127',
+  TRUE,
+  '2026/6-36, 2026/6-37, 2026/6-38 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- E. Kasbiy pedagogika... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'E. Kasbiy pedagogika',
+  'Kenjaboyev A',
+  'Pedagogika',
+  '97899430000128',
+  'Zal: 1 | Javon: A | Tokcha: 128',
+  TRUE,
+  '2026/6-41, 2026/6-42, 2026/6-43 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- K. kudratov, X.I. Jabborov, A.A. Temirov, X. Tuxta... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'K. kudratov, X.I. Jabborov, A.A. Temirov, X. Tuxtamatov Ma`lumotlar bazasi va axborot tizimlari',
+  'K',
+  'Huquqshunoslik',
+  '97899430000129',
+  'Zal: 1 | Javon: A | Tokcha: 129',
+  TRUE,
+  '2026/6-46, 2026/6-47, 2026/6-48 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- F. Madraximov Sun`iy intellekt tizimlari... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'F. Madraximov Sun`iy intellekt tizimlari',
+  'Sh',
+  'Huquqshunoslik',
+  '97899430000130',
+  'Zal: 1 | Javon: A | Tokcha: 130',
+  TRUE,

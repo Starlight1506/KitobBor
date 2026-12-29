@@ -1,0 +1,100 @@
+  'Juraxanova S.A',
+  'Ona tili va adabiyot',
+  '97899430000115',
+  'Zal: 1 | Javon: A | Tokcha: 115',
+  TRUE,
+  '2026/5-76, 2026/5-77, 2026/5-78 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Философия: Учебник... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Философия: Учебник',
+  'Туленова Г.Ж',
+  'Falsafa',
+  '97899430000116',
+  'Zal: 1 | Javon: A | Tokcha: 116',
+  TRUE,
+  '2026/5-81, 2026/5-82, 2026/5-83 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Inson Falsafasi: Darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Inson Falsafasi: Darslik',
+  'Shermuxamedova N',
+  'Falsafa',
+  '97899430000117',
+  'Zal: 1 | Javon: A | Tokcha: 117',
+  TRUE,
+  '2026/5-86, 2026/5-87, 2026/5-88 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- 3D texnologiyalar: o`quv qo`llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '3D texnologiyalar: o`quv qo`llanma',
+  'Ganiyev A.A',
+  'Huquqshunoslik',
+  '97899430000118',
+  'Zal: 1 | Javon: A | Tokcha: 118',
+  TRUE,
+  '2026/5-91, 2026/5-92, 2026/5-93 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Amaliy elektronika: o`quv qo`llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Amaliy elektronika: o`quv qo`llanma',
+  'Turdiyev U.Sh',
+  'Huquqshunoslik',
+  '97899430000119',
+  'Zal: 1 | Javon: A | Tokcha: 119',
+  TRUE,
+  '2026/5-96, 2026/5-97, 2026/5-98 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Шарипов Д.Кю WEB - Дизайн: Учебное пособие... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Шарипов Д.Кю WEB - Дизайн: Учебное пособие',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000120',
+  'Zal: 1 | Javon: A | Tokcha: 120',
+  TRUE,
+  '2026/6-1, 2026/6-2, 2026/6-3 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Nanotexnalogiylar asoslari: o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Nanotexnalogiylar asoslari: o''quv qo''llanma',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000121',
+  'Zal: 1 | Javon: A | Tokcha: 121',
+  TRUE,
+  '2026/6-6, 2026/6-7, 2026/6-8 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ekologiya  asoslari: Darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ekologiya  asoslari: Darslik',
+  'Nigmatov A',
+  'Huquqshunoslik',
+  '97899430000122',
+  'Zal: 1 | Javon: A | Tokcha: 122',
+  TRUE,
+  '2026/6-11, 2026/6-12, 2026/6-13 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;

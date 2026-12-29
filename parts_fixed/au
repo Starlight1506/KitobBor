@@ -1,0 +1,100 @@
+  0,
+  335.7165
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Tugalov Bobur Qarshiboy o''g''li Tijorat banklari ... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Tugalov Bobur Qarshiboy o''g''li Tijorat banklari faoliyatidagi kredit va valyuta risklarini boshqarish amaliyotini takomillashtirish',
+  'Noma''lum',
+  'Tarix',
+  '97899430000154',
+  'Zal: 1 | Javon: A | Tokcha: 154',
+  TRUE,
+  '2026/8-6, 2026/9-7, 2026/9-8 (+2 ta)',
+  0,
+  336.713
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Irgasheva Nigora Akbarovna Tijorat banklari tomoni... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Irgasheva Nigora Akbarovna Tijorat banklari tomonidan kichik biznes subyektlarini kreditlash amaliyotini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000155',
+  'Zal: 1 | Javon: A | Tokcha: 155',
+  TRUE,
+  '2026/8-7, 2026/9-6, 2026/9-35',
+  0,
+  336.717
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Tohirov Muhammad Bobur Tohir o''g''li Ipoteka kred... (4 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Tohirov Muhammad Bobur Tohir o''g''li Ipoteka kreditlarini davlat tomonidan qo''llab-quvvatlash yo''llari',
+  'Noma''lum',
+  'Tarix',
+  '97899430000156',
+  'Zal: 1 | Javon: A | Tokcha: 156',
+  TRUE,
+  '2026/8-8, 2026/9-13, 2026/9-50 (+1 ta)',
+  0,
+  336.717
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Djalilov Gayrat Kaxramanovich Banklarning moliyavi... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Djalilov Gayrat Kaxramanovich Banklarning moliyaviybarqarorligini ta`minlashning ustuvor yo`nalishlari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000157',
+  'Zal: 1 | Javon: A | Tokcha: 157',
+  TRUE,
+  '2026/8-9, 2026/9-2',
+  0,
+  336.71
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Bobojonov Xursand Qadamovich Tijorat banklarida an... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Bobojonov Xursand Qadamovich Tijorat banklarida anderrayting jarayonlarini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000158',
+  'Zal: 1 | Javon: A | Tokcha: 158',
+  TRUE,
+  '2026/8-10, 2026/9-5',
+  0,
+  336.713
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Эргашева Фарангиз Шерзод кизи "Кординация капитала... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Эргашева Фарангиз Шерзод кизи "Кординация капитала и резервов в обеспечении финансовой устойчивости страховых компаний"',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000159',
+  'Zal: 1 | Javon: A | Tokcha: 159',
+  TRUE,
+  '2026/8-11',
+  0,
+  368.03
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Rabbimo Jahongir Eshboyevich Tijorat banklarida op... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Rabbimo Jahongir Eshboyevich Tijorat banklarida operatsion risklarni baholash yo`llari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000160',
+  'Zal: 1 | Javon: A | Tokcha: 160',
+  TRUE,
+  '2026/8-12, 2026/9-16',
+  0,
+  336.713
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Foziljonov Ibrohimjon Sotvoldixo''ja o''g''li Korx... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Foziljonov Ibrohimjon Sotvoldixo''ja o''g''li Korxonalar moliyaviy barqarorligini ta''minlashda pul oqimlarini boshqarish metodologiyasini takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',

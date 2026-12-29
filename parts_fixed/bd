@@ -1,0 +1,100 @@
+
+-- Шомурод Ғулом Буюклар қадри... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Шомурод Ғулом Буюклар қадри',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000223',
+  'Zal: 1 | Javon: A | Tokcha: 223',
+  TRUE,
+  '2026/10-49',
+  0,
+  44.3
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Мирзо Акбар Сўнгги нидо... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Мирзо Акбар Сўнгги нидо',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000224',
+  'Zal: 1 | Javon: A | Tokcha: 224',
+  TRUE,
+  '2026/10-50',
+  0,
+  20.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Холмуҳаммад Аҳадқули ўғли Ҳақиқий омад калити ёхуд... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Холмуҳаммад Аҳадқули ўғли Ҳақиқий омад калити ёхуд савдогарлар устози 2',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000225',
+  'Zal: 1 | Javon: A | Tokcha: 225',
+  TRUE,
+  '2026/10-51',
+  0,
+  55.3
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ҳошимов Набижон Келгинди... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ҳошимов Набижон Келгинди',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000226',
+  'Zal: 1 | Javon: A | Tokcha: 226',
+  TRUE,
+  '2026/10-52',
+  0,
+  25.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Тоқаев Кемел Махфий из... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Тоқаев Кемел Махфий из',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000227',
+  'Zal: 1 | Javon: A | Tokcha: 227',
+  TRUE,
+  '2026/10-53',
+  0,
+  30.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Oybek  Qutlug'' qon... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Oybek  Qutlug'' qon',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000228',
+  'Zal: 1 | Javon: A | Tokcha: 228',
+  TRUE,
+  '2026/10-54',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- O  А Юсупов  Налогообложение физических лиц. Учебн... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'O  А Юсупов  Налогообложение физических лиц. Учебник',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000229',
+  'Zal: 1 | Javon: A | Tokcha: 229',
+  TRUE,
+  '2026/10-55',
+  0,
+  150000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- S A Abduvaliyev Tijorat banklari investitsiya  fao... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'S A Abduvaliyev Tijorat banklari investitsiya  faoliyatini rivojlantirish  metodologiyasini  takomilashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000230',
+  'Zal: 1 | Javon: A | Tokcha: 230',
+  TRUE,

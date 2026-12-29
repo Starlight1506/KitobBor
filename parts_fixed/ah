@@ -1,0 +1,100 @@
+  0,
+  23300.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Inson huquqlari : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Inson huquqlari : darslik',
+  'Yuldasheva G',
+  'Huquqshunoslik',
+  '97899430000054',
+  'Zal: 1 | Javon: A | Tokcha: 54',
+  TRUE,
+  '2026/3-11, 2026/3-12, 2026/3-13 (+2 ta)',
+  0,
+  131800.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Xalqaro moliya va bank huquqi : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Xalqaro moliya va bank huquqi : darslik',
+  'Davlyatov V.X',
+  'Huquqshunoslik',
+  '97899430000055',
+  'Zal: 1 | Javon: A | Tokcha: 55',
+  TRUE,
+  '2026/3-16, 2026/3-17, 2026/3-18 (+2 ta)',
+  0,
+  14000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Mulk huquqi va ashyoviy huquqlar (milliy va xoriji... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Mulk huquqi va ashyoviy huquqlar (milliy va xorijiy tajriba asosida) : o''quv qo''llanma',
+  'Asadov Sh.F',
+  'Huquqshunoslik',
+  '97899430000056',
+  'Zal: 1 | Javon: A | Tokcha: 56',
+  TRUE,
+  '2026/3-21, 2026/3-22, 2026/3-23 (+2 ta)',
+  0,
+  24000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ekologiya huquqi (umumiy qism) : o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ekologiya huquqi (umumiy qism) : o''quv qo''llanma',
+  'Narzullayev O.X',
+  'Huquqshunoslik',
+  '97899430000057',
+  'Zal: 1 | Javon: A | Tokcha: 57',
+  TRUE,
+  '2026/3-26, 2026/3-27, 2026/3-28 (+2 ta)',
+  0,
+  22700.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Menejment, iqtisodiyot va ijtimoiy siyosat : darsl... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Menejment, iqtisodiyot va ijtimoiy siyosat : darslik',
+  'Tuxtasinov N.I',
+  'Jahon iqtisodiyoti',
+  '97899430000058',
+  'Zal: 1 | Javon: A | Tokcha: 58',
+  TRUE,
+  '2026/3-31, 2026/3-32, 2026/3-33 (+2 ta)',
+  0,
+  36800.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Xalqaro migratsiya huquqi : o''quv qo''llanma... (55 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Xalqaro migratsiya huquqi : o''quv qo''llanma',
+  'Rasulov J',
+  'Huquqshunoslik',
+  '97899430000059',
+  'Zal: 1 | Javon: A | Tokcha: 59',
+  TRUE,
+  '2026/3-36, 2026/3-37, 2026/3-38 (+52 ta)',
+  0,
+  40750.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Kiberjinoyatchilik : o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Kiberjinoyatchilik : o''quv qo''llanma',
+  'Niyozova S.S',
+  'Axborot texnologiyalari',
+  '97899430000060',
+  'Zal: 1 | Javon: A | Tokcha: 60',
+  TRUE,
+  '2026/3-41, 2026/3-42, 2026/3-43 (+2 ta)',
+  0,
+  51000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Oila huquqi : o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Oila huquqi : o''quv qo''llanma',
+  'Babajanova D.I',
+  'Huquqshunoslik',

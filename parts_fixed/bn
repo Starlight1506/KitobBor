@@ -1,0 +1,100 @@
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '2022. Modern Cryptography, Volume 1: A Classical Introduction to Informational and Mathematical Principles.',
+  'Zheng, Zhiyong',
+  'Matematika',
+  '97899430000295',
+  'Zal: 1 | Javon: A | Tokcha: 295',
+  TRUE,
+  '2026/15-21, 2026/15-22, 2026/15-23 (+2 ta)',
+  0,
+  92168.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Chasnov  Applied Linear Algebra and Differential E... (15 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Chasnov  Applied Linear Algebra and Differential Equations, Hong Kong University of Science and Technology, LibreTexts',
+  'Jeffrey R',
+  'Matematika',
+  '97899430000296',
+  'Zal: 1 | Javon: A | Tokcha: 296',
+  TRUE,
+  '2026/15-26, 2026/15-27, 2026/15-28 (+12 ta)',
+  0,
+  16730.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Patreek Bhatia - Machine learning with Python Prin... (20 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Patreek Bhatia - Machine learning with Python Principles and practical techniqies. Cmabridge University Press',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000297',
+  'Zal: 1 | Javon: A | Tokcha: 297',
+  TRUE,
+  '2026/15-41, 2026/15-42, 2026/15-43 (+17 ta)',
+  0,
+  72677.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Cornelis van Kooten,
+Linda Voss. International
+Tra... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Cornelis van Kooten,
+Linda Voss. International
+Trade in Forest Products:
+Lumber Trade Disputes,
+Models and Examples',
+  'G',
+  'Huquqshunoslik',
+  '97899430000298',
+  'Zal: 1 | Javon: A | Tokcha: 298',
+  TRUE,
+  '2026/15-61, 2026/15-62, 2026/15-63 (+2 ta)',
+  0,
+  55704.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Stylistics:
+Theory and practice. Part
+I... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Stylistics:
+Theory and practice. Part
+I',
+  'Fabian, M',
+  'Huquqshunoslik',
+  '97899430000299',
+  'Zal: 1 | Javon: A | Tokcha: 299',
+  TRUE,
+  '2026/15-66, 2026/15-67, 2026/15-68 (+2 ta)',
+  0,
+  50828.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Methods
+of Teaching. Tashkent... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Methods
+of Teaching. Tashkent',
+  'Agzamova D.B',
+  'Pedagogika',
+  '97899430000300',
+  'Zal: 1 | Javon: A | Tokcha: 300',
+  TRUE,
+  '2026/15-71, 2026/15-72, 2026/15-73 (+2 ta)',
+  0,
+  63760.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Mankiw (2024). Principles of economics. 10th editi... (15 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Mankiw (2024). Principles of economics. 10th edition. Cengage Learning. Harvard University.',
+  'Grigory N',
+  'Jahon iqtisodiyoti',
+  '97899430000301',
+  'Zal: 1 | Javon: A | Tokcha: 301',
+  TRUE,
+  '2026/15-76, 2026/15-77, 2026/15-78 (+12 ta)',
+  0,
+  74390.0

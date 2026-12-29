@@ -1,0 +1,100 @@
+  336.713
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Хайдарова Нигинахон Шухрат кизи Преспееееетивы при... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Хайдарова Нигинахон Шухрат кизи Преспееееетивы применения финансовых технологий на финансовом рынке Узбекистана',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000177',
+  'Zal: 1 | Javon: A | Tokcha: 177',
+  TRUE,
+  '2026/8-31',
+  0,
+  336.76
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Nasimov Fazliddin Sirojevich Budjet tashkilotlarid... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Nasimov Fazliddin Sirojevich Budjet tashkilotlarida ichki auditni takomillashtirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000178',
+  'Zal: 1 | Javon: A | Tokcha: 178',
+  TRUE,
+  '2026/8-32',
+  0,
+  657.6
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Yuldashev Nuriddin Toshmurzayevich O''zbekistonda ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Yuldashev Nuriddin Toshmurzayevich O''zbekistonda hayot sug''urtasi salohiyatini oshrish va rivojlantirish yo''nalishlari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000179',
+  'Zal: 1 | Javon: A | Tokcha: 179',
+  TRUE,
+  '2026/8-33',
+  0,
+  336.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Умматов Бекзод Хамзаевич Совершенствование финансо... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Умматов Бекзод Хамзаевич Совершенствование финансово-кредитного  механизма  регулирования рынков высоколиквидной  и монопольной продукции',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000180',
+  'Zal: 1 | Javon: A | Tokcha: 180',
+  TRUE,
+  '2026/8-34, 2026/9-62',
+  0,
+  336.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Хalilov Bekzod Axmatovich   Korxonalarning axborot... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Хalilov Bekzod Axmatovich   Korxonalarning axborot xavfsizligini  ta''minlashda raqamli texnologiyalardan  foydalanish samaradorligini oshirish',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000181',
+  'Zal: 1 | Javon: A | Tokcha: 181',
+  TRUE,
+  '2026/8-35',
+  0,
+  336.71
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Muxtorov Boburmirzo Bahodir o''g''li  Raqamli plat... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Muxtorov Boburmirzo Bahodir o''g''li  Raqamli platformalarning xalqaro savdoga ta''siri',
+  'Noma''lum',
+  'Tarix',
+  '97899430000182',
+  'Zal: 1 | Javon: A | Tokcha: 182',
+  TRUE,
+  '2026/8-36',
+  0,
+  339.5
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Rasulov Doniyor Dilmurod o''g''li O''zbekistonda i... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Rasulov Doniyor Dilmurod o''g''li O''zbekistonda ipoteka kreditlarini moliyalashtirish mexanizmini takomillashtirish yo''llari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000183',
+  'Zal: 1 | Javon: A | Tokcha: 183',
+  TRUE,
+  '2026/8-37',
+  0,
+  336.77
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Xushvaqtov Nodirbek Nomoz o''g''li Raqamli transfo... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Xushvaqtov Nodirbek Nomoz o''g''li Raqamli transformatsiya va inson kapitalining banklar samaradorligiga ta''siri',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000184',

@@ -1,0 +1,100 @@
+Principles and Practical
+Techniques. 2025,
+Published by Cmabridge
+University Press.',
+  'Patreek Bhatia',
+  'Axborot texnologiyalari',
+  '97899430000329',
+  'Zal: 1 | Javon: A | Tokcha: 329',
+  TRUE,
+  '2026/18-1, 2026/18-2, 2026/18-3 (+17 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- “Full
+Stack Web Development”... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '“Full
+Stack Web Development”',
+  'Philip Ackermann',
+  'Axborot texnologiyalari',
+  '97899430000330',
+  'Zal: 1 | Javon: A | Tokcha: 330',
+  TRUE,
+  '2026/18-21, 2026/18-22, 2026/18-23 (+22 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Hernandez.
+Database Design for Mere
+Mortals® A Han... (9 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Hernandez.
+Database Design for Mere
+Mortals® A Hands-on
+Guide to Relational
+Database Design. 4th
+Edition.',
+  'Michael J',
+  'Huquqshunoslik',
+  '97899430000331',
+  'Zal: 1 | Javon: A | Tokcha: 331',
+  TRUE,
+  '2026/18-46, 2026/18-47, 2026/18-48 (+6 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Hernandez.
+Database Design for Mere
+Mortals® A Han... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Hernandez.
+Database Design for Mere
+Mortals® A Hands-on
+Guide to Relational
+Database Design.4th
+Edition.',
+  'Michael J',
+  'Huquqshunoslik',
+  '97899430000332',
+  'Zal: 1 | Javon: A | Tokcha: 332',
+  TRUE,
+  '2026/18-52',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Oscar Levin// Discrete Mathematics an open introdu... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Oscar Levin// Discrete Mathematics an open introduction fourth edition, CRC Press is an imprint of Taylor & Francis Group, LLC',
+  'Noma''lum',
+  'Matematika',
+  '97899430000333',
+  'Zal: 1 | Javon: A | Tokcha: 333',
+  TRUE,
+  '2026/18-56, 2026/18-57, 2026/18-58 (+7 ta)',
+  0,
+  73194.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Zemach (2009) Academic writing from paragraph to e... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Zemach (2009) Academic writing from paragraph to essay,
+Macmillan',
+  'Drothy E',
+  'Huquqshunoslik',
+  '97899430000334',
+  'Zal: 1 | Javon: A | Tokcha: 334',
+  TRUE,
+  '2026/18-66, 2026/18-67, 2026/18-68 (+2 ta)',
+  0,
+  56340.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Bruce E., Ron L.,Calculus.
+12e. Boston, USA.... (20 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Bruce E., Ron L.,Calculus.

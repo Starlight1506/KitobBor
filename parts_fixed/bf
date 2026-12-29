@@ -1,0 +1,100 @@
+  'Huquqshunoslik',
+  '97899430000238',
+  'Zal: 1 | Javon: A | Tokcha: 238',
+  TRUE,
+  '2026/10-70',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Korxonalar moliyaviy barqarorligini ta`minlashda p... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Korxonalar moliyaviy barqarorligini ta`minlashda pul oqimlarini boshqarish metodologiyasini takomillashtirish monografiya',
+  'Foziljonov I',
+  'Huquqshunoslik',
+  '97899430000239',
+  'Zal: 1 | Javon: A | Tokcha: 239',
+  TRUE,
+  '2026/10-71',
+  0,
+  45000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- P. Kurbanova  S. O. Sapayeva  Business english for... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'P. Kurbanova  S. O. Sapayeva  Business english for professionals',
+  'N',
+  'Ingliz tili',
+  '97899430000240',
+  'Zal: 1 | Javon: A | Tokcha: 240',
+  TRUE,
+  '2026/10-72',
+  0,
+  95000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- А. Юсупов Налоговое право Учебник... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'А. Юсупов Налоговое право Учебник',
+  'О',
+  'Huquqshunoslik',
+  '97899430000241',
+  'Zal: 1 | Javon: A | Tokcha: 241',
+  TRUE,
+  '2026/10-73',
+  0,
+  150000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Абдужаббор Обидов Сийрат... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Абдужаббор Обидов Сийрат',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000242',
+  'Zal: 1 | Javon: A | Tokcha: 242',
+  TRUE,
+  '2026/10-74',
+  0,
+  25000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- " Milliy qadriyatlar va ma''naviy merosning jamiya... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '" Milliy qadriyatlar va ma''naviy merosning jamiyati taraqqiyotidagi o`rni" mavzusidagi respublika ilmiy amaliy anjuman materiallar to`plami',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000243',
+  'Zal: 1 | Javon: A | Tokcha: 243',
+  TRUE,
+  '2026/10-75',
+  0,
+  150000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- "Tong yulduzi" yoritgan olam birinchi kitob... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '"Tong yulduzi" yoritgan olam birinchi kitob',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000244',
+  'Zal: 1 | Javon: A | Tokcha: 244',
+  TRUE,
+  '2026/10-76',
+  0,
+  250000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- "Тонг юлдузи" ёритган олам биринчи китоб... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '"Тонг юлдузи" ёритган олам биринчи китоб',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000245',
+  'Zal: 1 | Javon: A | Tokcha: 245',
+  TRUE,
+  '2026/10-77',
+  0,
+  250000.0
+) ON CONFLICT (barcode) DO NOTHING;
+

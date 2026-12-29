@@ -1,0 +1,100 @@
+  '2026/1-214, 2026/1-215, 2026/1-216 (+5 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Business law : textbook... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Business law : textbook',
+  'Tadjibaeva M',
+  'Huquqshunoslik',
+  '97899430000031',
+  'Zal: 1 | Javon: A | Tokcha: 31',
+  TRUE,
+  '2026/2-1, 2026/2-2, 2026/2-3 (+2 ta)',
+  0,
+  66600.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Qiyosiy konstitutsiyaviy huquq : darslik... (55 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Qiyosiy konstitutsiyaviy huquq : darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000032',
+  'Zal: 1 | Javon: A | Tokcha: 32',
+  TRUE,
+  '2026/2-6, 2026/2-7, 2026/2-8 (+52 ta)',
+  0,
+  109850.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Konstitutsiyaviy huquq : darslik... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Konstitutsiyaviy huquq : darslik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000033',
+  'Zal: 1 | Javon: A | Tokcha: 33',
+  TRUE,
+  '2026/2-11, 2026/2-12, 2026/2-13 (+2 ta)',
+  0,
+  177000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Mehnat huquqi (umumiy qism) testlar to''plami : o'... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Mehnat huquqi (umumiy qism) testlar to''plami : o''quv qo''llanma',
+  'Raximov M.A',
+  'Huquqshunoslik',
+  '97899430000034',
+  'Zal: 1 | Javon: A | Tokcha: 34',
+  TRUE,
+  '2026/2-16, 2026/2-17, 2026/2-18 (+2 ta)',
+  0,
+  43500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Giyohvandlik vositalari bilan bog''liq jinoyatlarn... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Giyohvandlik vositalari bilan bog''liq jinoyatlarni tergov qilish : o''quv qo''llanma',
+  'Baratov A.Sh',
+  'Huquqshunoslik',
+  '97899430000035',
+  'Zal: 1 | Javon: A | Tokcha: 35',
+  TRUE,
+  '2026/2-21, 2026/2-22, 2026/2-23 (+2 ta)',
+  0,
+  12300.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Fuqarolik jamiyati : o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Fuqarolik jamiyati : o''quv qo''llanma',
+  'Kenjayev A',
+  'Huquqshunoslik',
+  '97899430000036',
+  'Zal: 1 | Javon: A | Tokcha: 36',
+  TRUE,
+  '2026/2-26, 2026/2-27, 2026/2-28 (+2 ta)',
+  0,
+  105000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Shaxsga qarshi jinoyatlar : o''quv qo''llanma... (54 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Shaxsga qarshi jinoyatlar : o''quv qo''llanma',
+  'Otajonov A.A',
+  'Huquqshunoslik',
+  '97899430000037',
+  'Zal: 1 | Javon: A | Tokcha: 37',
+  TRUE,
+  '2026/2-31, 2026/2-32, 2026/2-33 (+51 ta)',
+  0,
+  77350.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Jinoyatlarni kvalifikatsiya qilish muammolari (max... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Jinoyatlarni kvalifikatsiya qilish muammolari (maxsus qism) : darslik',
+  'Salayev N.S',

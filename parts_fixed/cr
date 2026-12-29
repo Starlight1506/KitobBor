@@ -1,0 +1,100 @@
+  'Huquqshunoslik',
+  '97899430000491',
+  'Zal: 1 | Javon: A | Tokcha: 491',
+  TRUE,
+  '2026/40-1, 2026/40-2, 2026/40-3 (+97 ta)',
+  0,
+  5357143.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Ashyoviy huquqlar tizimi O`quv qo`llanma B. U. Kor... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Ashyoviy huquqlar tizimi O`quv qo`llanma B. U. Koryog`diyev',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000492',
+  'Zal: 1 | Javon: A | Tokcha: 492',
+  TRUE,
+  '2026/41-1, 2026/41-2, 2026/41-3 (+47 ta)',
+  0,
+  27200.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Qosimov Sud hokimiyatining konstitutsiyaviy asosla... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Qosimov Sud hokimiyatining konstitutsiyaviy asoslari  O`quv qo`llanma',
+  'B',
+  'Huquqshunoslik',
+  '97899430000493',
+  'Zal: 1 | Javon: A | Tokcha: 493',
+  TRUE,
+  '2026/41-51, 2026/41-52, 2026/41-53 (+47 ta)',
+  0,
+  25700.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- va boshq. Sud va huquqni muhofaza qiluvchi organla... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'va boshq. Sud va huquqni muhofaza qiluvchi organlar : darslik',
+  'Djurayev I.B',
+  'Huquqshunoslik',
+  '97899430000494',
+  'Zal: 1 | Javon: A | Tokcha: 494',
+  TRUE,
+  '2026/41-101, 2026/41-102, 2026/41-103 (+47 ta)',
+  0,
+  93800.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- T.  Xazratqulov Xalqaro xususiy huquqda kollizion ... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'T.  Xazratqulov Xalqaro xususiy huquqda kollizion normalari O`quv qo`llanma',
+  'O',
+  'Huquqshunoslik',
+  '97899430000495',
+  'Zal: 1 | Javon: A | Tokcha: 495',
+  TRUE,
+  '2026/42-1, 2026/42-2, 2026/42-3 (+47 ta)',
+  0,
+  28600.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Abdullayev  Ayrim  turdagi tergov harakatlarning  ... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Abdullayev  Ayrim  turdagi tergov harakatlarning  krinalistik taktikasi va texnologiyasi O`quv qo`llanma',
+  'R.K',
+  'Huquqshunoslik',
+  '97899430000496',
+  'Zal: 1 | Javon: A | Tokcha: 496',
+  TRUE,
+  '2026/42-51, 2026/42-52, 2026/42-53 (+47 ta)',
+  0,
+  31500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Киберправо : учебник... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Киберправо : учебник',
+  'Гулямов С',
+  'Axborot texnologiyalari',
+  '97899430000497',
+  'Zal: 1 | Javon: A | Tokcha: 497',
+  TRUE,
+  '2026/42-101, 2026/42-102, 2026/42-103 (+47 ta)',
+  0,
+  166500.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Niyozova, K. Hakimov, Sh. Xaydarov, D. Israilov Ma... (50 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Niyozova, K. Hakimov, Sh. Xaydarov, D. Israilov Ma''muriy  javobgarlik (Umumiy qism) Darslik',
+  'S',
+  'Huquqshunoslik',
+  '97899430000498',
+  'Zal: 1 | Javon: A | Tokcha: 498',
+  TRUE,
+  '2026/43-1, 2026/43-2, 2026/43-3 (+47 ta)',
+  0,
+  30000.0
+) ON CONFLICT (barcode) DO NOTHING;
+

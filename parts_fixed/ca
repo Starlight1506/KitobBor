@@ -1,0 +1,100 @@
+  'J',
+  'Axborot texnologiyalari',
+  '97899430000369',
+  'Zal: 1 | Javon: A | Tokcha: 369',
+  TRUE,
+  '2026/21-26, 2026/21-27, 2026/21-28 (+22 ta)',
+  0,
+  209664.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Rixsiboyev Transport - logistika tizimining iqtiso... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Rixsiboyev Transport - logistika tizimining iqtisodiy mexanizmini takomillashtirish. Monografiya',
+  'N.A',
+  'Huquqshunoslik',
+  '97899430000370',
+  'Zal: 1 | Javon: A | Tokcha: 370',
+  TRUE,
+  '2026/21-51, 2026/21-52, 2026/21-53 (+22 ta)',
+  0,
+  231840.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- NISHANOV SARVAR
+YULDIBOY O’G’LI
+YOLG’ON VA ALDOV
+P... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'NISHANOV SARVAR
+YULDIBOY O’G’LI
+YOLG’ON VA ALDOV
+PSIXOLOGIYASINI
+FENOMENOLOGIK
+XUSUSIYATLARI
+Monografiya',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000371',
+  'Zal: 1 | Javon: A | Tokcha: 371',
+  TRUE,
+  '2026/21-76, 2026/21-77, 2026/21-78 (+22 ta)',
+  0,
+  209664.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- BOBOKULOV
+SHOXNAZAR
+OCHILOVICH    BARQAROR
+RIVOJLA... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'BOBOKULOV
+SHOXNAZAR
+OCHILOVICH    BARQAROR
+RIVOJLANISH
+SHAROITIDA YERLARNI
+MUHOFAZA QILISH VA
+ULARDAN
+FOYDALANISHNI
+HUQUQIY TARTIBGA
+SOLISHNING DOLZARB
+MASALALARI
+MONOGRAFIYA',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000372',
+  'Zal: 1 | Javon: A | Tokcha: 372',
+  TRUE,
+  '2026/22-1, 2026/22-2, 2026/22-3 (+22 ta)',
+  0,
+  342720.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Z.О‘LMАSХО‘JАYEV   FАLSАFА DARSLIK... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Z.О‘LMАSХО‘JАYEV   FАLSАFА DARSLIK',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000373',
+  'Zal: 1 | Javon: A | Tokcha: 373',
+  TRUE,
+  '2026/22-26, 2026/22-27, 2026/22-28 (+22 ta)',
+  0,
+  356832.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- O‘LMASXO‘JAYEV  N.Q. XUSANOVA FАLSАFА (2-qism) О‘Q... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'O‘LMASXO‘JAYEV  N.Q. XUSANOVA FАLSАFА (2-qism) О‘QUV QО‘LLАNMА',
+  'Z.A',
+  'Huquqshunoslik',
+  '97899430000374',
+  'Zal: 1 | Javon: A | Tokcha: 374',
+  TRUE,
+  '2026/22-51, 2026/22-52, 2026/22-53 (+22 ta)',
+  0,
+  209664.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- А.  Улмасхужаев , К. У. Саидова ФИЛОСОФИЯ учебник... (25 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (

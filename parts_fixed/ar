@@ -1,0 +1,100 @@
+  '2026/6-51, 2026/6-52, 2026/6-53 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- E. Delov Masofaviy ta`lim texnologiyalari  (o`zbek... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'E. Delov Masofaviy ta`lim texnologiyalari  (o`zbek,rus, ingliz)',
+  'T',
+  'Ingliz tili',
+  '97899430000131',
+  'Zal: 1 | Javon: A | Tokcha: 131',
+  TRUE,
+  '2026/6-56, 2026/6-57, 2026/6-58 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Sh. Xorijiy mamlakatlar lingvistik nazariyasi... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Sh. Xorijiy mamlakatlar lingvistik nazariyasi',
+  'Turayeva U',
+  'Huquqshunoslik',
+  '97899430000132',
+  'Zal: 1 | Javon: A | Tokcha: 132',
+  TRUE,
+  '2026/6-61, 2026/6-62, 2026/6-63 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Kunisheva N. Geosiyosat asoslari... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Kunisheva N. Geosiyosat asoslari',
+  'Raxmatullayev A',
+  'Huquqshunoslik',
+  '97899430000133',
+  'Zal: 1 | Javon: A | Tokcha: 133',
+  TRUE,
+  '2026/6-66, 2026/6-67, 2026/6-68 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Yo`ldoshev ,   S. Muhamedova,  O`. Sharipova, R. M... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Yo`ldoshev ,   S. Muhamedova,  O`. Sharipova, R. Majidova  Tilshunoslik asoslari',
+  'I',
+  'Ona tili va adabiyot',
+  '97899430000134',
+  'Zal: 1 | Javon: A | Tokcha: 134',
+  TRUE,
+  '2026/6-76, 2026/6-77, 2026/6-78 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Tolipov O`tkir Pedagogik texnologiyalar va pedagog... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Tolipov O`tkir Pedagogik texnologiyalar va pedagogik mahorat: o''quv qo''llanma',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000135',
+  'Zal: 1 | Javon: A | Tokcha: 135',
+  TRUE,
+  '2026/6-81, 2026/6-82, 2026/6-83 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Kompyuter grafikasi: o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Kompyuter grafikasi: o''quv qo''llanma',
+  'Nuraliyev F.M',
+  'Huquqshunoslik',
+  '97899430000136',
+  'Zal: 1 | Javon: A | Tokcha: 136',
+  TRUE,
+  '2026/6-86, 2026/6-87, 2026/6-88 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Tarmoq xavfsizligi: o''quv qo''llanma... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Tarmoq xavfsizligi: o''quv qo''llanma',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000137',
+  'Zal: 1 | Javon: A | Tokcha: 137',
+  TRUE,
+  '2026/6-91, 2026/6-92, 2026/6-93 (+2 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Методика преподавания русского языка: учебное посо... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Методика преподавания русского языка: учебное пособие',
+  'Noma''lum',

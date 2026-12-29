@@ -1,0 +1,100 @@
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Tursunov Fariddin Mustafoyevich   Masofaviy  bank ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Tursunov Fariddin Mustafoyevich   Masofaviy  bank xizmatlari samaradorligini ta`minlash yo`llari',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000200',
+  'Zal: 1 | Javon: A | Tokcha: 200',
+  TRUE,
+  '2026/9-63',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Нурия Челлен Қалб иффати... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Нурия Челлен Қалб иффати',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000201',
+  'Zal: 1 | Javon: A | Tokcha: 201',
+  TRUE,
+  '2026/10-1',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Агата Кристи Шарқий экспрессдаги қотиллик... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Агата Кристи Шарқий экспрессдаги қотиллик',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000202',
+  'Zal: 1 | Javon: A | Tokcha: 202',
+  TRUE,
+  '2026/10-2',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Lev Nikolay Tolstoy Urush va Tinchlik... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Lev Nikolay Tolstoy Urush va Tinchlik',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000203',
+  'Zal: 1 | Javon: A | Tokcha: 203',
+  TRUE,
+  '2026/10-3',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Убайдулла Мингбоев Покланиш палласи... (3 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Убайдулла Мингбоев Покланиш палласи',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000204',
+  'Zal: 1 | Javon: A | Tokcha: 204',
+  TRUE,
+  '2026/10-4, 2026/10-5, 2026/10-6',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Axunova Gulchehra Nazarovna Shamsiyeva Nargizaxon ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Axunova Gulchehra Nazarovna Shamsiyeva Nargizaxon Nosirxo`ja qizi Global marketing',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000205',
+  'Zal: 1 | Javon: A | Tokcha: 205',
+  TRUE,
+  '2026/10-9',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- P. Kurbanova The economist`s world... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'P. Kurbanova The economist`s world',
+  'N',
+  'Huquqshunoslik',
+  '97899430000206',
+  'Zal: 1 | Javon: A | Tokcha: 206',
+  TRUE,
+  '2026/10-10',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- The Warsaw East Law... (2 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'The Warsaw East Law',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000207',
+  'Zal: 1 | Javon: A | Tokcha: 207',

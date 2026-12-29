@@ -1,0 +1,100 @@
+ Daniel Kahneman',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000439',
+  'Zal: 1 | Javon: A | Tokcha: 439',
+  TRUE,
+  '2026/25-57',
+  0,
+  265000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Studying Law  
+​ Simon Askey & Ian McLeod  
+​ Four... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Studying Law  
+​ Simon Askey & Ian McLeod  
+​ Fourth Edition (Macmillan Study Skills)',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000440',
+  'Zal: 1 | Javon: A | Tokcha: 440',
+  TRUE,
+  '2026/25-58',
+  0,
+  580000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Transnational Management: Text and Cases in Cross-... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Transnational Management: Text and Cases in Cross-Border Management  
+​Christopher A. Bartlett & Paul W. Beamish  
+​ Eighth Edition',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000441',
+  'Zal: 1 | Javon: A | Tokcha: 441',
+  TRUE,
+  '2026/25-59',
+  0,
+  893000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- ​The Cambridge Handbook of Consumer Psychology  
+​... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '​The Cambridge Handbook of Consumer Psychology  
+​ Cait Lamberton, Derek D. Rucker and Stephen A. Spiller  
+​ Second Edition',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000442',
+  'Zal: 1 | Javon: A | Tokcha: 442',
+  TRUE,
+  '2026/25-60',
+  0,
+  950000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Routledge Handbook of Contemporary Central Asia  
+... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Routledge Handbook of Contemporary Central Asia  
+ Rico Isaacs and Erica Marat  
+​Routledge Handbooks',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000443',
+  'Zal: 1 | Javon: A | Tokcha: 443',
+  TRUE,
+  '2026/25-61',
+  0,
+  760000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- ​Essentials of Organizational Behavior  
+​ Stephen... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '​Essentials of Organizational Behavior  
+​ Stephen P. Robbins, Timothy A. Judge  
+​ Sixteenth Edition Global Edition',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000444',
+  'Zal: 1 | Javon: A | Tokcha: 444',
+  TRUE,
+  '2026/25-62',
+  0,
+  1420000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Java™ How to Program: Late Objects  
+ Paul Deitel,... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Java™ How to Program: Late Objects  
+ Paul Deitel, Harvey Deitel  
+​Eleventh Edition Global Edition',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000445',

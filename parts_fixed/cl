@@ -1,0 +1,100 @@
+  'Zal: 1 | Javon: A | Tokcha: 445',
+  TRUE,
+  '2026/25-63',
+  0,
+  1690000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Economics of Healthcare  A Brief Introduction  
+​A... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Economics of Healthcare  A Brief Introduction  
+​Andrew Friedson',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000446',
+  'Zal: 1 | Javon: A | Tokcha: 446',
+  TRUE,
+  '2026/25-64',
+  0,
+  625000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- International Business Strategy Rethinking the Fou... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'International Business Strategy Rethinking the Foundations of Global Corporate Success  
+​ Alain Verbeke and I. H. Ian Lee  
+​ Third Edition',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000447',
+  'Zal: 1 | Javon: A | Tokcha: 447',
+  TRUE,
+  '2026/25-65',
+  0,
+  805000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Marketing  An IntroductionGary Armstrong, Philip K... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Marketing  An IntroductionGary Armstrong, Philip Kotler, Sridhar Balasubramanian16th Edition (Global Edition)',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000448',
+  'Zal: 1 | Javon: A | Tokcha: 448',
+  TRUE,
+  '2026/25-66',
+  0,
+  1620000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Supply Chain Management: Strategy, Planning, and O... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Supply Chain Management: Strategy, Planning, and Operation Sunil Chopra  7th Edition (Global Edition',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000449',
+  'Zal: 1 | Javon: A | Tokcha: 449',
+  TRUE,
+  '2026/25-67',
+  0,
+  1210000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Czinkota, Ilkka A. Ronkainen, Suraksha Gupta 9th E... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Czinkota, Ilkka A. Ronkainen, Suraksha Gupta 9th Edition',
+  'International Business  Michael R',
+  'Jahon iqtisodiyoti',
+  '97899430000450',
+  'Zal: 1 | Javon: A | Tokcha: 450',
+  TRUE,
+  '2026/25-68',
+  0,
+  893000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Data Analysis for Business, Economics, and Policy ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Data Analysis for Business, Economics, and Policy  Gábor Békés, Gábor Kézd',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000451',
+  'Zal: 1 | Javon: A | Tokcha: 451',
+  TRUE,
+  '2026/25-69',
+  0,
+  895000.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Natural Resource Economics: Analysis, Theory, and ... (1 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Natural Resource Economics: Analysis, Theory, and Applications Jon M. Conrad, Daniel Rondeau',
+  'Noma''lum',
+  'Jahon iqtisodiyoti',
+  '97899430000452',
+  'Zal: 1 | Javon: A | Tokcha: 452',
+  TRUE,
+  '2026/25-70',
+  0,
+  770000.0

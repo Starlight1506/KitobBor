@@ -1,0 +1,100 @@
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Evans Virginia Information technology... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Evans Virginia Information technology',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000302',
+  'Zal: 1 | Javon: A | Tokcha: 302',
+  TRUE,
+  '2026/15-91, 2026/15-92, 2026/15-93 (+7 ta)',
+  0,
+  70332.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Keying Ye Ronald E.
+Walpole, Raymond H.
+Myers, Sha... (30 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Keying Ye Ronald E.
+Walpole, Raymond H.
+Myers, Sharon L. Myers 
+Probability and Statistics
+for Engineers and
+Scientists, Updated 9th
+Edition, by Pearson (2024,
+Pearson) - libgen.li',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000303',
+  'Zal: 1 | Javon: A | Tokcha: 303',
+  TRUE,
+  '2026/16-1, 2026/16-2, 2026/16-3 (+27 ta)',
+  0,
+  0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- А., Ветров И.
+А. - Электроника и
+схемотехника. Ч. ... (5 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'А., Ветров И.
+А. - Электроника и
+схемотехника. Ч. 1_
+Электроника (2022,
+Балтийский
+федеральный
+университет им.
+И.Канта).',
+  'Горбачев А',
+  'Huquqshunoslik',
+  '97899430000304',
+  'Zal: 1 | Javon: A | Tokcha: 304',
+  TRUE,
+  '2026/16-31, 2026/16-32, 2026/16-33 (+2 ta)',
+  0,
+  27260.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Douglas Comer 
+Essentials of Computer
+Architecture... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Douglas Comer 
+Essentials of Computer
+Architecture (2024).',
+  'Noma''lum',
+  'Axborot texnologiyalari',
+  '97899430000305',
+  'Zal: 1 | Javon: A | Tokcha: 305',
+  TRUE,
+  '2026/16-36, 2026/16-37, 2026/16-38 (+7 ta)',
+  0,
+  72452.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- Fundamentals of Busines... (10 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  'Fundamentals of Busines',
+  'Noma''lum',
+  'Huquqshunoslik',
+  '97899430000306',
+  'Zal: 1 | Javon: A | Tokcha: 306',
+  TRUE,
+  '2026/16-46, 2026/16-47, 2026/16-48 (+7 ta)',
+  0,
+  120868.0
+) ON CONFLICT (barcode) DO NOTHING;
+
+-- 2023. A Graduate
+Course in Applied
+Cryptography (V... (20 nusxa)
+INSERT INTO books (title, author, category, barcode, location, available, inventory_number, pages, price) VALUES (
+  '2023. A Graduate
+Course in Applied
+Cryptography (Version
+0.6). Available at
+https://cryptobook.us.',
+  'Boneh, Dan, and Victor
+Shoup',
