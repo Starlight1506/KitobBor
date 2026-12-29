@@ -558,7 +558,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <span class="text-sm font-medium text-slate-600 group-hover:text-navy" data-i18n="filter_top_rated">Top reyting (4.8+)</span>
 </label>
 </div>
-<button type="button" onclick="resetFilters()" class="mt-4 text-xs font-bold text-gold-dark hover:text-navy underline underline-offset-4 transition-colors">Filtrlarni tozalash</button>
+<button type="button" onclick="resetFilters()" class="mt-4 text-xs font-bold text-gold-dark hover:text-navy underline underline-offset-4 transition-colors" data-i18n="clear_filters">Filtrlarni tozalash</button>
 </div>
 </aside>
 <section class="flex-1 w-full">
@@ -596,7 +596,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <button type="button" onclick="switchView('cabinet')" class="w-full py-2.5 rounded-full bg-navy hover:bg-navy-dark text-white text-xs font-bold transition-colors">Kabinetda koʼrish</button>
 </div>
 <div id="widget-no-res" class="space-y-3">
-<p class="text-xs text-slate-500 leading-relaxed">Hozircha faol bron yoʼq. Kitobni bron qilganingizda 2 soatlik jonli taymer shu yerda ishga tushadi.</p>
+<p class="text-xs text-slate-500 leading-relaxed" data-i18n="no_res_text">Hozircha faol bron yoʼq. Kitobni bron qilganingizda 2 soatlik jonli taymer shu yerda ishga tushadi.</p>
 <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center gap-2.5">
 <div class="w-8 h-8 rounded-lg bg-navy text-gold-light flex items-center justify-center shrink-0">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg>
@@ -1209,7 +1209,7 @@ document.getElementById("category-list").innerHTML = CATEGORIES.map(cat => {
 const count = cat.id === "all" ? state.books.length : state.books.filter(b => b.category === cat.id).length;
 const active = state.selectedCategory === cat.id;
 return `<li><button type="button" onclick="selectCategory('${cat.id.replace(/'/g, "\\'")}')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-sm font-semibold transition-all ${active ? 'bg-navy text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50 hover:text-navy'}">
-<span class="flex items-center gap-2.5 truncate"><svg class="w-4 h-4 shrink-0 ${active ? 'text-gold-light' : 'text-navy/60'}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="${cat.icon}"/></svg><span class="truncate">${translateLabel(cat.id === "all" ? "all" : "cat_" + cat.id, cat.label)}</span></span>
+<span class="flex items-center gap-2.5 truncate"><svg class="w-4 h-4 shrink-0 ${active ? 'text-gold-light' : 'text-navy/60'}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="${cat.icon}"/></svg><span class="truncate">${translateLabel(cat.id === "all" ? "all" : cat.id, cat.label)}</span></span>
 <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${active ? 'bg-white/15 text-gold-light' : 'bg-slate-100 text-slate-500'}">${count}</span></button></li>`;
 }).join("");
 }
@@ -1272,7 +1272,7 @@ return mCat && mQ && mAv && mTop;
 if (sortBy === "alpha") list.sort((a, b) => a.title.localeCompare(b.title));
 else if (sortBy === "available") list.sort((a, b) => Number(b.is_available) - Number(a.is_available));
 else list.sort((a, b) => b.rating - a.rating);
-document.getElementById("catalog-count").textContent = `${list.length} ta kitob`;
+document.getElementById("catalog-count").textContent = `${list.length} ${translateLabel("catalog_books","ta kitob")}`;
 if (list.length === 0) { grid.innerHTML = ""; empty.classList.remove("hidden"); return; }
 empty.classList.add("hidden");
 grid.innerHTML = list.map((book, idx) => {
@@ -1286,24 +1286,24 @@ const available = book.available_copies !== undefined ? book.available_copies : 
 const isActuallyAvailable = available > 0;
 
 const statusHtml = isActuallyAvailable
-? `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>Mavjud</span>`
+? `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>${translateLabel("status_available","Mavjud")}</span>`
 : (mine ? `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-gold-pale text-gold-dark border border-gold/40 text-[11px] font-bold"><span class="w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>Bron qilingan</span>`
-: `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[11px] font-bold"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span><span data-i18n="status_reserved">Band</span></span>`);
+: `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[11px] font-bold"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>${translateLabel("status_reserved","Band")}</span>`);
 
 let actionBtn;
 if (isActuallyAvailable) {
-actionBtn = `<button type="button" onclick="reserveBook(${book.id})" class="w-full py-2.5 rounded-full ${goldCover ? 'bg-gold hover:bg-gold-dark' : 'bg-navy hover:bg-navy-dark'} text-white text-xs sm:text-sm font-bold shadow-xs transition-all active:scale-95">Bron qilish</button>`;
+actionBtn = `<button type="button" onclick="reserveBook(${book.id})" class="w-full py-2.5 rounded-full ${goldCover ? 'bg-gold hover:bg-gold-dark' : 'bg-navy hover:bg-navy-dark'} text-white text-xs sm:text-sm font-bold shadow-xs transition-all active:scale-95">${translateLabel("btn_reserve","Bron qilish")}</button>`;
 } else if (mine) {
-actionBtn = `<button type="button" onclick="cancelReservation(${book.id})" class="w-full py-2.5 rounded-full border-2 border-rose-500 text-rose-600 hover:bg-rose-500 hover:text-white text-xs sm:text-sm font-bold transition-all">Bronni bekor qilish</button>`;
+actionBtn = `<button type="button" onclick="cancelReservation(${book.id})" class="w-full py-2.5 rounded-full border-2 border-rose-500 text-rose-600 hover:bg-rose-500 hover:text-white text-xs sm:text-sm font-bold transition-all">${translateLabel("btn_cancel_reserve","Bronni bekor qilish")}</button>`;
 } else {
 const inQueue = state.myQueue.find(q => q.book_id === book.id);
 if (inQueue) {
 actionBtn = `<button type="button" onclick="leaveQueue(${book.id})" class="w-full py-2.5 rounded-full bg-amber-100 hover:bg-amber-200 text-amber-800 text-xs sm:text-sm font-bold transition-colors">🔔 Navbatda (${inQueue.position}) - Çiqish</button>`;
 } else {
-actionBtn = `<button type="button" onclick="joinQueue(${book.id})" class="w-full py-2.5 rounded-full bg-blue-100 hover:bg-blue-200 text-blue-800 text-xs sm:text-sm font-bold transition-colors">📋 Navbatga yozilish</button>`;
+actionBtn = `<button type="button" onclick="joinQueue(${book.id})" class="w-full py-2.5 rounded-full bg-blue-100 hover:bg-blue-200 text-blue-800 text-xs sm:text-sm font-bold transition-colors">📋 ${translateLabel("btn_join_queue","Navbatga yozilish")}</button>`;
 }
 }
-const readBtn = `<button type="button" onclick="openBookReader(${book.id})" class="w-full mt-2 py-2 rounded-full bg-white border-2 border-navy text-navy hover:bg-navy hover:text-white text-xs sm:text-sm font-bold transition-all">📖 Read</button>`;
+const readBtn = `<button type="button" onclick="openBookReader(${book.id})" class="w-full mt-2 py-2 rounded-full bg-white border-2 border-navy text-navy hover:bg-navy hover:text-white text-xs sm:text-sm font-bold transition-all">📖 ${translateLabel("btn_read","Read")}</button>`;
 const availabilityHtml = getAvailabilityHtml(book);
 
 if (state.layout === "list") {
@@ -1348,7 +1348,7 @@ document.getElementById("book-detail-body").innerHTML = `
 </div>
 ${getAvailabilityHtml(book)}
 <div class="pt-2 flex flex-wrap gap-3 justify-center sm:justify-start">
-${book.is_available ? `<button type="button" onclick="closeBookDetailModal(); reserveBook(${book.id})" class="px-7 py-3 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-bold shadow-soft transition-all">2 soatga bron qilish</button>` : (mine ? `<button type="button" onclick="closeBookDetailModal(); cancelReservation(${book.id})" class="px-7 py-3 rounded-full border-2 border-rose-500 text-rose-600 hover:bg-rose-500 hover:text-white text-sm font-bold transition-all">Bronni bekor qilish</button>` : `<span class="px-5 py-2.5 rounded-full bg-rose-50 text-rose-700 text-sm font-bold">Hozirda band qilingan</span>`)}
+${book.is_available ? `<button type="button" onclick="closeBookDetailModal(); reserveBook(${book.id})" class="px-7 py-3 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-bold shadow-soft transition-all">2 soatga bron qilish</button>` : (mine ? `<button type="button" onclick="closeBookDetailModal(); cancelReservation(${book.id})" class="px-7 py-3 rounded-full border-2 border-rose-500 text-rose-600 hover:bg-rose-500 hover:text-white text-sm font-bold transition-all">${translateLabel("btn_cancel_reserve","Bronni bekor qilish")}</button>` : `<span class="px-5 py-2.5 rounded-full bg-rose-50 text-rose-700 text-sm font-bold">Hozirda band qilingan</span>`)}
 <button type="button" onclick="openBookReader(${book.id})" class="px-7 py-3 rounded-full bg-white border-2 border-navy text-navy hover:bg-navy hover:text-white text-sm font-bold transition-all">📖 PDF Oqish</button>
 <button type="button" onclick="closeBookDetailModal()" class="px-5 py-3 rounded-full border border-slate-200 text-sm font-semibold text-slate-600 hover:bg-slate-50">Yopish</button>
 </div>
@@ -1474,7 +1474,7 @@ else if (role === "super_admin") roleText = "Super Admin";
 document.getElementById("nav-user-role").textContent = roleText;
 document.getElementById("dropdown-fullname").textContent = fullName;
 document.getElementById("dropdown-username").textContent = `@${state.user.username}`;
-heroAuth.textContent = "Mening kabinetim";
+heroAuth.textContent = translateLabel("nav_cabinet","Mening kabinetim");
 const isAdmin = role === "admin" || role === "super_admin";
 navAdmin.classList.toggle("hidden", !isAdmin);
 navAdmin.classList.toggle("inline-flex", isAdmin);
@@ -2095,100 +2095,61 @@ function toggleLangDropdown() {
 // ===== I18N TRANSLATIONS =====
 const translations = {
   uz: {
-    nav_home: "Bosh sahifa",
-    nav_catalog: "Katalog",
-    nav_cabinet: "Mening kabinetim",
-    nav_admin: "Admin Panel",
-    btn_login: "Kirish",
-    btn_logout: "Chiqish",
-    hero_badge: "Universitet Smart Kutubxonasi · NFC 3 soniyada",
-    hero_title_2: "ga Xush Kelibsiz",
+    nav_home: "Bosh sahifa", nav_catalog: "Katalog", nav_cabinet: "Mening kabinetim", nav_admin: "Admin Panel",
+    btn_login: "Kirish", btn_logout: "Chiqish",
+    hero_badge: "Universitet Smart Kutubxonasi · NFC 3 soniyada", hero_title_2: "ga Xush Kelibsiz",
     hero_search_placeholder: "Kitob nomi, muallif, ISBN yoki kategoriya...",
-    btn_browse: "Katalogni ko'rish",
-    btn_university: "Universitet kirishi",
-    catalog_title: "Raqamli Kutubxona Katalogi",
-    catalog_found: "Topildi:",
-    catalog_books: "ta kitob",
-    catalog_sort: "Saralash:",
-    sort_popular: "Ommabop",
-    sort_alpha: "Alifbo bo'yicha",
-    sort_available: "Mavjudlari oldin",
-    categories_title: "KATEGORIYALAR",
-    all: "Barchasi",
-    filter_available: "Faqat mavjudlari",
-    filter_top_rated: "Top reyting (4.8+)",
-    status_available: "Mavjud",
-    status_reserved: "Band",
-    nfc_title: "Faol bron va NFC",
-    nfc_feature: "NFC karta orqali kutubxonada 3 soniyada olib ketish",
-    nfc_bind: "📡 NFC karta bog'lash",
-    active_reservations: "Faol bron qilingan kitoblar",
-    availability: "Mavjudlik",
-    scanner: "Skaner"
+    btn_browse: "Katalogni ko'rish", btn_university: "Universitet kirishi",
+    catalog_title: "Raqamli Kutubxona Katalogi", catalog_found: "Topildi:", catalog_books: "ta kitob", catalog_sort: "Saralash:",
+    sort_popular: "Ommabop", sort_alpha: "Alifbo bo'yicha", sort_available: "Mavjudlari oldin",
+    categories_title: "KATEGORIYALAR", all: "Barchasi",
+    filter_available: "Faqat mavjudlari", filter_top_rated: "Top reyting (4.8+)", clear_filters: "Filtrlarni tozalash",
+    status_available: "Mavjud", status_reserved: "Band",
+    nfc_title: "Faol bron va NFC", nfc_feature: "NFC karta orqali kutubxonada 3 soniyada olib ketish",
+    nfc_bind: "📡 NFC karta bog'lash", active_reservations: "Faol bron qilingan kitoblar", availability: "Mavjudlik",
+    scanner: "Skaner", no_res_text: "Hozircha faol bron yo'q. Kitobni bron qilganingizda 2 soatlik jonli taymer shu yerda ishga tushadi.",
+    btn_reserve: "Bron qilish", btn_cancel_reserve: "Bronni bekor qilish", btn_join_queue: "Navbatga yozilish", btn_read: "Read",
+    "Axborot texnologiyalari": "IT va Dasturlash", "Matematika": "Matematika", "Fizika": "Fizika", "Kimyo": "Kimyo",
+    "Biologiya": "Biologiya", "Jahon iqtisodiyoti": "Iqtisodiyot", "Huquqshunoslik": "Huquq", "Pedagogika": "Pedagogika",
+    "Ona tili va adabiyot": "Adabiyot", "Ingliz tili": "Ingliz tili", "Tarix": "Tarix", "Falsafa": "Falsafa", "Badiiy adabiyot": "Badiiy"
   },
   ru: {
-    nav_home: "Главная",
-    nav_catalog: "Каталог",
-    nav_cabinet: "Мой кабинет",
-    nav_admin: "Панель админа",
-    btn_login: "Войти",
-    btn_logout: "Выйти",
-    hero_badge: "Университетская Смарт Библиотека · NFC за 3 секунды",
-    hero_title_2: "Добро пожаловать",
+    nav_home: "Главная", nav_catalog: "Каталог", nav_cabinet: "Мой кабинет", nav_admin: "Панель админа",
+    btn_login: "Войти", btn_logout: "Выйти",
+    hero_badge: "Университетская Смарт Библиотека · NFC за 3 секунды", hero_title_2: "Добро пожаловать",
     hero_search_placeholder: "Название книги, автор, ISBN или категория...",
-    btn_browse: "Смотреть каталог",
-    btn_university: "Вход для университета",
-    catalog_title: "Цифровая Библиотека",
-    catalog_found: "Найдено:",
-    catalog_books: "книг",
-    catalog_sort: "Сортировка:",
-    sort_popular: "Популярные",
-    sort_alpha: "По алфавиту",
-    sort_available: "Сначала доступные",
-    categories_title: "КАТЕГОРИИ",
-    all: "Все",
-    filter_available: "Только доступные",
-    filter_top_rated: "Топ рейтинг (4.8+)",
-    status_available: "Доступно",
-    status_reserved: "Занято",
-    nfc_title: "Активное бронирование и NFC",
-    nfc_feature: "Забирайте книги через NFC карту за 3 секунды",
-    nfc_bind: "📡 Привязать NFC карту",
-    active_reservations: "Активные бронирования",
-    availability: "Доступность",
-    scanner: "Сканер"
+    btn_browse: "Смотреть каталог", btn_university: "Вход для университета",
+    catalog_title: "Цифровая Библиотека", catalog_found: "Найдено:", catalog_books: "книг", catalog_sort: "Сортировка:",
+    sort_popular: "Популярные", sort_alpha: "По алфавиту", sort_available: "Сначала доступные",
+    categories_title: "КАТЕГОРИИ", all: "Все",
+    filter_available: "Только доступные", filter_top_rated: "Топ рейтинг (4.8+)", clear_filters: "Сбросить фильтры",
+    status_available: "Доступно", status_reserved: "Занято",
+    nfc_title: "Активное бронирование и NFC", nfc_feature: "Забирайте книги через NFC карту за 3 секунды",
+    nfc_bind: "📡 Привязать NFC карту", active_reservations: "Активные бронирования", availability: "Доступность",
+    scanner: "Сканер", no_res_text: "Пока нет активных бронирований. При бронировании книги здесь запустится 2-часовой таймер.",
+    btn_reserve: "Забронировать", btn_cancel_reserve: "Отменить бронь", btn_join_queue: "В очередь", btn_read: "Читать",
+    "Axborot texnologiyalari": "ИТ и программирование", "Matematika": "Математика", "Fizika": "Физика", "Kimyo": "Химия",
+    "Biologiya": "Биология", "Jahon iqtisodiyoti": "Экономика", "Huquqshunoslik": "Юриспруденция", "Pedagogika": "Педагогика",
+    "Ona tili va adabiyot": "Литература", "Ingliz tili": "Английский язык", "Tarix": "История", "Falsafa": "Философия", "Badiiy adabiyot": "Художественная"
   },
   en: {
-    nav_home: "Home",
-    nav_catalog: "Catalog",
-    nav_cabinet: "My Cabinet",
-    nav_admin: "Admin Panel",
-    btn_login: "Sign In",
-    btn_logout: "Sign Out",
-    hero_badge: "University Smart Library · NFC in 3 seconds",
-    hero_title_2: "Welcome",
+    nav_home: "Home", nav_catalog: "Catalog", nav_cabinet: "My Cabinet", nav_admin: "Admin Panel",
+    btn_login: "Sign In", btn_logout: "Sign Out",
+    hero_badge: "University Smart Library · NFC in 3 seconds", hero_title_2: "Welcome",
     hero_search_placeholder: "Book title, author, ISBN or category...",
-    btn_browse: "Browse Catalog",
-    btn_university: "University Login",
-    catalog_title: "Digital Library Catalog",
-    catalog_found: "Found:",
-    catalog_books: "books",
-    catalog_sort: "Sort:",
-    sort_popular: "Popular",
-    sort_alpha: "Alphabetical",
-    sort_available: "Available first",
-    categories_title: "CATEGORIES",
-    all: "All",
-    filter_available: "Available only",
-    filter_top_rated: "Top rated (4.8+)",
-    status_available: "Available",
-    status_reserved: "Reserved",
-    nfc_title: "Active Reservation & NFC",
-    nfc_feature: "Pick up books via NFC card in 3 seconds",
-    nfc_bind: "📡 Bind NFC card",
-    active_reservations: "Active Reservations",
-    availability: "Availability",
-    scanner: "Scanner"
+    btn_browse: "Browse Catalog", btn_university: "University Login",
+    catalog_title: "Digital Library Catalog", catalog_found: "Found:", catalog_books: "books", catalog_sort: "Sort:",
+    sort_popular: "Popular", sort_alpha: "Alphabetical", sort_available: "Available first",
+    categories_title: "CATEGORIES", all: "All",
+    filter_available: "Available only", filter_top_rated: "Top rated (4.8+)", clear_filters: "Clear filters",
+    status_available: "Available", status_reserved: "Reserved",
+    nfc_title: "Active Reservation & NFC", nfc_feature: "Pick up books via NFC card in 3 seconds",
+    nfc_bind: "📡 Bind NFC card", active_reservations: "Active Reservations", availability: "Availability",
+    scanner: "Scanner", no_res_text: "No active reservations yet. When you reserve a book, a 2-hour live timer starts here.",
+    btn_reserve: "Reserve", btn_cancel_reserve: "Cancel reservation", btn_join_queue: "Join queue", btn_read: "Read",
+    "Axborot texnologiyalari": "IT & Programming", "Matematika": "Mathematics", "Fizika": "Physics", "Kimyo": "Chemistry",
+    "Biologiya": "Biology", "Jahon iqtisodiyoti": "Economics", "Huquqshunoslik": "Law", "Pedagogika": "Pedagogy",
+    "Ona tili va adabiyot": "Literature", "Ingliz tili": "English", "Tarix": "History", "Falsafa": "Philosophy", "Badiiy adabiyot": "Fiction"
   }
 };;
 
