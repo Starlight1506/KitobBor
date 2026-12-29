@@ -454,7 +454,7 @@ Admin Panel
 <span><span data-i18n="hero_badge">Universitet Smart Kutubxonasi · NFC 3 soniyada</span></span>
 </div>
 <h1 class="font-extrabold text-4xl sm:text-5xl lg:text-[56px] tracking-tight leading-[1.1]">
-<span class="hero-title-gradient">KitobBor</span> <span class="text-slate-700">ga Xush Kelibsiz</span>
+<span class="hero-title-gradient">KitobBor</span> <span class="text-slate-700" data-i18n="hero_title_2">ga Xush Kelibsiz</span>
 </h1>
 <p class="text-base sm:text-lg leading-relaxed text-slate-600 max-w-xl">
 Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qidiring,
@@ -473,7 +473,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </div>
 </form>
 <div class="flex flex-wrap items-center gap-3.5 pt-1">
-<button type="button" onclick="scrollToCatalog()" class="px-7 py-3.5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm sm:text-[15px] font-bold shadow-soft hover:shadow-elevated transition-all active:scale-95">Katalogni koʼrish</button>
+<button type="button" onclick="scrollToCatalog()" class="px-7 py-3.5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm sm:text-[15px] font-bold shadow-soft hover:shadow-elevated transition-all active:scale-95" data-i18n="btn_browse">Katalogni koʼrish</button>
 <button type="button" id="hero-cta-auth" onclick="handleHeroAuthBtn()" class="px-7 py-3.5 rounded-full bg-white border-2 border-gold text-gold-dark hover:bg-gold hover:text-white text-sm sm:text-[15px] font-bold transition-all active:scale-95"><span data-i18n="btn_university">Universitet kirishi</span></button>
 </div>
 </div>
@@ -522,9 +522,9 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div class="flex items-center gap-2 bg-white px-3.5 py-2 rounded-xl border border-slate-200 shadow-xs">
 <span class="text-xs font-semibold text-slate-400"><span data-i18n="catalog_sort">Saralash:</span></span>
 <select id="sort-select" onchange="triggerFilteredRender()" class="text-xs sm:text-sm font-bold text-navy bg-transparent focus:outline-none cursor-pointer">
-<option value="popular">Ommabop</option>
-<option value="alpha">Alifbo boʼyicha</option>
-<option value="available"><span data-i18n="status_available">Mavjud</span>lari oldin</option>
+<option value="popular" data-i18n-option="sort_popular">Ommabop</option>
+<option value="alpha" data-i18n-option="sort_alpha">Alifbo boʼyicha</option>
+<option value="available" data-i18n-option="available_first">Mavjudlari oldin</option>
 </select>
 </div>
 <div class="inline-flex bg-white p-1 rounded-xl border border-slate-200 shadow-xs">
@@ -551,11 +551,11 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div class="space-y-3">
 <label class="flex items-center gap-2.5 cursor-pointer group">
 <input type="checkbox" id="filter-available" onchange="triggerFilteredRender()" class="custom-check"/>
-<span class="text-sm font-medium text-slate-600 group-hover:text-navy">Faqat mavjudlari</span>
+<span class="text-sm font-medium text-slate-600 group-hover:text-navy" data-i18n="filter_available">Faqat mavjudlari</span>
 </label>
 <label class="flex items-center gap-2.5 cursor-pointer group">
 <input type="checkbox" id="filter-top-rated" onchange="triggerFilteredRender()" class="custom-check"/>
-<span class="text-sm font-medium text-slate-600 group-hover:text-navy">Top reyting (4.8+)</span>
+<span class="text-sm font-medium text-slate-600 group-hover:text-navy" data-i18n="filter_top_rated">Top reyting (4.8+)</span>
 </label>
 </div>
 <button type="button" onclick="resetFilters()" class="mt-4 text-xs font-bold text-gold-dark hover:text-navy underline underline-offset-4 transition-colors">Filtrlarni tozalash</button>
@@ -713,7 +713,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 
 <div class="bg-white rounded-2xl p-6 shadow-soft border border-slate-200/70">
   <div class="flex items-center justify-between mb-5">
-    <h3 class="font-bold text-lg text-navy">📡 NFC karta bogʼlash</h3>
+    <h3 class="font-bold text-lg text-navy" data-i18n="nfc_bind">📡 NFC karta bogʼlash</h3>
     <button type="button" onclick="bindNFC()" class="px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold transition-colors">🔗 Biriktirish</button>
   </div>
   <div class="flex items-center gap-4">
@@ -790,7 +790,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <th class="py-3.5 px-4">Kategoriya</th>
 <th class="py-3.5 px-4">Joylashuv</th>
 <th class="py-3.5 px-4">Holat</th>
-<th class="py-3.5 px-4 text-right">Mavjudlik</th>
+<th class="py-3.5 px-4 text-right" data-i18n="availability">Mavjudlik</th>
 </tr>
 </thead>
 <tbody id="admin-table-body" class="divide-y divide-slate-100"></tbody>
@@ -1209,7 +1209,7 @@ document.getElementById("category-list").innerHTML = CATEGORIES.map(cat => {
 const count = cat.id === "all" ? state.books.length : state.books.filter(b => b.category === cat.id).length;
 const active = state.selectedCategory === cat.id;
 return `<li><button type="button" onclick="selectCategory('${cat.id.replace(/'/g, "\\'")}')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-sm font-semibold transition-all ${active ? 'bg-navy text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50 hover:text-navy'}">
-<span class="flex items-center gap-2.5 truncate"><svg class="w-4 h-4 shrink-0 ${active ? 'text-gold-light' : 'text-navy/60'}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="${cat.icon}"/></svg><span class="truncate">${cat.label}</span></span>
+<span class="flex items-center gap-2.5 truncate"><svg class="w-4 h-4 shrink-0 ${active ? 'text-gold-light' : 'text-navy/60'}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="${cat.icon}"/></svg><span class="truncate">${translateLabel(cat.id === "all" ? "all" : "cat_" + cat.id, cat.label)}</span></span>
 <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${active ? 'bg-white/15 text-gold-light' : 'bg-slate-100 text-slate-500'}">${count}</span></button></li>`;
 }).join("");
 }
@@ -1970,6 +1970,14 @@ function initTheme() {
 }
 
 
+
+// ===== TARJIMA YORDAMCHI (TDZ-siz, render paytida ishlaydi) =====
+function translateLabel(key, fallback) {
+  try {
+    return (translations[currentLang] && translations[currentLang][key]) || fallback;
+  } catch(e) { return fallback; }
+}
+
 function setLanguage(lang) {
   if (!translations[lang]) return;
   currentLang = lang;
@@ -1990,6 +1998,14 @@ function setLanguage(lang) {
   });
   
   updateLangSelector();
+  
+  // Option'larni tarjima qilish
+  document.querySelectorAll('[data-i18n-option]').forEach(el => {
+    const key = el.getAttribute('data-i18n-option');
+    if (translations[currentLang] && translations[currentLang][key]) {
+      el.textContent = translations[currentLang][key];
+    }
+  });
   
   // Dinamik qismlarni qayta render qilish
   if (typeof renderCategories === 'function') renderCategories();
@@ -2023,6 +2039,59 @@ document.addEventListener('click', function(e) {
   }
 });
 
+function setLanguage(lang) {
+  if (!translations[lang]) return;
+  currentLang = lang;
+  try { localStorage.setItem('kb-lang', lang); } catch(e) {}
+  
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (translations[lang][key]) {
+      el.textContent = translations[lang][key];
+    }
+  });
+  
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.getAttribute('data-i18n-placeholder');
+    if (translations[lang][key]) {
+      el.placeholder = translations[lang][key];
+    }
+  });
+  
+  updateLangSelector();
+  
+  // Option'larni tarjima qilish
+  document.querySelectorAll('[data-i18n-option]').forEach(el => {
+    const key = el.getAttribute('data-i18n-option');
+    if (translations[currentLang] && translations[currentLang][key]) {
+      el.textContent = translations[currentLang][key];
+    }
+  });
+  
+  // Dinamik qismlarni qayta render qilish
+  if (typeof renderCategories === 'function') renderCategories();
+  if (typeof renderBooks === 'function') renderBooks();
+  if (typeof renderNFCPanel === 'function') renderNFCPanel();
+}
+
+function updateLangSelector() {
+  document.querySelectorAll('.lang-option').forEach(opt => {
+    opt.classList.toggle('bg-gold', opt.dataset.lang === currentLang);
+    opt.classList.toggle('text-white', opt.dataset.lang === currentLang);
+  });
+}
+
+function initI18n() {
+  let saved = null;
+  try { saved = localStorage.getItem('kb-lang'); } catch(e) {}
+  setLanguage(saved || 'uz');
+}
+
+
+function toggleLangDropdown() {
+  const dropdown = document.getElementById("lang-dropdown");
+  if (dropdown) dropdown.classList.toggle("hidden");
+}
 // ===== I18N TRANSLATIONS =====
 const translations = {
   uz: {
@@ -2033,6 +2102,7 @@ const translations = {
     btn_login: "Kirish",
     btn_logout: "Chiqish",
     hero_badge: "Universitet Smart Kutubxonasi · NFC 3 soniyada",
+    hero_title_2: "ga Xush Kelibsiz",
     hero_search_placeholder: "Kitob nomi, muallif, ISBN yoki kategoriya...",
     btn_browse: "Katalogni ko'rish",
     btn_university: "Universitet kirishi",
@@ -2041,14 +2111,20 @@ const translations = {
     catalog_books: "ta kitob",
     catalog_sort: "Saralash:",
     sort_popular: "Ommabop",
+    sort_alpha: "Alifbo bo'yicha",
+    sort_available: "Mavjudlari oldin",
     categories_title: "KATEGORIYALAR",
     all: "Barchasi",
+    filter_available: "Faqat mavjudlari",
+    filter_top_rated: "Top reyting (4.8+)",
     status_available: "Mavjud",
     status_reserved: "Band",
     nfc_title: "Faol bron va NFC",
-    scanner: "Skaner",
     nfc_feature: "NFC karta orqali kutubxonada 3 soniyada olib ketish",
-    active_reservations: "Faol bron qilingan kitoblar"
+    nfc_bind: "📡 NFC karta bog'lash",
+    active_reservations: "Faol bron qilingan kitoblar",
+    availability: "Mavjudlik",
+    scanner: "Skaner"
   },
   ru: {
     nav_home: "Главная",
@@ -2058,6 +2134,7 @@ const translations = {
     btn_login: "Войти",
     btn_logout: "Выйти",
     hero_badge: "Университетская Смарт Библиотека · NFC за 3 секунды",
+    hero_title_2: "Добро пожаловать",
     hero_search_placeholder: "Название книги, автор, ISBN или категория...",
     btn_browse: "Смотреть каталог",
     btn_university: "Вход для университета",
@@ -2066,14 +2143,20 @@ const translations = {
     catalog_books: "книг",
     catalog_sort: "Сортировка:",
     sort_popular: "Популярные",
+    sort_alpha: "По алфавиту",
+    sort_available: "Сначала доступные",
     categories_title: "КАТЕГОРИИ",
     all: "Все",
+    filter_available: "Только доступные",
+    filter_top_rated: "Топ рейтинг (4.8+)",
     status_available: "Доступно",
     status_reserved: "Занято",
     nfc_title: "Активное бронирование и NFC",
-    scanner: "Сканер",
     nfc_feature: "Забирайте книги через NFC карту за 3 секунды",
-    active_reservations: "Активные бронирования"
+    nfc_bind: "📡 Привязать NFC карту",
+    active_reservations: "Активные бронирования",
+    availability: "Доступность",
+    scanner: "Сканер"
   },
   en: {
     nav_home: "Home",
@@ -2083,6 +2166,7 @@ const translations = {
     btn_login: "Sign In",
     btn_logout: "Sign Out",
     hero_badge: "University Smart Library · NFC in 3 seconds",
+    hero_title_2: "Welcome",
     hero_search_placeholder: "Book title, author, ISBN or category...",
     btn_browse: "Browse Catalog",
     btn_university: "University Login",
@@ -2091,16 +2175,23 @@ const translations = {
     catalog_books: "books",
     catalog_sort: "Sort:",
     sort_popular: "Popular",
+    sort_alpha: "Alphabetical",
+    sort_available: "Available first",
     categories_title: "CATEGORIES",
     all: "All",
+    filter_available: "Available only",
+    filter_top_rated: "Top rated (4.8+)",
     status_available: "Available",
     status_reserved: "Reserved",
     nfc_title: "Active Reservation & NFC",
-    scanner: "Scanner",
     nfc_feature: "Pick up books via NFC card in 3 seconds",
-    active_reservations: "Active Reservations"
+    nfc_bind: "📡 Bind NFC card",
+    active_reservations: "Active Reservations",
+    availability: "Availability",
+    scanner: "Scanner"
   }
-};
+};;
+
 
 function escapeHtml(str) { return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;"); }
 document.addEventListener("keydown", (e) => {
