@@ -370,6 +370,7 @@ box-shadow: inset 10px 0 14px -4px rgba(0,0,0,0.45), inset 0 0 0 1.5px rgba(212,
 <nav class="hidden md:flex items-center gap-1.5 bg-slate-100/80 p-1.5 rounded-full border border-slate-200/70">
 <button type="button" id="nav-home" onclick="switchView('home')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all bg-navy text-white shadow-xs"><span data-i18n="nav_home">Bosh sahifa</span></button>
 <button type="button" id="nav-catalog" onclick="switchView('catalog')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_catalog">Katalog</span></button>
+<button type="button" id="nav-3d" onclick="switchView('3d')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy">🏛️ 3D Zal</button>
 <button type="button" id="nav-cabinet" onclick="handleCabinetNav()" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_cabinet">Mening kabinetim</span></button>
 <button type="button" id="nav-admin" onclick="switchView('admin')" class="hidden nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-gold-dark hover:text-navy items-center gap-1.5">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
@@ -641,6 +642,19 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </main>
 </div>
 <!-- ==================== VIEW 2: KABINET ==================== -->
+<!-- ===== VIEW: 3D KUTUBXONA ===== -->
+<section id="view-3d" class="hidden flex-1 w-full" style="background:linear-gradient(180deg,#081f1a,#0b3028);min-height:100vh;">
+<div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 py-6">
+<div class="mb-4 flex items-center justify-between">
+<div>
+<h2 class="font-extrabold text-2xl sm:text-3xl text-[#f5f1e7] tracking-tight">🏛️ 3D Kutubxona Zali</h2>
+<p class="text-sm text-[#c9a85b] mt-1">WASD yuring · Sichqoncha/drang qaraydi · Kitobni bosing</p>
+</div>
+<button type="button" onclick="switchView('home')" class="px-5 py-2.5 rounded-full bg-gold hover:bg-gold-dark text-navy text-sm font-bold transition-colors">← Qaytish</button>
+</div>
+<div id="kb3d-stage" style="position:relative;height:calc(100vh - 140px);border-radius:24px;overflow:hidden;cursor:grab;border:1px solid rgba(201,168,91,0.35);box-shadow:0 30px 60px -20px rgba(0,0,0,0.6);background:#0b3028;"></div>
+</div>
+</section>
 <section id="view-cabinet" class="hidden flex-1 max-w-[1380px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
 <div>
@@ -1213,7 +1227,12 @@ homeEl.classList.add("hidden"); cabEl.classList.add("hidden"); admEl.classList.a
 if (view === "home") { homeEl.classList.remove("hidden"); heroEl.classList.remove("hidden"); window.scrollTo({ top: 0, behavior: "smooth" }); }
 else if (view === "catalog") { homeEl.classList.remove("hidden"); heroEl.classList.remove("hidden"); scrollToCatalog(); }
 else if (view === "cabinet") { cabEl.classList.remove("hidden"); renderCabinetView(); window.scrollTo({ top: 0, behavior: "smooth" }); }
-else if (view === "admin") { admEl.classList.remove("hidden"); renderAdminView(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+else if (view === "3d") {
+  var v3d = document.getElementById("view-3d");
+  if (v3d) { v3d.classList.remove("hidden"); homeEl.classList.add("hidden"); heroEl.classList.add("hidden"); cabEl.classList.add("hidden"); admEl.classList.add("hidden");
+    window.dispatchEvent(new Event('kb3d-open'));
+  }
+} else if (view === "admin") { admEl.classList.remove("hidden"); renderAdminView(); window.scrollTo({ top: 0, behavior: "smooth" }); }
 document.querySelectorAll(".nav-pill").forEach(btn => { btn.classList.remove("bg-navy", "text-white", "shadow-xs"); btn.classList.add("text-slate-600"); });
 const activeBtn = document.getElementById(`nav-${view}`);
 if (activeBtn) { activeBtn.classList.add("bg-navy", "text-white", "shadow-xs"); activeBtn.classList.remove("text-slate-600"); }
