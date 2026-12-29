@@ -1,4 +1,4 @@
-// ===== 3D KUTUBXONA SIMULATORI (mustaqil, index.htmlga tegmaydi) =====
+// ===== 3D KUTUBXONA SIMULATORI (v2 — javon koordinatalari tuzatilgan) =====
 (function () {
   if (window.__KB3D__) return; window.__KB3D__ = true;
 
@@ -7,9 +7,8 @@
 
   function g(id){ return document.getElementById(id); }
   function T(){ return (typeof THREE!=='undefined'); }
-  function tr(k,f){ try{ return (window.translations && window.translations[window.currentLang] && window.translations[window.currentLang][k]) || f; }catch(e){ return f; } }
 
-  // --- Spayn (kitob orqasi) teksturasi ---
+  // --- Spayn teksturasi ---
   function spine(book){
     var cv=document.createElement('canvas'); cv.width=128; cv.height=512;
     var x=cv.getContext('2d');
@@ -25,7 +24,7 @@
     var t=new THREE.CanvasTexture(cv); t.anisotropy=4; return t;
   }
 
-  // --- Procedural "talaba" (referencedagi navy+gold uniforma) ---
+  // --- Procedural talaba (navy+gold uniforma) ---
   function buildStudent(){
     var grp=new THREE.Group();
     var navy=new THREE.MeshStandardMaterial({color:0x16304b,roughness:0.6});
@@ -46,7 +45,6 @@
     var legR=legL.clone(); legR.position.x=0.14; grp.add(legR);
     var shL=new THREE.Mesh(new THREE.BoxGeometry(0.2,0.1,0.28),shoe); shL.position.set(-0.14,0.06,0.04); grp.add(shL);
     var shR=shL.clone(); shR.position.x=0.14; grp.add(shR);
-    grp.traverse(function(o){ if(o.isMesh){o.castShadow=true;} });
     grp.userData={armL:armL,armR:armR,legL:legL,legR:legR};
     return grp;
   }
@@ -60,54 +58,70 @@
     var W=stage.clientWidth||900, H=stage.clientHeight||520;
     S.scene=new THREE.Scene();
     S.scene.background=new THREE.Color(0x0b3028);
-    S.scene.fog=new THREE.Fog(0x0b3028,12,46);
+    S.scene.fog=new THREE.Fog(0x0b3028,14,50);
     S.cam=new THREE.PerspectiveCamera(60,W/H,0.1,120);
     S.ren=new THREE.WebGLRenderer({antialias:true});
     S.ren.setSize(W,H); S.ren.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
-    S.ren.shadowMap.enabled=true;
     stage.appendChild(S.ren.domElement);
 
-    // Yorug'lik (referencedagi iliq shamlar)
+    // Yorug'lik
     S.scene.add(new THREE.AmbientLight(0xfff2dd,0.9));
     var dl=new THREE.DirectionalLight(0xffd9a0,0.6); dl.position.set(4,8,6); S.scene.add(dl);
-    for(var i=0;i<5;i++){ var p=new THREE.PointLight(0xffb45e,60,18); p.position.set(0,5,-4-i*5); S.scene.add(p); }
+    for(var i=0;i<5;i++){ var p=new THREE.PointLight(0xffb45e,50,16); p.position.set(0,5,-3-i*5); S.scene.add(p); }
 
-    // Pol + shift + orqa devor
+    // Pol / shift / orqa devor
     var floor=new THREE.Mesh(new THREE.PlaneGeometry(10,60),new THREE.MeshStandardMaterial({color:0x5a3a22,roughness:0.85}));
-    floor.rotation.x=-Math.PI/2; floor.receiveShadow=true; S.scene.add(floor);
+    floor.rotation.x=-Math.PI/2; S.scene.add(floor);
     var ceil=new THREE.Mesh(new THREE.PlaneGeometry(10,60),new THREE.MeshStandardMaterial({color:0x081f1a}));
     ceil.rotation.x=Math.PI/2; ceil.position.y=6; S.scene.add(ceil);
     var back=new THREE.Mesh(new THREE.PlaneGeometry(10,6),new THREE.MeshStandardMaterial({color:0x0b3028}));
-    back.position.set(0,3,-30); S.scene.add(back);
+    back.position.set(0,3,-26); S.scene.add(back);
 
-    // Javonlar + kitoblar (ALIFBO tartibida)
+    // ===== JAVONLAR (tuzatilgan koordinatalar) =====
+    // x=±3.4 markaz. Orqa panel ±3.95 da. Qavatlar (planks) ±3.4 da, koridorga qarab chiqadi.
     var wood=new THREE.MeshStandardMaterial({color:0x7a4f28,roughness:0.72});
-    var sorted=window.state.books.slice().sort(function(a,b){return (a.title||'').localeCompare(b.title||'');});
-    function shelf(x){
+    var woodDark=new THREE.MeshStandardMaterial({color:0x5d3a1e,roughness:0.9});
+
+    function buildShelf(side){ // side: -1 chap, +1 o'ng
       var grp=new THREE.Group();
-      var frame=new THREE.Mesh(new THREE.BoxGeometry(0.25,5,26),wood); frame.position.set(0,2.5,-13); grp.add(frame);
-      for(var r=0;r<4;r++){ var pl=new THREE.Mesh(new THREE.BoxGeometry(0.7,0.08,26),wood); pl.position.set(x>0?-0.35:0.35,0.6+r*1.1,-13); grp.add(pl); }
-      grp.position.x=x; S.scene.add(grp); return grp;
+      var cx=side*3.4;
+      // Orqa panel
+      var bp=new THREE.Mesh(new THREE.BoxGeometry(0.15,5,24),woodDark);
+      bp.position.set(cx+side*0.55,2.5,-12); grp.add(bp);
+      // Yon panellar
+      var sp1=new THREE.Mesh(new THREE.BoxGeometry(1.15,5,0.12),wood); sp1.position.set(cx,2.5,0); grp.add(sp1);
+      var sp2=sp1.clone(); sp2.position.z=-24; grp.add(sp2);
+      // Qavatlar
+      for(var r=0;r<4;r++){
+        var pl=new THREE.Mesh(new THREE.BoxGeometry(1.1,0.08,24),wood);
+        pl.position.set(cx,0.7+r*1.15,-12); grp.add(pl);
+      }
+      S.scene.add(grp);
+      return {grp:grp, cx:cx};
     }
-    var left=shelf(-3.4), right=shelf(3.4);
-    var perRow=8, rows=4, zStart=2, zStep=1.4;
+    var left=buildShelf(-1), right=buildShelf(1);
+
+    // ===== KITOBLAR — ALIFBO TARTIBIDA, JAVON USTIDA =====
+    var sorted=window.state.books.slice().sort(function(a,b){return (a.title||'').localeCompare(b.title||'');});
+    var perRow=12, rows=4, z0=-1.5, zStep=0.75;
     var idx=0;
-    function place(side){
-      for(var r=0;r<rows;r++) for(var c=0;c<perRow;c++){
-        if(idx>=sorted.length) return;
-        var b=sorted[idx++];
-        var bm=new THREE.Mesh(new THREE.BoxGeometry(0.5,0.95,0.32),new THREE.MeshStandardMaterial({map:spine(b),roughness:0.6}));
-        bm.position.set(side>0?-0.45:0.45, 0.6+r*1.1+0.5, zStart-c*zStep-r*0.0);
-        bm.position.z = zStart - c*zStep; // bir qator bo'ylab
-        bm.userData={bookId:b.id,title:b.title};
-        side.add(bm); S.books.push(bm);
+    function placeBooks(sh){
+      for(var r=0;r<rows;r++){
+        var plankY=0.7+r*1.15;
+        for(var c=0;c<perRow;c++){
+          if(idx>=sorted.length) return;
+          var b=sorted[idx++];
+          var bm=new THREE.Mesh(new THREE.BoxGeometry(0.5,0.92,0.6),
+            new THREE.MeshStandardMaterial({map:spine(b),roughness:0.6}));
+          // Kitob plank USTIDA, koridorga qarab
+          bm.position.set(sh.cx+sh.cx/Math.abs(sh.cx)*(-0.15), plankY+0.5, z0-c*zStep);
+          bm.userData={bookId:b.id,title:b.title};
+          S.scene.add(bm); S.books.push(bm);
+        }
       }
     }
-    // chap: A..M, o'ng: N..Z
-    var mid=Math.ceil(sorted.length/2);
-    var saved=idx; idx=0;
-    (function(){ var lim=mid; for(var r=0;r<rows;r++) for(var c=0;c<perRow;c++){ if(idx>=lim) return; var b=sorted[idx++]; var bm=new THREE.Mesh(new THREE.BoxGeometry(0.5,0.95,0.32),new THREE.MeshStandardMaterial({map:spine(b),roughness:0.6})); bm.position.set(-0.45,0.6+r*1.1+0.5,zStart-c*zStep); bm.userData={bookId:b.id,title:b.title}; left.add(bm); S.books.push(bm);} })();
-    (function(){ for(var r=0;r<rows;r++) for(var c=0;c<perRow;c++){ if(idx>=sorted.length) return; var b=sorted[idx++]; var bm=new THREE.Mesh(new THREE.BoxGeometry(0.5,0.95,0.32),new THREE.MeshStandardMaterial({map:spine(b),roughness:0.6})); bm.position.set(0.45,0.6+r*1.1+0.5,zStart-c*zStep); bm.userData={bookId:b.id,title:b.title}; right.add(bm); S.books.push(bm);} })();
+    placeBooks(left);   // A..M
+    placeBooks(right);  // N..Z
 
     // Bola
     S.player=buildStudent(); S.player.position.set(0,0,6); S.scene.add(S.player);
@@ -133,7 +147,7 @@
     });
     stage.addEventListener('click',function(){ if(S.hover && window.openBookDetailById) window.openBookDetailById(S.hover.userData.bookId); });
 
-    // Harakat (WASD / strelka) — ORQAGA ham ishlaydi
+    // Harakat
     window.addEventListener('keydown',function(e){ S.keys[e.key.toLowerCase()]=true; if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright'].indexOf(e.key.toLowerCase())>=0)e.preventDefault(); });
     window.addEventListener('keyup',function(e){ S.keys[e.key.toLowerCase()]=false; });
 
@@ -146,11 +160,9 @@
       if(S.keys['d']||S.keys['arrowright']) dx+=sp;
       S.moving=(dx!==0||dz!==0);
       var nx=S.player.position.x+dx, nz=S.player.position.z+dz;
-      if(nx>-2.6&&nx<2.6) S.player.position.x=nx;       // kenglik chegarasi
-      if(nz>-26&&nz<8) S.player.position.z=nz;          // ORQAGA erkin (8 dan -26 gacha)
-      // Yurish animatsiyasi
+      if(nx>-2.6&&nx<2.6) S.player.position.x=nx;
+      if(nz>-24&&nz<8) S.player.position.z=nz;
       if(S.moving){ S.t+=0.25; var u=S.player.userData; u.legL.rotation.x=Math.sin(S.t)*0.5; u.legR.rotation.x=-Math.sin(S.t)*0.5; u.armL.rotation.x=-Math.sin(S.t)*0.4; u.armR.rotation.x=Math.sin(S.t)*0.4; }
-      // Kamera bolani orqadan kuzatadi
       S.cam.position.set(S.player.position.x, 2.6, S.player.position.z+5);
       S.cam.lookAt(S.player.position.x, 1.4, S.player.position.z-1);
       S.ren.render(S.scene,S.cam);
