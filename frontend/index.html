@@ -1094,6 +1094,13 @@ html:not([data-theme="dark"]) .book-card:hover {
   #catalog-section h2 { font-size: 24px !important; }
   .hero-search-v2 button[type="submit"] { width: 42px !important; height: 42px !important; }
 }
+
+/* ===== KPI FILTRLAR ===== */
+.kb-kpi-card{cursor:pointer}
+.kb-kpi-card.active{border-color:var(--accent,#16304b);box-shadow:0 0 0 2px var(--accent,#16304b),0 18px 34px -12px rgba(22,48,75,.25)}
+.kb-kpi-card .kb-kpi-ft::after{content:" · ⌄ Filtrlash";color:var(--accent,#16304b);font-weight:800;font-size:10px}
+.kb-kpi-card.active .kb-kpi-ft::after{content:" · ✓ Faol"}
+#admin-filter-tag{cursor:pointer}
 </style>
 <script src="https://unpkg.com/html5-qrcode"></script>
 </head>
@@ -1378,10 +1385,10 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <p id="cabinet-subtitle">Kitobbor NFC va smart-kutubxona tizimi talaba shaxsiy sahifasi</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-<div class="kb-kpi-card" style="--accent:#16304b;--tint:#eef2f6"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 6v.75m0 3v.75m0 3v.75m0 3V18m-9-5.25h5.25M7.5 7.5h3M3.75 9A2.25 2.25 0 016 6.75h12A2.25 2.25 0 0120.25 9v6a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 15V9z"/></svg></div><div class="kb-kpi-lb">Mening ijaralarim</div><div class="kb-kpi-vl" id="cab-kpi-loans">0 ta</div><div class="kb-kpi-ft">Joriy kitoblar</div></div>
-<div class="kb-kpi-card" style="--accent:#b89444;--tint:#f8f3e6"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.807-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z"/></svg></div><div class="kb-kpi-lb">Bron qilingan</div><div class="kb-kpi-vl" id="cabinet-res-count">0 ta</div><div class="kb-kpi-ft">Olishga tayyor</div></div>
-<div class="kb-kpi-card" style="--accent:#10b981;--tint:#ecfdf5"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg></div><div class="kb-kpi-lb">O'qilgan</div><div class="kb-kpi-vl" id="cab-kpi-read">0 ta</div><div class="kb-kpi-ft">Tarixdagi kitoblar</div></div>
-<div class="kb-kpi-card" style="--accent:#0ea5e9;--tint:#e0f2fe"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg></div><div class="kb-kpi-lb">NFC karta</div><div class="kb-kpi-vl" style="font-size:15px" id="cabinet-nfc-uid">Faol (Onlayn)</div><div class="kb-kpi-ft">Kontaktsiz kirish</div></div>
+<div class="kb-kpi-card" data-filter="all" onclick="setAdminFilter('all')" style="--accent:#16304b;--tint:#eef2f6"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 6v.75m0 3v.75m0 3v.75m0 3V18m-9-5.25h5.25M7.5 7.5h3M3.75 9A2.25 2.25 0 016 6.75h12A2.25 2.25 0 0120.25 9v6a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 15V9z"/></svg></div><div class="kb-kpi-lb">Mening ijaralarim</div><div class="kb-kpi-vl" id="cab-kpi-loans">0 ta</div><div class="kb-kpi-ft">Joriy kitoblar</div></div>
+<div class="kb-kpi-card" data-filter="reserved" onclick="setAdminFilter('reserved')" style="--accent:#b89444;--tint:#f8f3e6"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.807-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z"/></svg></div><div class="kb-kpi-lb">Bron qilingan</div><div class="kb-kpi-vl" id="cabinet-res-count">0 ta</div><div class="kb-kpi-ft">Olishga tayyor</div></div>
+<div class="kb-kpi-card" data-filter="available" onclick="setAdminFilter('available')" style="--accent:#10b981;--tint:#ecfdf5"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg></div><div class="kb-kpi-lb">O'qilgan</div><div class="kb-kpi-vl" id="cab-kpi-read">0 ta</div><div class="kb-kpi-ft">Tarixdagi kitoblar</div></div>
+<div class="kb-kpi-card" data-filter="nfc" onclick="setAdminFilter('nfc')" style="--accent:#0ea5e9;--tint:#e0f2fe"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg></div><div class="kb-kpi-lb">NFC karta</div><div class="kb-kpi-vl" style="font-size:15px" id="cabinet-nfc-uid">Faol (Onlayn)</div><div class="kb-kpi-ft">Kontaktsiz kirish</div></div>
 </div>
 <div class="kb-panel">
 <div class="kb-panel-head">Mening ijaralagan va bron qilgan kitoblarim</div>
@@ -1450,10 +1457,10 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <p>Kitobbor NFC va smart-kutubxona tizimini boshqarish va monitoring paneli</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-<div class="kb-kpi-card" style="--accent:#16304b;--tint:#eef2f6"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg></div><div class="kb-kpi-lb">Jami kitoblar</div><div class="kb-kpi-vl" id="kpi-total">0</div><div class="kb-kpi-ft">Elektron katalog fondi</div></div>
-<div class="kb-kpi-card" style="--accent:#10b981;--tint:#ecfdf5"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><div class="kb-kpi-lb">Mavjud</div><div class="kb-kpi-vl" id="kpi-available">0</div><div class="kb-kpi-ft">Bron qilishga tayyor</div></div>
-<div class="kb-kpi-card" style="--accent:#b89444;--tint:#f8f3e6"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><div class="kb-kpi-lb">Bron qilingan</div><div class="kb-kpi-vl" id="kpi-reserved">0</div><div class="kb-kpi-ft">Talabalar qo'lida</div></div>
-<div class="kb-kpi-card" style="--accent:#0ea5e9;--tint:#e0f2fe"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg></div><div class="kb-kpi-lb">NFC tasdiqlangan</div><div class="kb-kpi-vl" id="kpi-nfc">0</div><div class="kb-kpi-ft">Kontaktsiz topshirish</div></div>
+<div class="kb-kpi-card" data-filter="all" onclick="setAdminFilter('all')" style="--accent:#16304b;--tint:#eef2f6"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg></div><div class="kb-kpi-lb">Jami kitoblar</div><div class="kb-kpi-vl" id="kpi-total">0</div><div class="kb-kpi-ft">Elektron katalog fondi</div></div>
+<div class="kb-kpi-card" data-filter="available" onclick="setAdminFilter('available')" style="--accent:#10b981;--tint:#ecfdf5"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><div class="kb-kpi-lb">Mavjud</div><div class="kb-kpi-vl" id="kpi-available">0</div><div class="kb-kpi-ft">Bron qilishga tayyor</div></div>
+<div class="kb-kpi-card" data-filter="reserved" onclick="setAdminFilter('reserved')" style="--accent:#b89444;--tint:#f8f3e6"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><div class="kb-kpi-lb">Bron qilingan</div><div class="kb-kpi-vl" id="kpi-reserved">0</div><div class="kb-kpi-ft">Talabalar qo'lida</div></div>
+<div class="kb-kpi-card" data-filter="nfc" onclick="setAdminFilter('nfc')" style="--accent:#0ea5e9;--tint:#e0f2fe"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg></div><div class="kb-kpi-lb">NFC tasdiqlangan</div><div class="kb-kpi-vl" id="kpi-nfc">0</div><div class="kb-kpi-ft">Kontaktsiz topshirish</div></div>
 </div>
 <div class="kb-panel">
 <div class="kb-panel-head flex items-center justify-between flex-wrap gap-3">So'nggi kitoblar va holat monitoringi
@@ -2246,6 +2253,21 @@ document.getElementById("cabinet-queue-list").innerHTML = state.myQueue.map(q =>
 } else { queueSection.classList.add("hidden"); }
 }
 }
+
+function setAdminFilter(f) {
+  state.adminFilter = f;
+  document.querySelectorAll('.kb-kpi-card[data-filter]').forEach(el => {
+    el.classList.toggle('active', el.getAttribute('data-filter') === f);
+  });
+  const tag = document.getElementById('admin-filter-tag');
+  if (tag) {
+    const names = { all: "Barcha kitoblar", available: "Mavjud", reserved: "Bron qilingan", nfc: "NFC olingan" };
+    tag.textContent = "🔽 " + (names[f] || f);
+    tag.classList.toggle('hidden', f === 'all');
+  }
+  renderAdminTable();
+}
+
 function renderAdminView() {
 const total = state.books.length;
 const avail = state.books.filter(b => b.is_available).length;
@@ -2257,7 +2279,11 @@ renderAdminTable();
 }
 function renderAdminTable() {
 const q = (document.getElementById("admin-search-input").value || "").trim().toLowerCase();
-const rows = state.books.filter(b => !q || b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.shelf.toLowerCase().includes(q));
+let rows = state.books.filter(b => !q || b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.shelf.toLowerCase().includes(q));
+const af = state.adminFilter || "all";
+if (af === "available") rows = rows.filter(b => b.is_available);
+else if (af === "reserved") rows = rows.filter(b => !b.is_available);
+else if (af === "nfc") rows = rows.filter(b => b.pickup_status === "picked_up");
 document.getElementById("admin-table-body").innerHTML = rows.map(b => `<tr class="hover:bg-slate-50/80 transition-colors"><td class="py-3.5 px-4"><div class="font-bold text-navy">${escapeHtml(b.title)}</div><div class="text-xs text-slate-500">${escapeHtml(b.author)}</div></td><td class="py-3.5 px-4"><span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">${escapeHtml(b.category)}</span></td><td class="py-3.5 px-4 font-mono text-xs text-slate-600">📍 ${escapeHtml(b.location)}</td><td class="py-3.5 px-4">${b.is_available ? '<span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Mavjud</span>' : '<span class="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 text-xs font-bold">Band</span>'}</td><td class="py-3.5 px-4 text-right"><button type="button" onclick="toggleBookAvailability(${b.id})" aria-label="Holatni oʼzgartirish" class="toggle-switch inline-block align-middle ${b.is_available ? 'bg-emerald-500' : 'bg-slate-300'}"><span class="toggle-knob" style="transform: translateX(${b.is_available ? '18px' : '0px'});"></span></button></td></tr>`).join("");
 }
 async function toggleBookAvailability(bookId) {
