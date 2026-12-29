@@ -922,6 +922,178 @@ body > footer .text-gold-dark { color: #d4b46a !important; }
   .kb-panel-head { padding-left: 30px !important; }
   .kb-panel-head::before { left: 16px; }
 }
+
+/* ==========================================================
+   MOCKUP USLUBIDAGI DASHBOARD KO'RINISHI
+   Faqat vizual dizayn — funksiyalar, ID va ma'lumotlarga tegilmagan
+   ========================================================== */
+html:not([data-theme="dark"]) body {
+  background:
+    radial-gradient(920px 520px at 100% 0%, rgba(184,148,68,.07), transparent 60%),
+    radial-gradient(820px 500px at 0% 28%, rgba(22,48,75,.055), transparent 58%),
+    linear-gradient(180deg, #f4f7fb 0%, #eaf0f6 100%) !important;
+}
+body > header {
+  background: rgba(255,255,255,.95) !important;
+  box-shadow: 0 6px 20px -16px rgba(22,48,75,.35) !important;
+}
+body > header > div > div { gap: 18px; }
+body > header nav {
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  gap: 2px !important;
+}
+body > header nav .nav-pill {
+  border-radius: 10px !important;
+  padding: 10px 14px !important;
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+}
+html:not([data-theme="dark"]) body > header nav .nav-pill.bg-navy {
+  background: linear-gradient(135deg, #1d3d60 0%, #16304b 55%, #10263d 100%) !important;
+  box-shadow: 0 10px 18px -12px rgba(22,48,75,.7) !important;
+}
+html:not([data-theme="dark"]) #lang-selector > button,
+html:not([data-theme="dark"]) #theme-toggle-btn {
+  background: #ffffff !important;
+  border: 1px solid rgba(22,48,75,.1) !important;
+}
+html:not([data-theme="dark"]) #server-status-pill { background: rgba(255,255,255,.8) !important; }
+
+/* Hero — mockupdagi och ko'k fon, oltin KitobBor va markaziy logo */
+html:not([data-theme="dark"]) #hero-section {
+  background:
+    radial-gradient(52% 78% at 83% 46%, rgba(184,148,68,.10), transparent 64%),
+    linear-gradient(180deg, #eef2f8 0%, #e9eef5 100%) !important;
+  border-bottom: 1px solid rgba(22,48,75,.06) !important;
+  padding-top: 42px !important;
+  padding-bottom: 54px !important;
+}
+#hero-section > div[aria-hidden="true"] { opacity: .22 !important; }
+#hero-section h1 { letter-spacing: -0.03em; }
+html:not([data-theme="dark"]) .hero-title-gradient {
+  background: linear-gradient(135deg, #c9a552 0%, #b89444 50%, #96762f 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 5px 12px rgba(184,148,68,.2)) !important;
+}
+html:not([data-theme="dark"]) #hero-section h1 > span:not(.hero-title-gradient) { color: #16304b !important; }
+html:not([data-theme="dark"]) #hero-section p.text-base { color: #4a5d73 !important; }
+.hero-search-v2 { padding: 4px 4px 4px 0 !important; }
+.hero-search-v2 input {
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+  padding-left: 22px !important;
+}
+.hero-search-v2 button[type="submit"] {
+  width: 44px !important;
+  height: 44px !important;
+  padding: 0 !important;
+  margin-left: 2px;
+  border-radius: 999px !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+#hero-section button[onclick="scrollToCatalog()"],
+#hero-cta-auth {
+  border-radius: 12px !important;
+  font-weight: 800 !important;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease !important;
+}
+#hero-section button[onclick="scrollToCatalog()"]:hover,
+#hero-cta-auth:hover { transform: translateY(-2px); }
+.hero-logo-wrap::before {
+  content: '';
+  position: absolute; inset: -22px; border-radius: 50%;
+  border: 1px solid rgba(22,48,75,.10);
+  box-shadow: 0 0 0 20px rgba(22,48,75,.03), 0 0 0 42px rgba(184,148,68,.06);
+  z-index: -1; pointer-events: none;
+}
+[data-theme="dark"] .hero-logo-wrap::before {
+  border-color: rgba(201,168,91,.25);
+  box-shadow: 0 0 0 20px rgba(201,168,91,.05), 0 0 0 42px rgba(201,168,91,.04);
+}
+#hero-section .float-hero-card {
+  border-radius: 14px !important;
+  padding: 8px !important;
+  border: 1px solid rgba(22,48,75,.08) !important;
+  box-shadow: 0 16px 34px -18px rgba(22,48,75,.4), 0 3px 8px -4px rgba(22,48,75,.1) !important;
+}
+html:not([data-theme="dark"]) #hero-section .float-hero-card { background: #ffffff !important; }
+
+/* Katalog — mockupdagi toza oq panellar */
+#catalog-section { padding-top: 34px !important; }
+#catalog-section h2 {
+  font-size: 28px !important;
+  line-height: 1.15;
+  letter-spacing: -0.025em !important;
+  font-weight: 800 !important;
+}
+#catalog-section #catalog-count,
+#catalog-section #catalog-count span { color: #16304b; }
+#books-grid { gap: 16px !important; }
+.kb-filter-card, .kb-widget-card {
+  background: #ffffff !important;
+  border: 1px solid rgba(22,48,75,.09) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 4px 16px -12px rgba(22,48,75,.22) !important;
+  backdrop-filter: none !important;
+}
+.kb-filter-card h3 {
+  text-transform: none !important;
+  letter-spacing: -0.01em !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  color: #16304b !important;
+}
+.kb-widget-card h3 {
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  color: #16304b !important;
+}
+[data-theme="dark"] .kb-filter-card h3,
+[data-theme="dark"] .kb-widget-card h3 { color: #f1f5f9 !important; }
+#category-list button { border-radius: 10px !important; }
+html:not([data-theme="dark"]) #widget-timer-badge {
+  background: #eef2f7 !important;
+  border: 1px solid rgba(22,48,75,.08);
+}
+
+/* Kitob kartalari — mockupdagi kabi toza, markazlashgan kartalar */
+html:not([data-theme="dark"]) .book-card {
+  background: #ffffff !important;
+  border-color: rgba(22,48,75,.08) !important;
+}
+html:not([data-theme="dark"]) .book-card:hover {
+  border-color: rgba(184,148,68,.45) !important;
+  box-shadow: 0 20px 38px -22px rgba(22,48,75,.35), 0 8px 18px -12px rgba(184,148,68,.28) !important;
+}
+.book-card { border-radius: 14px !important; }
+#books-grid[class*="sm:grid-cols-2"] .book-card h3,
+#books-grid[class*="sm:grid-cols-2"] .book-card > p { text-align: center; }
+#books-grid[class*="sm:grid-cols-2"] .book-card > div.flex.items-center.justify-between {
+  justify-content: center;
+  gap: 10px;
+}
+[data-theme="dark"] .kb-filter-card,
+[data-theme="dark"] .kb-widget-card { border-radius: 14px !important; }
+
+@media (min-width: 640px) {
+  #catalog-section h2 { font-size: 32px !important; }
+}
+@media (max-width: 640px) {
+  html:not([data-theme="dark"]) #hero-section {
+    padding-top: 28px !important;
+    padding-bottom: 34px !important;
+  }
+  #catalog-section h2 { font-size: 24px !important; }
+  .hero-search-v2 button[type="submit"] { width: 42px !important; height: 42px !important; }
+}
 </style>
 <script src="https://unpkg.com/html5-qrcode"></script>
 </head>
@@ -932,6 +1104,10 @@ body > footer .text-gold-dark { color: #d4b46a !important; }
 <div class="flex items-center justify-between h-[72px] gap-3">
 <button type="button" onclick="switchView('home')" class="flex items-center gap-2.5 group shrink-0 text-left">
 <img src="assets/logo.jpg" alt="KitobBor Logo" class="h-10 w-10 rounded-full object-cover group-hover:scale-105 transition-transform"/>
+<span class="hidden md:flex flex-col leading-none">
+<span class="text-[19px] font-extrabold tracking-tight text-navy">Kitob<span class="text-gold">Bor</span></span>
+<span class="text-[9px] font-bold uppercase tracking-[.16em] text-slate-400 mt-1">Smart Library</span>
+</span>
 </button>
 <nav class="hidden md:flex items-center gap-1.5 bg-slate-100/80 p-1.5 rounded-full border border-slate-200/70">
 <button type="button" id="nav-home" onclick="switchView('home')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all bg-navy text-white shadow-xs"><span data-i18n="nav_home">Bosh sahifa</span></button>
@@ -1055,7 +1231,7 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </div>
 </div>
 <div class="lg:col-span-6 relative flex items-center justify-center min-h-[340px] sm:min-h-[400px]">
-<div class="relative z-10 select-none">
+<div class="hero-logo-wrap relative z-10 select-none">
 <img src="assets/logo.jpg" alt="KitobBor Logo" class="w-[250px] h-[250px] sm:w-[305px] sm:h-[305px] object-contain drop-shadow-lg rounded-full bg-white/50 p-2"/>
 </div>
 <div onclick="openBookDetailById(1)" style="--rot: -3.5deg" class="float-hero-card hidden sm:block cursor-pointer absolute left-0 xl:left-4 top-2 z-20 w-[130px] bg-white rounded-2xl p-2.5 shadow-floating border border-slate-100">
