@@ -1101,8 +1101,18 @@ html:not([data-theme="dark"]) .book-card:hover {
 .kb-kpi-card .kb-kpi-ft::after{content:" · ⌄ Filtrlash";color:var(--accent,#16304b);font-weight:800;font-size:10px}
 .kb-kpi-card.active .kb-kpi-ft::after{content:" · ✓ Faol"}
 #admin-filter-tag{cursor:pointer}
+
+/* ===== 3D KUTUBXONA ZALI (Simulyator) ===== */
+#lab3d-canvas { display: block; background: #eef2f7; }
+#lab3d-ui .backdrop-blur-sm { backdrop-filter: blur(8px); }
+#lab3d-book-card { animation: lab3dFadeIn .35s ease both; }
+@keyframes lab3dFadeIn { from { opacity:0; transform: translateY(12px); } to { opacity:1; transform: translateY(0); } }
+#lab3d-book-card button { transition: transform .15s ease, background .15s ease; }
+#lab3d-book-card button:active { transform: scale(.97); }
 </style>
 <script src="https://unpkg.com/html5-qrcode"></script>
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script src="https://unpkg.com/three@0.160.0/examples/jsm/controls/OrbitControls.js"></script>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-gold/20 selection:text-navy">
 <!-- ==================== NAVBAR ==================== -->
@@ -1120,6 +1130,7 @@ html:not([data-theme="dark"]) .book-card:hover {
 <button type="button" id="nav-home" onclick="switchView('home')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all bg-navy text-white shadow-xs"><span data-i18n="nav_home">Bosh sahifa</span></button>
 <button type="button" id="nav-catalog" onclick="switchView('catalog')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_catalog">Katalog</span></button>
 <button type="button" id="nav-cabinet" onclick="handleCabinetNav()" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_cabinet">Mening kabinetim</span></button>
+<button type="button" id="nav-3dzal" onclick="switchView('3dzal')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_3dzal">3D Zal</span></button>
 <button type="button" id="nav-admin" onclick="switchView('admin')" class="hidden nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-gold-dark hover:text-navy items-center gap-1.5">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
 <span data-i18n="nav_admin">Admin Panel</span>
@@ -1492,6 +1503,51 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </aside>
 </div>
 </section>
+<!-- ==================== VIEW: 3D KUTUBXONA ZALI (Simulyator) ==================== -->
+<section id="view-3dzal" class="hidden flex-1 w-full bg-slate-50">
+<div class="max-w-[1400px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-4">
+<h2 class="font-extrabold text-2xl sm:text-3xl text-navy tracking-tight">🏛️ <span data-i18n="title_3dzal">3D Kutubxona Zali</span></h2>
+<div class="flex gap-2">
+<button type="button" onclick="toggle3DCharacter()" class="px-4 py-2 rounded-lg bg-navy text-white text-sm font-bold hover:bg-navy-dark transition-colors" id="btn3d-char">Xarakter: O'g'il bola</button>
+<button type="button" onclick="switchView('home')" class="px-4 py-2 rounded-lg border border-slate-200 text-navy hover:bg-slate-100 text-sm font-bold transition-colors">Orqaga</button>
+</div>
+</div>
+<div id="lab3d-container" class="relative w-full h-[620px] sm:h-[720px] rounded-2xl border border-slate-200 overflow-hidden shadow-xl bg-white">
+<div id="lab3d-canvas" class="w-full h-full"></div>
+<div id="lab3d-ui" class="absolute inset-0 flex flex-col justify-between p-6 pointer-events-none z-10">
+<div class="flex justify-between items-start">
+<div class="bg-white/80 backdrop-blur-sm p-3 rounded-xl border border-slate-200 shadow-sm">
+<p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">3D Simulyator</p>
+<p id="lab3d-hint" class="text-sm text-navy font-medium">Suzing: aylanish · bosing: kitobni tanlash</p>
+</div>
+<div class="flex gap-2">
+<button type="button" onclick="reset3DCamera()" class="p-2 bg-white/80 backdrop-blur-sm rounded-lg border border-slate-200 text-navy hover:bg-white transition-colors" title="Kamera">📷</button>
+<button type="button" onclick="switchView('home')" class="p-2 bg-white/80 backdrop-blur-sm rounded-lg border border-slate-200 text-navy hover:bg-white transition-colors" title="Chiqish">✕</button>
+</div>
+</div>
+<div id="lab3d-book-card" class="absolute bottom-8 left-1/2 -translate-x-1/2 w-full max-w-md hidden pointer-events-auto bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
+<div class="p-4 border-b border-slate-100">
+<h3 id="lab3d-book-title" class="font-bold text-navy text-lg">Kitob nomi</h3>
+<p id="lab3d-book-meta" class="text-xs text-slate-500 mt-1">Muallif · Kategoriya</p>
+</div>
+<div class="p-4">
+<p id="lab3d-book-desc" class="text-sm text-slate-600 line-clamp-2"></p>
+<div class="mt-3 flex items-center gap-2">
+<span class="text-xs font-bold text-gold-dark">📍 Joylashuv:</span>
+<span id="lab3d-book-loc" class="text-xs text-slate-600 font-mono">Zal · Javon · Tokcha</span>
+</div>
+</div>
+<div class="px-4 pb-4 flex justify-end gap-2">
+<button type="button" onclick="close3DBookCard()" class="px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 text-sm font-medium">Yopish</button>
+<button type="button" onclick="reserveBookFrom3D()" class="px-4 py-1.5 rounded-lg bg-gold text-white text-sm font-bold hover:bg-gold-dark transition-colors">📖 O'qish / Bron</button>
+</div>
+</div>
+</div>
+</div>
+<p class="mt-4 text-xs text-slate-400 text-center">Kitob ustiga bosing, uning ma'lumotlarini ko'ring va bron qiling.</p>
+</div>
+</section>
 <!-- ==================== FOOTER ==================== -->
 <footer class="bg-white border-t border-slate-200/80 py-6 mt-auto">
 <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
@@ -1852,11 +1908,13 @@ const homeEl = document.getElementById("view-home");
 const heroEl = document.getElementById("hero-section");
 const cabEl = document.getElementById("view-cabinet");
 const admEl = document.getElementById("view-admin");
-homeEl.classList.add("hidden"); cabEl.classList.add("hidden"); admEl.classList.add("hidden");
+const dzalEl = document.getElementById("view-3dzal");
+homeEl.classList.add("hidden"); cabEl.classList.add("hidden"); admEl.classList.add("hidden"); if (dzalEl) dzalEl.classList.add("hidden");
 if (view === "home") { homeEl.classList.remove("hidden"); heroEl.classList.remove("hidden"); window.scrollTo({ top: 0, behavior: "smooth" }); }
 else if (view === "catalog") { homeEl.classList.remove("hidden"); heroEl.classList.remove("hidden"); scrollToCatalog(); }
 else if (view === "cabinet") { cabEl.classList.remove("hidden"); renderCabinetView(); window.scrollTo({ top: 0, behavior: "smooth" }); }
 else if (view === "admin") { admEl.classList.remove("hidden"); renderAdminView(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+else if (view === "3dzal") { if (dzalEl) dzalEl.classList.remove("hidden"); window.scrollTo({ top: 0, behavior: "smooth" }); setTimeout(() => { if (typeof init3DLab === "function" && typeof scene3D === "undefined") init3DLab(); }, 80); }
 document.querySelectorAll(".nav-pill").forEach(btn => { btn.classList.remove("bg-navy", "text-white", "shadow-xs"); btn.classList.add("text-slate-600"); });
 const activeBtn = document.getElementById(`nav-${view}`);
 if (activeBtn) { activeBtn.classList.add("bg-navy", "text-white", "shadow-xs"); activeBtn.classList.remove("text-slate-600"); }
@@ -3264,5 +3322,175 @@ window.submitBarcodeCheckout = async function(code) {
 };
 </script>
 <script src="app.js"></script>
+<script>
+// ===== 3D KUTUBXONA ZALI (Simulyator) =====
+let scene3D, camera3D, renderer3D, controls3D, character3D, books3D = [], raycaster3D, pointer3D;
+
+function init3DLab() {
+  const container = document.getElementById("lab3d-canvas");
+  if (!container) return;
+  if (typeof THREE === "undefined") { container.innerHTML = "<div class='p-6 text-center text-rose-600 font-bold'>Three.js yuklanmadi. Sahifani yangilang.</div>"; return; }
+  scene3D = new THREE.Scene();
+  scene3D.background = new THREE.Color(0xeef2f7);
+  scene3D.fog = new THREE.Fog(0xeef2f7, 10, 60);
+
+  camera3D = new THREE.PerspectiveCamera(60, container.clientWidth / container.clientHeight, 0.1, 100);
+  camera3D.position.set(0, 4, 10);
+
+  renderer3D = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  renderer3D.setSize(container.clientWidth, container.clientHeight);
+  renderer3D.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer3D.shadowMap.enabled = true;
+  container.appendChild(renderer3D.domElement);
+
+  const hemi = new THREE.HemisphereLight(0xffffff, 0x444444, 0.7);
+  scene3D.add(hemi);
+  const dir = new THREE.DirectionalLight(0xffffff, 0.9);
+  dir.position.set(5, 12, 8);
+  dir.castShadow = true;
+  dir.shadow.mapSize.set(1024, 1024);
+  scene3D.add(dir);
+
+  // Yerdan
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshStandardMaterial({ color: 0xf8fafc }));
+  floor.rotation.x = -Math.PI / 2;
+  floor.receiveShadow = true;
+  scene3D.add(floor);
+
+  // Devorlar
+  const wallMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0 });
+  const backWall = new THREE.Mesh(new THREE.PlaneGeometry(40, 12), wallMat);
+  backWall.position.set(0, 6, -10);
+  backWall.receiveShadow = true;
+  scene3D.add(backWall);
+  const leftWall = new THREE.Mesh(new THREE.PlaneGeometry(40, 12), wallMat);
+  leftWall.rotation.y = Math.PI / 2;
+  leftWall.position.set(-10, 6, 0);
+  leftWall.receiveShadow = true;
+  scene3D.add(leftWall);
+  const rightWall = new THREE.Mesh(new THREE.PlaneGeometry(40, 12), wallMat);
+  rightWall.rotation.y = -Math.PI / 2;
+  rightWall.position.set(10, 6, 0);
+  rightWall.receiveShadow = true;
+  scene3D.add(rightWall);
+
+  // Xarakter (2 ta tanlov: o'g'il bola / qiz bola)
+  character3D = new THREE.Group();
+  const bodyColor = new THREE.Color(0x3b82f6);
+  const body = new THREE.Mesh(new THREE.CapsuleGeometry(0.35, 1, 4, 16), new THREE.MeshStandardMaterial({ color: bodyColor }));
+  body.castShadow = true;
+  body.userData = { part: "body" };
+  character3D.add(body);
+  const head = new THREE.Mesh(new THREE.SphereGeometry(0.32, 16, 16), new THREE.MeshStandardMaterial({ color: 0xe2e8f0 }));
+  head.position.y = 1.15;
+  head.castShadow = true;
+  character3D.add(head);
+  character3D.position.set(0, 1.5, 0);
+  scene3D.add(character3D);
+
+  // Rakalar va kitoblar (state.books dan)
+  const shelfMat = new THREE.MeshStandardMaterial({ color: 0x16304b });
+  const bookColors = [0xb89444, 0x16304b, 0x3b82f6, 0xec4899, 0x10b981];
+  const booksData = state.books.slice(0, 12).map((b, i) => ({
+    id: b.id, title: b.title, author: b.author, category: b.category, location: b.location,
+    x: (i % 4) * 3 - 4.5, z: Math.floor(i / 4) * 3 - 3
+  }));
+  booksData.forEach((b, i) => {
+    const shelf = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.08, 0.5), shelfMat);
+    shelf.position.set(b.x, 0.45, b.z);
+    shelf.receiveShadow = true;
+    scene3D.add(shelf);
+
+    const book = new THREE.Mesh(new THREE.BoxGeometry(0.32, 1.5, 0.22), new THREE.MeshStandardMaterial({ color: bookColors[i % bookColors.length] }));
+    book.position.set(b.x, 1.2, b.z + 0.27);
+    book.castShadow = true;
+    book.receiveShadow = true;
+    book.userData = b;
+    scene3D.add(book);
+    books3D.push(book);
+  });
+
+  raycaster3D = new THREE.Raycaster();
+  pointer3D = new THREE.Vector2();
+
+  controls3D = new THREE.OrbitControls(camera3D, renderer3D.domElement);
+  controls3D.enableDamping = true;
+  controls3D.minDistance = 4;
+  controls3D.maxDistance = 28;
+  controls3D.target.set(0, 1, 0);
+
+  window.addEventListener("resize", on3DResize);
+  renderer3D.domElement.addEventListener("pointerdown", on3DClick);
+  animate3D();
+}
+
+function on3DResize() {
+  const container = document.getElementById("lab3d-canvas");
+  if (!camera3D || !renderer3D || !container) return;
+  camera3D.aspect = container.clientWidth / container.clientHeight;
+  camera3D.updateProjectionMatrix();
+  renderer3D.setSize(container.clientWidth, container.clientHeight);
+}
+
+function animate3D() {
+  requestAnimationFrame(animate3D);
+  if (controls3D) controls3D.update();
+  if (renderer3D && scene3D && camera3D) renderer3D.render(scene3D, camera3D);
+}
+
+function toggle3DCharacter() {
+  if (!character3D) return;
+  const body = character3D.children.find(c => c.userData && c.userData.part === "body");
+  if (!body) return;
+  const isBoy = body.material.color.getHex() !== 0xec4899;
+  body.material.color.set(isBoy ? 0xec4899 : 0x3b82f6);
+  document.getElementById("btn3d-char").textContent = "Xarakter: " + (isBoy ? "Qiz bola" : "O'g'il bola");
+}
+
+function reset3DCamera() {
+  if (!camera3D || !controls3D) return;
+  camera3D.position.set(0, 4, 10);
+  camera3D.lookAt(0, 1, 0);
+  controls3D.target.set(0, 1, 0);
+  controls3D.update();
+}
+
+function on3DClick(event) {
+  if (!renderer3D || !camera3D || !raycaster3D || !pointer3D) return;
+  const rect = renderer3D.domElement.getBoundingClientRect();
+  pointer3D.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+  pointer3D.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+  raycaster3D.setFromCamera(pointer3D, camera3D);
+  const intersects = raycaster3D.intersectObjects(books3D);
+  if (intersects.length > 0) {
+    show3DBookCard(intersects[0].object.userData);
+  }
+}
+
+function show3DBookCard(b) {
+  document.getElementById("lab3d-book-title").textContent = b.title;
+  document.getElementById("lab3d-book-meta").textContent = b.author + " · " + b.category;
+  document.getElementById("lab3d-book-desc").textContent = "Bu kitob 3D zalda ko'rsatilgan. Uni bron qilib o'qishingiz mumkin.";
+  document.getElementById("lab3d-book-loc").textContent = b.location;
+  const card = document.getElementById("lab3d-book-card");
+  card.classList.remove("hidden");
+  if (character3D && b.x !== undefined && b.z !== undefined) {
+    character3D.lookAt(new THREE.Vector3(b.x, 0, b.z));
+  }
+}
+
+function close3DBookCard() {
+  document.getElementById("lab3d-book-card").classList.add("hidden");
+}
+
+function reserveBookFrom3D() {
+  const title = document.getElementById("lab3d-book-title").textContent;
+  const book = state.books.find(b => b.title === title);
+  if (!book) { showToast("Kitob topilmadi", "error"); return; }
+  if (!state.user) { state.pendingBookId = book.id; openLoginModal("Bron qilish uchun tizimga kiring."); return; }
+  close3DBookCard();
+  if (typeof reserveBook === "function") reserveBook(book.id);
+}
+</script>
 </body>
 </html>
