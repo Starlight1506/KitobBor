@@ -56,6 +56,7 @@ async def lifespan(app: FastAPI):
 # ============================================================
 # APP
 # ============================================================
+from routers import dictionaries
 app = FastAPI(title="KitobBor API", version="2.0", lifespan=lifespan)
 
 # ============================================================
@@ -1173,3 +1174,5 @@ def admin_get_returns(nfc_uid: str, current_user: dict = Depends(get_current_use
     
     return {"loans": loans}
 
+
+app.include_router(dictionaries.router)
