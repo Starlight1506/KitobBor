@@ -1112,7 +1112,6 @@ html:not([data-theme="dark"]) .book-card:hover {
 </style>
 <script src="https://unpkg.com/html5-qrcode"></script>
 <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
-<script src="https://unpkg.com/three@0.160.0/examples/jsm/controls/OrbitControls.js"></script>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-gold/20 selection:text-navy">
 <!-- ==================== NAVBAR ==================== -->
@@ -3324,7 +3323,8 @@ window.submitBarcodeCheckout = async function(code) {
 <script src="app.js"></script>
 <script>
 // ===== 3D KUTUBXONA ZALI (Simulyator) =====
-let scene3D, camera3D, renderer3D, controls3D, character3D, books3D = [], raycaster3D, pointer3D;
+let scene3D, camera3D, renderer3D, character3D, books3D = [], raycaster3D, pointer3D;
+let lab3dIsDragging = false, lab3dLastX = 0, lab3dLastY = 0, lab3dPhi = Math.PI / 3, lab3dTheta = 0, lab3dRadius = 10;
 
 function init3DLab() {
   const container = document.getElementById("lab3d-canvas");
@@ -3413,14 +3413,11 @@ function init3DLab() {
   raycaster3D = new THREE.Raycaster();
   pointer3D = new THREE.Vector2();
 
-  controls3D = new THREE.OrbitControls(camera3D, renderer3D.domElement);
-  controls3D.enableDamping = true;
-  controls3D.minDistance = 4;
-  controls3D.maxDistance = 28;
-  controls3D.target.set(0, 1, 0);
-
   window.addEventListener("resize", on3DResize);
-  renderer3D.domElement.addEventListener("pointerdown", on3DClick);
+  renderer3D.domElement.addEventListener("pointerdown", (e) => { lab3dIsDragging = true; lab3dLastX = e.clientX; lab3dLastY = e.clientY; on3DClick(e); });
+  renderer3D.domElement.addEventListener("pointermove", on3DMove);
+  renderer3D.domElement.addEventListener("pointerup", () => { lab3dIsDragging = false; });
+  renderer3D.domElement.addEventListener("wheel", on3DWheel, { passive: false });
   animate3D();
 }
 
@@ -3434,8 +3431,31 @@ function on3DResize() {
 
 function animate3D() {
   requestAnimationFrame(animate3D);
-  if (controls3D) controls3D.update();
+  if (!lab3dIsDragging) {
+    lab3dTheta += 0.0015;
+  }
+  if (camera3D) {
+    camera3D.position.x = lab3dRadius * Math.sin(lab3dPhi) * Math.sin(lab3dTheta);
+    camera3D.position.z = lab3dRadius * Math.sin(lab3dPhi) * Math.cos(lab3dTheta);
+    camera3D.position.y = lab3dRadius * Math.cos(lab3dPhi);
+    camera3D.lookAt(0, 1, 0);
+  }
   if (renderer3D && scene3D && camera3D) renderer3D.render(scene3D, camera3D);
+}
+
+function on3DMove(event) {
+  if (!lab3dIsDragging) return;
+  const dx = event.clientX - lab3dLastX;
+  const dy = event.clientY - lab3dLastY;
+  lab3dLastX = event.clientX;
+  lab3dLastY = event.clientY;
+  lab3dTheta += dx * 0.005;
+  lab3dPhi = Math.max(0.3, Math.min(Math.PI - 0.3, lab3dPhi + dy * 0.005));
+}
+
+function on3DWheel(event) {
+  event.preventDefault();
+  lab3dRadius = Math.max(4, Math.min(28, lab3dRadius - event.deltaY * 0.02));
 }
 
 function toggle3DCharacter() {
@@ -3448,15 +3468,16 @@ function toggle3DCharacter() {
 }
 
 function reset3DCamera() {
-  if (!camera3D || !controls3D) return;
-  camera3D.position.set(0, 4, 10);
-  camera3D.lookAt(0, 1, 0);
-  controls3D.target.set(0, 1, 0);
-  controls3D.update();
+  if (!camera3D) return;
+  lab3dPhi = Math.PI / 3;
+  lab3dTheta = 0;
+  lab3dRadius = 10;
+  lab3dIsDragging = false;
 }
 
 function on3DClick(event) {
   if (!renderer3D || !camera3D || !raycaster3D || !pointer3D) return;
+  if (lab3dIsDragging) { lab3dIsDragging = false; return; }
   const rect = renderer3D.domElement.getBoundingClientRect();
   pointer3D.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
   pointer3D.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
