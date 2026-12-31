@@ -1168,6 +1168,33 @@ html:not([data-theme="dark"]) .book-card:hover {
   height: 400px; color: #94a3b8;
 }
 .lab2d-empty .lab2d-empty-icon { font-size: 64px; margin-bottom: 12px; opacity: .5; }
+
+/* ===== KB2: Haqiqiy kutubxona javoni (mahogany + gold) ===== */
+#lab2d-canvas{background:linear-gradient(180deg,#f3ecdd 0%,#eae0ca 76%,#cdb891 76.5%,#c0a97e 100%)}
+.kb2-wall{position:relative;margin:0 auto 52px;max-width:1320px;background:linear-gradient(180deg,#5a2c1c,#4a2113 55%,#3c1a0f);border:3px solid #24100a;border-radius:6px;box-shadow:0 26px 55px -14px rgba(42,18,10,.6),inset 0 0 70px rgba(0,0,0,.35)}
+.kb2-cornice{height:28px;background:repeating-linear-gradient(90deg,#d4af37 0 14px,#b89444 14px 28px,#8c6d1f 28px 42px);border-bottom:4px solid #24100a;box-shadow:inset 0 -4px 7px rgba(0,0,0,.45),0 2px 0 #e6c65a;border-radius:3px 3px 0 0}
+.kb2-base{height:36px;background:linear-gradient(180deg,#4a2113,#301509);border-top:4px solid #d4af37;border-radius:0 0 3px 3px}
+.kb2-body{display:flex;padding:10px 12px}
+.kb2-column{width:32px;flex-shrink:0;background:linear-gradient(90deg,#331709,#6b3220 42%,#8a4a30 58%,#331709);border-radius:4px;position:relative;box-shadow:inset 0 0 12px rgba(0,0,0,.5)}
+.kb2-column::before{content:"";position:absolute;top:-9px;left:-7px;right:-7px;height:17px;background:linear-gradient(180deg,#e6c65a,#8c6d1f);border-radius:5px 5px 0 0;box-shadow:0 2px 4px rgba(0,0,0,.4)}
+.kb2-column::after{content:"";position:absolute;bottom:-7px;left:-7px;right:-7px;height:15px;background:linear-gradient(180deg,#8c6d1f,#e6c65a);border-radius:0 0 5px 5px}
+.kb2-bay{flex:1;display:flex;flex-direction:column;margin:0 5px;background:#170a05;border:2px solid #24100a;box-shadow:inset 0 0 30px rgba(0,0,0,.7)}
+.kb2-shelf{position:relative;flex:1;display:flex;align-items:flex-end;gap:3px;padding:16px 10px 18px;min-height:200px;content-visibility:auto}
+.kb2-shelf::after{content:"";position:absolute;left:-2px;right:-2px;bottom:0;height:13px;background:linear-gradient(180deg,#7a3a24,#4a2113);border-top:2px solid #d4af37;box-shadow:0 5px 10px rgba(0,0,0,.55)}
+.kb2-spine{position:relative;border-radius:2px 2px 0 0;background:linear-gradient(90deg,rgba(0,0,0,.5),transparent 24%,rgba(255,255,255,.16) 50%,transparent 78%,rgba(0,0,0,.45)),var(--bc,#16304b);box-shadow:inset 0 0 0 1px rgba(0,0,0,.4),2px 0 5px rgba(0,0,0,.45);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .18s ease,filter .18s ease;flex-shrink:0}
+.kb2-spine::before,.kb2-spine::after{content:"";position:absolute;left:14%;right:14%;height:2px;background:#d4af37;opacity:.9}
+.kb2-spine::before{top:11px}.kb2-spine::after{bottom:16px}
+.kb2-spine-txt{writing-mode:vertical-rl;text-orientation:mixed;font-size:9px;font-weight:700;color:rgba(244,228,180,.95);letter-spacing:.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-height:calc(100% - 38px);font-family:Georgia,"Times New Roman",serif}
+.kb2-spine:hover{transform:translateY(-13px);filter:brightness(1.3);z-index:30}
+.kb2-tilt{transform:rotate(7deg);transform-origin:bottom left}
+.kb2-tilt:hover{transform:rotate(7deg) translateY(-13px)}
+.kb2-tip{display:none;position:absolute;bottom:calc(100% + 12px);left:50%;transform:translateX(-50%);width:220px;background:#0f172a;border:1px solid #d4af37;color:#f1f5f9;border-radius:12px;padding:10px 13px;font-size:11px;z-index:60;box-shadow:0 14px 30px rgba(0,0,0,.55);pointer-events:none;text-align:center}
+.kb2-tip b{color:#d4af37;font-size:12px;display:block;margin-bottom:2px}
+.kb2-tip small{color:#94a3b8}
+.kb2-tip-st{display:inline-block;margin-top:7px;padding:2px 10px;border-radius:999px;font-size:10px;font-weight:800}
+.kb2-tip-st.ok{background:#ecfdf5;color:#065f46}
+.kb2-tip-st.no{background:#fef2f2;color:#991b1b}
+.kb2-spine:hover .kb2-tip{display:block}
 </style>
 <script src="https://unpkg.com/html5-qrcode"></script>
 </head>
@@ -3412,51 +3439,41 @@ function getBookColor(i) {
 function render2DLab() {
   const canvas = document.getElementById("lab2d-canvas");
   if (!canvas) return;
-  canvas.innerHTML = "";
-
-  // A-Z (ingliz alifbosi) bo‘yicha saralash
-  const list = [...lab2dBooks].sort((a, b) => {
-    const ta = (a.title || "").toLowerCase();
-    const tb = (b.title || "").toLowerCase();
-    return ta < tb ? -1 : ta > tb ? 1 : 0;
-  });
-
-  if (list.length === 0) {
-    canvas.innerHTML = `
-      <div class="lab2d-empty">
-        <div class="lab2d-empty-icon">📚</div>
-        <p class="text-sm font-medium text-navy">Kitob topilmadi</p>
-        <p class="text-xs text-slate-400">Qidiruv maydonini tozalang yoki boshqa so‘z kiriting.</p>
-      </div>`;
+  const list = (typeof lab2dBooks !== "undefined" && lab2dBooks) ? lab2dBooks : [...state.books];
+  if (!list.length) {
+    canvas.innerHTML = '<div class="lab2d-empty"><div class="lab2d-empty-icon">📚</div><p>Kitob topilmadi</p></div>';
     return;
   }
-
-  // 6 ta shkaf qatori (har birida 5 ta kitob)
-  const rows = 6;
-  const perRow = 5;
-  for (let r = 0; r < rows; r++) {
-    const rowEl = document.createElement("div");
-    rowEl.className = "lab2d-shelf-row";
-    const shelf = document.createElement("div");
-    shelf.className = "lab2d-shelf";
-    rowEl.appendChild(shelf);
-
-    for (let c = 0; c < perRow; c++) {
-      const idx = r * perRow + c;
-      if (idx >= list.length) break;
-      const b = list[idx];
-      const book = document.createElement("div");
-      book.className = "lab2d-book2d";
-      book.style.background = getBookColor(idx);
-      book.style.left = (c * 46 + 10) + "px";
-      book.setAttribute("data-title", b.title);
-      book.title = b.title;
-      book.onclick = (e) => { e.stopPropagation(); open2DBookCard(b); };
-      rowEl.appendChild(book);
+  const PER_ROW = 14, ROWS = 5;
+  let html = "";
+  for (let w = 0; w < list.length; w += PER_ROW * ROWS) {
+    const chunk = list.slice(w, w + PER_ROW * ROWS);
+    html += '<div class="kb2-wall"><div class="kb2-cornice"></div><div class="kb2-body">';
+    for (let b = 0; b < 4; b++) {
+      html += '<div class="kb2-column"></div><div class="kb2-bay">';
+      for (let r = 0; r < ROWS; r++) {
+        html += '<div class="kb2-shelf">';
+        const rowItems = chunk.slice(r * PER_ROW, (r + 1) * PER_ROW);
+        rowItems.forEach((bk, ri) => {
+          const idx = w + r * PER_ROW + ri;
+          const h = 150 + (bk.id * 37) % 42;
+          const wd = 20 + (bk.id * 13) % 16;
+          const tilt = (bk.id % 9 === 4) ? " kb2-tilt" : "";
+          const col = getBookColor(bk.id);
+          const t = String(bk.title || "").replace(/"/g, "&quot;");
+          const a = String(bk.author || "").replace(/"/g, "&quot;");
+          const ok = bk.is_available;
+          html += '<div class="kb2-spine' + tilt + '" style="height:' + h + 'px;width:' + wd + 'px;--bc:' + col + '" onclick="open2DBookCard(lab2dBooks[' + idx + '])">' +
+            '<span class="kb2-spine-txt">' + t + '</span>' +
+            '<div class="kb2-tip"><b>' + t + '</b><small>' + a + '</small><br><span class="kb2-tip-st ' + (ok ? 'ok' : 'no') + '">' + (ok ? 'Mavjud' : 'Band') + '</span></div></div>';
+        });
+        html += '</div>';
+      }
+      html += '</div>';
     }
-
-    canvas.appendChild(rowEl);
+    html += '<div class="kb2-column"></div></div><div class="kb2-base"></div></div>';
   }
+  canvas.innerHTML = html;
 }
 
 function filter2DBooks(q) {
