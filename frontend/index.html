@@ -1102,25 +1102,74 @@ html:not([data-theme="dark"]) .book-card:hover {
 .kb-kpi-card.active .kb-kpi-ft::after{content:" · ✓ Faol"}
 #admin-filter-tag{cursor:pointer}
 
-/* ===== 3D KUTUBXONA ZALI (Simulyator) ===== */
-#lab3d-canvas { display: block; background: #f0f4f8; width: 100%; height: 100%; }
-#lab3d-ui { backdrop-filter: blur(10px); }
-#lab3d-hint { letter-spacing: -0.01em; }
-#lab3d-book-card { animation: lab3dFadeIn .4s cubic-bezier(.16,1,.3,1) both; }
-@keyframes lab3dFadeIn { from { opacity:0; transform: translateY(16px) scale(.97); } to { opacity:1; transform: translateY(0) scale(1); } }
-#lab3d-book-card button { transition: transform .15s ease, background .15s ease, box-shadow .15s ease; }
-#lab3d-book-card button:active { transform: scale(.97); }
-#lab3d-loading {
-  position: absolute; inset: 0; z-index: 50; display: flex; flex-direction: column;
+/* ===== 2D KUTUBXONA ZALI ===== */
+#lab2d-canvas { display: block; width: 100%; height: 100%; }
+#lab2d-loading {
+  position: absolute; inset: 0; z-index: 50; display: none; flex-direction: column;
   align-items: center; justify-content: center; background: rgba(255,255,255,.94);
   backdrop-filter: blur(6px); color: #16304b; font-weight: 700; gap: 10px;
 }
-#lab3d-loading .spin { width: 40px; height: 40px; border: 3px solid rgba(184,148,68,.25); border-top-color: #b89444; border-radius: 50%; animation: spin 0.8s linear infinite; }
+#lab2d-loading .spin { width: 40px; height: 40px; border: 3px solid rgba(184,148,68,.25); border-top-color: #b89444; border-radius: 50%; animation: spin 0.8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
+
+.lab2d-search-box {
+  background: rgba(255,255,255,.85); backdrop-filter: blur(10px);
+  border: 1px solid rgba(22,48,75,.1); border-radius: 14px;
+  box-shadow: 0 10px 30px -18px rgba(22,48,75,.35);
+}
+.lab2d-search-input {
+  width: 100%; padding: 12px 18px; border: 1px solid rgba(22,48,75,.12);
+  border-radius: 12px; font-size: 15px; outline: none; background: #fff;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.lab2d-search-input:focus { border-color: #b89444; box-shadow: 0 0 0 4px rgba(184,148,68,.14); }
+
+.lab2d-shelf-row {
+  display: flex; gap: 14px; align-items: center; margin-bottom: 26px;
+  padding: 0 6px;
+}
+.lab2d-shelf {
+  width: 210px; height: 14px; border-radius: 7px;
+  background: #8d6e4f; position: relative; box-shadow: inset 0 2px 4px rgba(0,0,0,.2);
+}
+.lab2d-shelf::after {
+  content:''; position:absolute; left:50%; top:-60px; width:1px; height:60px; background:rgba(141,110,79,.35); transform:translateX(-50%);
+}
+.lab2d-book2d {
+  width: 42px; height: 120px; border-radius: 3px;
+  position: absolute; bottom: 14px; cursor: pointer;
+  box-shadow: 2px 2px 0 rgba(0,0,0,.15);
+  transition: transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s ease, z-index .1s ease;
+}
+.lab2d-book2d:hover {
+  transform: translateY(-18px) scale(1.03);
+  box-shadow: 4px 6px 0 rgba(0,0,0,.25), 0 12px 24px -8px rgba(22,48,75,.35);
+  z-index: 5;
+}
+.lab2d-book2d::after {
+  content: attr(data-title); position: absolute; left: 50%; bottom: -26px;
+  transform: translateX(-50%) rotate(-90deg);
+  transform-origin: bottom center;
+  font-size: 11px; font-weight: 700; color: #f8fafc; white-space: nowrap;
+  letter-spacing: 0.5px; text-shadow: 0 1px 2px rgba(0,0,0,.45);
+  pointer-events: none;
+}
+.lab2d-aisle {
+  display: flex; flex-direction: column; gap: 18px;
+  padding: 24px 0; max-width: 100%;
+}
+.lab2d-book-card { animation: lab2dFadeIn .4s cubic-bezier(.16,1,.3,1) both; }
+@keyframes lab2dFadeIn { from { opacity:0; transform: translateY(16px) scale(.97); } to { opacity:1; transform: translateY(0) scale(1); } }
+#lab2d-book-card button { transition: transform .15s ease, background .15s ease, box-shadow .15s ease; }
+#lab2d-book-card button:active { transform: scale(.97); }
+
+.lab2d-empty {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  height: 400px; color: #94a3b8;
+}
+.lab2d-empty .lab2d-empty-icon { font-size: 64px; margin-bottom: 12px; opacity: .5; }
 </style>
 <script src="https://unpkg.com/html5-qrcode"></script>
-<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
-<script src="https://unpkg.com/three@0.160.0/examples/jsm/loaders/GLTFLoader.js"></script>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-gold/20 selection:text-navy">
 <!-- ==================== NAVBAR ==================== -->
@@ -1138,7 +1187,7 @@ html:not([data-theme="dark"]) .book-card:hover {
 <button type="button" id="nav-home" onclick="switchView('home')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all bg-navy text-white shadow-xs"><span data-i18n="nav_home">Bosh sahifa</span></button>
 <button type="button" id="nav-catalog" onclick="switchView('catalog')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_catalog">Katalog</span></button>
 <button type="button" id="nav-cabinet" onclick="handleCabinetNav()" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_cabinet">Mening kabinetim</span></button>
-<button type="button" id="nav-3dzal" onclick="switchView('3dzal')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_3dzal">3D Zal</span></button>
+<button type="button" id="nav-3dzal" onclick="switchView('3dzal')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_3dzal">Zal</span></button>
 <button type="button" id="nav-admin" onclick="switchView('admin')" class="hidden nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-gold-dark hover:text-navy items-center gap-1.5">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
 <span data-i18n="nav_admin">Admin Panel</span>
@@ -1511,63 +1560,63 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 </aside>
 </div>
 </section>
-<!-- ==================== VIEW: 3D KUTUBXONA ZALI (Simulyator) ==================== -->
+<!-- ==================== VIEW: 2D KUTUBXONA ZALI ==================== -->
 <section id="view-3dzal" class="hidden flex-1 w-full bg-slate-50">
 <div class="max-w-[1400px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
 <div>
-<h2 class="font-extrabold text-2xl sm:text-3xl text-navy tracking-tight">🏛️ <span data-i18n="title_3dzal">3D Kutubxona Zali</span></h2>
-<p class="text-sm text-slate-500 mt-1">Talaba xarakterni tanlang, zalda aylanib yuring va kitobni bosing.</p>
+<h2 class="font-extrabold text-2xl sm:text-3xl text-navy tracking-tight">🏛️ <span data-i18n="title_3dzal">Kutubxona Zali</span></h2>
+<p class="text-sm text-slate-500 mt-1">Kitoblarni A → Z tartibida ko‘ring, qidiring va ustiga bosing.</p>
 </div>
-<div class="flex gap-2">
-<button type="button" onclick="toggle3DCharacter()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-navy to-navy-dark text-white text-sm font-bold shadow-soft hover:shadow-elevated transition-all" id="btn3d-char">👦 Xarakter: O'g'il bola</button>
 <button type="button" onclick="switchView('home')" class="px-5 py-2.5 rounded-xl border border-slate-200 text-navy hover:bg-slate-100 text-sm font-bold transition-all">Orqaga</button>
 </div>
+
+<!-- Yuqorida qidiruv -->
+<div class="lab2d-search-box px-4 py-3 mb-6 w-full max-w-2xl">
+<input type="text" id="lab2d-search-input" class="lab2d-search-input" placeholder="Kitob nomi, muallif yoki kategoriya orqali qidirish..." oninput="filter2DBooks(this.value)" spellcheck="false"/>
 </div>
-<div id="lab3d-container" class="relative w-full h-[700px] sm:h-[800px] rounded-2xl border border-slate-200 overflow-hidden shadow-xl bg-white ring-1 ring-slate-200/80">
-<div id="lab3d-loading" class="hidden">
+
+<div id="lab2d-container" class="relative w-full h-[720px] sm:h-[820px] rounded-2xl border border-slate-200 overflow-hidden shadow-xl bg-white ring-1 ring-slate-200/80">
+<div id="lab2d-loading" style="display:none;">
 <div class="spin"></div>
-<div class="text-sm">3D zal yuklanmoqda...</div>
+<div class="text-sm">Zal yuklanmoqda...</div>
 </div>
-<div id="lab3d-canvas" class="w-full h-full"></div>
-<div id="lab3d-ui" class="absolute inset-0 flex flex-col justify-between p-6 pointer-events-none z-20">
-<div class="flex justify-between items-start">
-<div class="bg-white/90 backdrop-blur-md p-4 rounded-2xl border border-slate-200 shadow-sm ring-1 ring-white/50">
-<p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">3D Simulyator</p>
-<p id="lab3d-hint" class="text-sm text-navy font-medium leading-relaxed">🖱️ Suzish — kamera aylanishi · 🖱️ Boshiga bosish — kitobni tanlash · ⌨️ Wheel — zo‘m</p>
+<div id="lab2d-canvas" class="w-full h-full p-8 sm:p-12 overflow-y-auto"></div>
 </div>
-<div class="flex gap-2">
-<button type="button" onclick="reset3DCamera()" class="p-3 bg-white/90 backdrop-blur-md rounded-xl border border-slate-200 text-navy hover:bg-white hover:shadow-sm transition-all" title="Kamerani tiklash">📷</button>
-<button type="button" onclick="switchView('home')" class="p-3 bg-white/90 backdrop-blur-md rounded-xl border border-slate-200 text-navy hover:bg-white hover:shadow-sm transition-all" title="Asosiy sahifa">✕</button>
-</div>
-</div>
-<div id="lab3d-book-card" class="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-lg hidden pointer-events-auto bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden ring-1 ring-white">
+
+<!-- Kitob karta -->
+<div id="lab2d-book-card" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+<div class="bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden w-full max-w-2xl max-h-[90vh] flex flex-col ring-1 ring-white">
 <div class="p-5 border-b border-slate-100 bg-gradient-to-b from-white to-slate-50">
 <div class="flex items-center gap-3">
 <div class="w-10 h-10 rounded-xl bg-gold-pale flex items-center justify-center text-gold-dark font-bold text-xs">📖</div>
 <div>
-<h3 id="lab3d-book-title" class="font-bold text-navy text-lg">Kitob nomi</h3>
-<p id="lab3d-book-meta" class="text-xs text-slate-500 mt-0.5">Muallif · Kategoriya</p>
+<h3 id="lab2d-book-title" class="font-bold text-navy text-lg">Kitob nomi</h3>
+<p id="lab2d-book-meta" class="text-xs text-slate-500 mt-0.5">Muallif · Kategoriya</p>
 </div>
-<button type="button" onclick="close3DBookCard()" class="ml-auto p-1.5 rounded-lg text-slate-400 hover:text-navy hover:bg-slate-100 transition-colors">
+<button type="button" onclick="close2DBookCard()" class="ml-auto p-1.5 rounded-lg text-slate-400 hover:text-navy hover:bg-slate-100 transition-colors">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
 </button>
 </div>
 </div>
-<div class="p-5">
-<p id="lab3d-book-desc" class="text-sm text-slate-600 line-clamp-3 mb-4"></p>
-<div class="mt-3 flex items-center gap-2">
+<div class="p-6 flex-1 overflow-y-auto">
+<p id="lab2d-book-desc" class="text-sm text-slate-600 line-clamp-4 mb-6"></p>
+<div class="mt-4 flex items-center gap-2">
 <span class="text-xs font-bold text-gold-dark">📍 Joylashuv:</span>
-<span id="lab3d-book-loc" class="text-xs text-slate-600 font-mono">Zal · Javon · Tokcha</span>
+<span id="lab2d-book-loc" class="text-xs text-slate-600 font-mono">Zal · Javon · Tokcha</span>
+</div>
+<div class="mt-6 flex items-center gap-2">
+<span class="text-xs font-bold text-slate-400">Holati:</span>
+<span id="lab2d-book-status" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold border">Mavjud</span>
 </div>
 </div>
-<div class="px-5 pb-5 flex justify-end gap-3">
-<button type="button" onclick="close3DBookCard()" class="px-5 py-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 text-sm font-medium transition-colors">Yopish</button>
-<button type="button" onclick="reserveBookFrom3D()" class="px-6 py-2 rounded-xl bg-gradient-to-r from-gold to-gold-dark text-white text-sm font-bold shadow-soft hover:shadow-elevated transition-all active:scale-95">📖 O'qish / Bron qilish</button>
+<div class="px-6 pb-6 flex justify-end gap-3">
+<button type="button" onclick="close2DBookCard()" class="px-5 py-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 text-sm font-medium transition-colors">Yopish</button>
+<button type="button" onclick="reserveBookFrom2D()" class="px-6 py-2 rounded-xl bg-gradient-to-r from-gold to-gold-dark text-white text-sm font-bold shadow-soft hover:shadow-elevated transition-all active:scale-95">📖 O'qish / Bron qilish</button>
 </div>
 </div>
 </div>
-</div>
+
 <p class="mt-4 text-xs text-slate-400 text-center">Kitob ustiga bosing, uning ma'lumotlarini ko'ring va bron qiling.</p>
 </div>
 </section>
@@ -1937,7 +1986,7 @@ if (view === "home") { homeEl.classList.remove("hidden"); heroEl.classList.remov
 else if (view === "catalog") { homeEl.classList.remove("hidden"); heroEl.classList.remove("hidden"); scrollToCatalog(); }
 else if (view === "cabinet") { cabEl.classList.remove("hidden"); renderCabinetView(); window.scrollTo({ top: 0, behavior: "smooth" }); }
 else if (view === "admin") { admEl.classList.remove("hidden"); renderAdminView(); window.scrollTo({ top: 0, behavior: "smooth" }); }
-else if (view === "3dzal") { if (dzalEl) dzalEl.classList.remove("hidden"); window.scrollTo({ top: 0, behavior: "smooth" }); setTimeout(() => { if (typeof init3DLab === "function" && typeof scene3D === "undefined") init3DLab(); }, 80); }
+else if (view === "3dzal") { if (dzalEl) dzalEl.classList.remove("hidden"); window.scrollTo({ top: 0, behavior: "smooth" }); setTimeout(() => { if (typeof init2DLab === "function") init2DLab(); }, 80); }
 document.querySelectorAll(".nav-pill").forEach(btn => { btn.classList.remove("bg-navy", "text-white", "shadow-xs"); btn.classList.add("text-slate-600"); });
 const activeBtn = document.getElementById(`nav-${view}`);
 if (activeBtn) { activeBtn.classList.add("bg-navy", "text-white", "shadow-xs"); activeBtn.classList.remove("text-slate-600"); }
@@ -3346,332 +3395,112 @@ window.submitBarcodeCheckout = async function(code) {
 </script>
 <script src="app.js"></script>
 <script>
-// ===== 3D KUTUBXONA ZALI (Simulyator) — Meshy.ai model + chiroyli dizayn =====
-let scene3D, camera3D, renderer3D, character3D, books3D = [], raycaster3D, pointer3D;
-let lab3dIsDragging = false, lab3dLastX = 0, lab3dLastY = 0;
-let lab3dPhi = Math.PI / 3, lab3dTheta = 0, lab3dRadius = 12;
-let lab3dCharacterModel = null;   // Meshy.ai yuklagan model
-let lab3dCharWalk = 0;            // xarakterni yuritish animatsiyasi
+// ===== 2D KUTUBXONA ZALI (tez, simpilyar) =====
+let lab2dBooks = []; // A-Z saralangan nusxa
 
-// Meshy.ai orqali yuklab olingan 3D model URL (sizning modelingiz)
-const MESHY_MODEL_URL = "https://www.meshy.ai/s/T8uKnj";
+function init2DLab() {
+  const canvas = document.getElementById("lab2d-canvas");
+  if (!canvas) return;
+  render2DLab();
+}
 
-function init3DLab() {
-  const container = document.getElementById("lab3d-canvas");
-  const loading = document.getElementById("lab3d-loading");
-  if (!container) return;
-  if (typeof THREE === "undefined") {
-    container.innerHTML = "<div class='p-6 text-center text-rose-600 font-bold'>Three.js yuklanmadi. Sahifani yangilang.</div>";
-    return;
-  }
-  loading.classList.remove("hidden");
+function getBookColor(i) {
+  const colors = ["#b89444", "#16304b", "#3b82f6", "#ec4899", "#10b981", "#f59e0b", "#6366f1", "#8b5cf6"];
+  return colors[i % colors.length];
+}
 
-  // --- Scene ---
-  scene3D = new THREE.Scene();
-  scene3D.background = new THREE.Color(0xf0f4f8);
-  scene3D.fog = new THREE.FogExp2(0xf0f4f8, 0.035);
+function render2DLab() {
+  const canvas = document.getElementById("lab2d-canvas");
+  if (!canvas) return;
+  canvas.innerHTML = "";
 
-  // --- Camera ---
-  camera3D = new THREE.PerspectiveCamera(55, container.clientWidth / container.clientHeight, 0.1, 100);
-  update3DCameraPos();
-
-  // --- Renderer ---
-  renderer3D = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-  renderer3D.setSize(container.clientWidth, container.clientHeight);
-  renderer3D.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-  renderer3D.shadowMap.enabled = true;
-  renderer3D.shadowMap.type = THREE.PCFSoftShadowMap;
-  container.appendChild(renderer3D.domElement);
-
-  // --- Lighting ---
-  const ambient = new THREE.AmbientLight(0xffffff, 0.55);
-  scene3D.add(ambient);
-
-  const hemi = new THREE.HemisphereLight(0xffffff, 0x8899aa, 0.45);
-  scene3D.add(hemi);
-
-  const sun = new THREE.DirectionalLight(0xffffff, 0.85);
-  sun.position.set(8, 14, 6);
-  sun.castShadow = true;
-  sun.shadow.mapSize.set(2048, 2048);
-  sun.shadow.camera.left = -20; sun.shadow.camera.right = 20;
-  sun.shadow.camera.top = 20; sun.shadow.camera.bottom = -20;
-  sun.shadow.camera.near = 0.5; sun.shadow.camera.far = 50;
-  scene3D.add(sun);
-
-  // --- Yerdan (och yashil-oq parкет) ---
-  const floorGeo = new THREE.PlaneGeometry(60, 60, 64, 64);
-  const floorMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.6, metalness: 0.1 });
-  const floor = new THREE.Mesh(floorGeo, floorMat);
-  floor.rotation.x = -Math.PI / 2;
-  floor.receiveShadow = true;
-  scene3D.add(floor);
-
-  // --- Qalin devorlar ---
-  const wallMat = new THREE.MeshStandardMaterial({ color: 0xeef2f7, roughness: 0.7 });
-  const wallH = 10, wallL = 60;
-  const backWall = new THREE.Mesh(new THREE.PlaneGeometry(wallL, wallH), wallMat);
-  backWall.position.set(0, wallH / 2, -15);
-  backWall.receiveShadow = true;
-  scene3D.add(backWall);
-
-  const leftWall = new THREE.Mesh(new THREE.PlaneGeometry(wallL, wallH), wallMat);
-  leftWall.rotation.y = Math.PI / 2;
-  leftWall.position.set(-15, wallH / 2, 0);
-  leftWall.receiveShadow = true;
-  scene3D.add(leftWall);
-
-  const rightWall = new THREE.Mesh(new THREE.PlaneGeometry(wallL, wallH), wallMat);
-  rightWall.rotation.y = -Math.PI / 2;
-  rightWall.position.set(15, wallH / 2, 0);
-  rightWall.receiveShadow = true;
-  scene3D.add(rightWall);
-
-  // --- Kitob rakalari ---
-  const shelfMat = new THREE.MeshStandardMaterial({ color: 0x8d6e4f, roughness: 0.5 });
-  const shelfBooksMat = [0xb89444, 0x16304b, 0x3b82f6, 0xec4899, 0x10b981, 0xf59e0b, 0x6366f1];
-  const shelfGroups = [
-    { x: -13, z: -8 }, { x: -13, z: 0 }, { x: -13, z: 8 },
-    { x: 13, z: -8 }, { x: 13, z: 0 }, { x: 13, z: 8 },
-    { x: 0, z: -13 }, { x: 0, z: 13 }
-  ];
-  shelfGroups.forEach((sg, gi) => {
-    const group = new THREE.Group();
-    for (let row = 0; row < 3; row++) {
-      const shelf = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.07, 0.55), shelfMat);
-      shelf.position.set(0, 1.0 + row * 1.35, 0);
-      shelf.castShadow = true;
-      shelf.receiveShadow = true;
-      group.add(shelf);
-    }
-    group.position.set(sg.x, 0, sg.z);
-    if (Math.abs(sg.x) === 13) group.rotation.y = Math.PI / 2;
-    scene3D.add(group);
-
-    // Rakaladagi kitoblar (state.books dan)
-    const startIdx = gi * 9;
-    for (let k = 0; k < 9; k++) {
-      const b = state.books[startIdx + k];
-      if (!b) continue;
-      const row = Math.floor(k / 3);
-      const col = k % 3 - 1;
-      const bx = col * 1.5;
-      const by = 1.35 + row * 1.35;
-      const bz = 0.3;
-      const bookGeo = new THREE.BoxGeometry(1.1, 1.0, 0.16);
-      const bookMat = new THREE.MeshStandardMaterial({ color: shelfBooksMat[(gi * 9 + k) % shelfBooksMat.length] });
-      const book = new THREE.Mesh(bookGeo, bookMat);
-      book.position.set(bx, by, bz);
-      book.castShadow = true;
-      book.receiveShadow = true;
-      book.userData = { ...b, _3d: { gx: sg.x, gz: sg.z, row, col } };
-      scene3D.add(book);
-      books3D.push(book);
-    }
+  // A-Z (ingliz alifbosi) bo‘yicha saralash
+  const list = [...lab2dBooks].sort((a, b) => {
+    const ta = (a.title || "").toLowerCase();
+    const tb = (b.title || "").toLowerCase();
+    return ta < tb ? -1 : ta > tb ? 1 : 0;
   });
 
-  // --- O'quv stoli va stul ---
-  const tableMat = new THREE.MeshStandardMaterial({ color: 0x5d4037, roughness: 0.4 });
-  const table = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.08, 1.4), tableMat);
-  table.position.set(0, 0.75, 3);
-  table.castShadow = true;
-  table.receiveShadow = true;
-  scene3D.add(table);
-
-  const chairMat = new THREE.MeshStandardMaterial({ color: 0x374151, roughness: 0.5 });
-  [[-1.2, 3.3], [1.2, 3.3], [0, 4.6]].forEach(([cx, cz]) => {
-    const chair = new THREE.Group();
-    const seat = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.06, 0.6), chairMat);
-    seat.position.set(0, 0.7, 0);
-    seat.castShadow = true;
-    chair.add(seat);
-    const back = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.5, 0.06), chairMat);
-    back.position.set(0, 0.98, -0.3);
-    back.castShadow = true;
-    chair.add(back);
-    chair.position.set(cx, 0, cz);
-    scene3D.add(chair);
-  });
-
-  // --- Xarakter (Meshy.ai model yoki fallback) ---
-  character3D = new THREE.Group();
-  character3D.position.set(0, 0, 0);
-  scene3D.add(character3D);
-
-  loadMeshyCharacter();
-
-  // --- Raycaster ---
-  raycaster3D = new THREE.Raycaster();
-  pointer3D = new THREE.Vector2();
-
-  // --- Events ---
-  window.addEventListener("resize", on3DResize);
-  renderer3D.domElement.addEventListener("pointerdown", (e) => { lab3dIsDragging = true; lab3dLastX = e.clientX; lab3dLastY = e.clientY; on3DClick(e); });
-  renderer3D.domElement.addEventListener("pointermove", on3DMove);
-  renderer3D.domElement.addEventListener("pointerup", () => { lab3dIsDragging = false; });
-  renderer3D.domElement.addEventListener("wheel", on3DWheel, { passive: false });
-
-  loading.classList.add("hidden");
-  animate3D();
-}
-
-function loadMeshyCharacter() {
-  if (typeof THREE === "undefined" || typeof GLTFLoader === "undefined") { createFallbackCharacter(); return; }
-  const loader = new THREE.GLTFLoader();
-  // Meshy.ai sahifasidan to'g'ri GLB havolasini olishingiz kerak. Hozircha fallback ishlaydi.
-  loader.load(
-    MESHY_MODEL_URL,
-    (gltf) => {
-      const model = gltf.scene;
-      model.scale.setScalar(0.015); // model hajmini moslashtiring
-      model.traverse((c) => { if (c.isMesh) { c.castShadow = true; c.receiveShadow = true; } });
-      character3D.add(model);
-      lab3dCharacterModel = model;
-    },
-    undefined,
-    (err) => {
-      console.warn("[3DLab] Meshy model yuklanmadi, fallback ishlaydi:", err);
-      createFallbackCharacter();
-    }
-  );
-}
-
-function createFallbackCharacter() {
-  // Qiz bola (pink) / O'g'il bola (blue) oddiy model
-  const bodyColor = new THREE.Color(0x3b82f6);
-  const body = new THREE.Mesh(new THREE.CapsuleGeometry(0.32, 0.95, 4, 16), new THREE.MeshStandardMaterial({ color: bodyColor }));
-  body.castShadow = true;
-  body.userData = { part: "body", color: bodyColor };
-  character3D.add(body);
-
-  const head = new THREE.Mesh(new THREE.SphereGeometry(0.30, 16, 16), new THREE.MeshStandardMaterial({ color: 0xe2e8f0 }));
-  head.position.y = 1.05;
-  head.castShadow = true;
-  character3D.add(head);
-
-  // Ko'ylak/qilman
-  const shirt = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.45, 0.3), new THREE.MeshStandardMaterial({ color: 0xffffff }));
-  shirt.position.set(0, 0.75, 0.18);
-  character3D.add(shirt);
-
-  character3D.position.set(0, 0.6, 0);
-}
-
-function toggle3DCharacter() {
-  if (!character3D) return;
-  if (lab3dCharacterModel) {
-    // Meshy modelni ko'rsatish/yashirish
-    const vis = !lab3dCharacterModel.visible;
-    lab3dCharacterModel.visible = vis;
-    document.getElementById("btn3d-char").textContent = vis ? "👦 Xarakter: O'g'il bola (Meshy)" : "👤 Xarakter yashirildi";
+  if (list.length === 0) {
+    canvas.innerHTML = `
+      <div class="lab2d-empty">
+        <div class="lab2d-empty-icon">📚</div>
+        <p class="text-sm font-medium text-navy">Kitob topilmadi</p>
+        <p class="text-xs text-slate-400">Qidiruv maydonini tozalang yoki boshqa so‘z kiriting.</p>
+      </div>`;
     return;
   }
-  const body = character3D.children.find(c => c.userData && c.userData.part === "body");
-  if (!body) return;
-  const isBoy = body.userData.color.getHex() !== 0xec4899;
-  const newCol = isBoy ? 0xec4899 : 0x3b82f6;
-  body.userData.color.set(newCol);
-  body.material.color.set(newCol);
-  document.getElementById("btn3d-char").textContent = isBoy ? "👧 Xarakter: Qiz bola" : "👦 Xarakter: O'g'il bola";
-}
 
-function update3DCameraPos() {
-  if (!camera3D) return;
-  camera3D.position.x = lab3dRadius * Math.sin(lab3dPhi) * Math.sin(lab3dTheta);
-  camera3D.position.z = lab3dRadius * Math.sin(lab3dPhi) * Math.cos(lab3dTheta);
-  camera3D.position.y = lab3dRadius * Math.cos(lab3dPhi);
-  camera3D.lookAt(0, 1.2, 0);
-}
+  // 6 ta shkaf qatori (har birida 5 ta kitob)
+  const rows = 6;
+  const perRow = 5;
+  for (let r = 0; r < rows; r++) {
+    const rowEl = document.createElement("div");
+    rowEl.className = "lab2d-shelf-row";
+    const shelf = document.createElement("div");
+    shelf.className = "lab2d-shelf";
+    rowEl.appendChild(shelf);
 
-function on3DResize() {
-  const container = document.getElementById("lab3d-canvas");
-  if (!camera3D || !renderer3D || !container) return;
-  camera3D.aspect = container.clientWidth / container.clientHeight;
-  camera3D.updateProjectionMatrix();
-  renderer3D.setSize(container.clientWidth, container.clientHeight);
-}
-
-function animate3D() {
-  requestAnimationFrame(animate3D);
-  const t = performance.now() * 0.002;
-
-  if (!lab3dIsDragging) {
-    lab3dTheta += 0.0012;
-  }
-  update3DCameraPos();
-
-  // Xarakter yurish animatsiyasi (go'zal yurish)
-  if (character3D) {
-    lab3dCharWalk += 0.05;
-    character3D.position.y = 0.6 + Math.sin(lab3dCharWalk) * 0.04;
-    if (lab3dCharacterModel) {
-      lab3dCharacterModel.rotation.y = Math.sin(lab3dCharWalk * 0.5) * 0.1;
+    for (let c = 0; c < perRow; c++) {
+      const idx = r * perRow + c;
+      if (idx >= list.length) break;
+      const b = list[idx];
+      const book = document.createElement("div");
+      book.className = "lab2d-book2d";
+      book.style.background = getBookColor(idx);
+      book.style.left = (c * 46 + 10) + "px";
+      book.setAttribute("data-title", b.title);
+      book.title = b.title;
+      book.onclick = (e) => { e.stopPropagation(); open2DBookCard(b); };
+      rowEl.appendChild(book);
     }
-  }
 
-  if (renderer3D && scene3D && camera3D) renderer3D.render(scene3D, camera3D);
-}
-
-function on3DMove(event) {
-  if (!lab3dIsDragging) return;
-  const dx = event.clientX - lab3dLastX;
-  const dy = event.clientY - lab3dLastY;
-  lab3dLastX = event.clientX;
-  lab3dLastY = event.clientY;
-  lab3dTheta += dx * 0.005;
-  lab3dPhi = Math.max(0.25, Math.min(Math.PI - 0.25, lab3dPhi + dy * 0.005));
-}
-
-function on3DWheel(event) {
-  event.preventDefault();
-  lab3dRadius = Math.max(5, Math.min(30, lab3dRadius - event.deltaY * 0.02));
-}
-
-function reset3DCamera() {
-  lab3dPhi = Math.PI / 3;
-  lab3dTheta = 0;
-  lab3dRadius = 12;
-  lab3dIsDragging = false;
-}
-
-function on3DClick(event) {
-  if (!renderer3D || !camera3D || !raycaster3D || !pointer3D) return;
-  if (lab3dIsDragging) { lab3dIsDragging = false; return; }
-  const rect = renderer3D.domElement.getBoundingClientRect();
-  pointer3D.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
-  pointer3D.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
-  raycaster3D.setFromCamera(pointer3D, camera3D);
-  const intersects = raycaster3D.intersectObjects(books3D);
-  if (intersects.length > 0) {
-    show3DBookCard(intersects[0].object.userData);
+    canvas.appendChild(rowEl);
   }
 }
 
-function show3DBookCard(b) {
-  document.getElementById("lab3d-book-title").textContent = b.title;
-  document.getElementById("lab3d-book-meta").textContent = b.author + " · " + b.category;
-  document.getElementById("lab3d-book-desc").textContent = b.description || "Bu kitob 3D zalda ko'rsatilgan. Uni bron qilib o'qishingiz mumkin.";
-  document.getElementById("lab3d-book-loc").textContent = b.location;
-  const card = document.getElementById("lab3d-book-card");
+function filter2DBooks(q) {
+  const val = (q || "").trim().toLowerCase();
+  if (!val) {
+    lab2dBooks = [...state.books];
+  } else {
+    lab2dBooks = state.books.filter(b =>
+      (b.title || "").toLowerCase().includes(val) ||
+      (b.author || "").toLowerCase().includes(val) ||
+      (b.category || "").toLowerCase().includes(val)
+    );
+  }
+  render2DLab();
+}
+
+function open2DBookCard(b) {
+  document.getElementById("lab2d-book-title").textContent = b.title;
+  document.getElementById("lab2d-book-meta").textContent = b.author + " · " + b.category;
+  document.getElementById("lab2d-book-desc").textContent = b.description || "Bu kitob kutubxona zali da ko‘rsatilgan. Uni bron qilib o‘qishingiz mumkin.";
+  document.getElementById("lab2d-book-loc").textContent = b.location;
+  const avail = b.available_copies !== undefined ? b.available_copies : (b.is_available ? 1 : 0);
+  const statusEl = document.getElementById("lab2d-book-status");
+  statusEl.textContent = avail > 0 ? "Mavjud" : "Band";
+  statusEl.className = "px-2.5 py-0.5 rounded-full text-[11px] font-bold border " +
+    (avail > 0 ? "bg-emerald-50 text-emerald-700 border-emerald-200" : "bg-rose-50 text-rose-700 border-rose-200");
+  const card = document.getElementById("lab2d-book-card");
   card.classList.remove("hidden");
-  if (character3D && b._3d) {
-    const target = new THREE.Vector3(b._3d.gx, 0, b._3d.gz);
-    character3D.lookAt(target);
-  } else if (character3D && b.x !== undefined && b.z !== undefined) {
-    character3D.lookAt(new THREE.Vector3(b.x, 0, b.z));
-  }
+  card.setAttribute("aria-hidden", "false");
+  // Xarakter emas, shuning uchun faqat kitobga karantin qilamiz
 }
 
-function close3DBookCard() {
-  document.getElementById("lab3d-book-card").classList.add("hidden");
+function close2DBookCard() {
+  const card = document.getElementById("lab2d-book-card");
+  card.classList.add("hidden");
+  card.setAttribute("aria-hidden", "true");
 }
 
-function reserveBookFrom3D() {
-  const title = document.getElementById("lab3d-book-title").textContent;
+function reserveBookFrom2D() {
+  const title = document.getElementById("lab2d-book-title").textContent;
   const book = state.books.find(b => b.title === title);
   if (!book) { showToast("Kitob topilmadi", "error"); return; }
   if (!state.user) { state.pendingBookId = book.id; openLoginModal("Bron qilish uchun tizimga kiring."); return; }
-  close3DBookCard();
+  close2DBookCard();
   if (typeof reserveBook === "function") reserveBook(book.id);
 }
 </script>
