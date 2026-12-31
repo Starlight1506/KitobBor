@@ -3401,7 +3401,7 @@ let lab2dBooks = []; // A-Z saralangan nusxa
 function init2DLab() {
   const canvas = document.getElementById("lab2d-canvas");
   if (!canvas) return;
-  render2DLab();
+  if (typeof filter2DBooks === "function") { filter2DBooks(""); } else { render2DLab(); }
 }
 
 function getBookColor(i) {
