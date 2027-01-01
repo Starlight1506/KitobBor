@@ -1,4 +1,3 @@
-from backend.routers import dictionaries
 """
 KitobBor Backend API — Render + Supabase
 """
@@ -1175,4 +1174,3 @@ def admin_get_returns(nfc_uid: str, current_user: dict = Depends(get_current_use
     return {"loans": loans}
 
 
-app.include_router(dictionaries.router)
