@@ -1,4 +1,4 @@
-from routers import dictionaries
+from backend.routers import dictionaries
 """
 KitobBor Backend API — Render + Supabase
 """
