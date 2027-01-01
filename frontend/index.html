@@ -1215,7 +1215,7 @@ html:not([data-theme="dark"]) .book-card:hover {
 <button type="button" id="nav-catalog" onclick="switchView('catalog')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_catalog">Katalog</span></button>
 <button type="button" id="nav-cabinet" onclick="handleCabinetNav()" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_cabinet">Mening kabinetim</span></button>
 <button type="button" id="nav-3dzal" onclick="switchView('3dzal')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_3dzal">Zal</span></button>
-<button type="button" id="nav-admin" onclick="switchView('admin')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-gold-dark hover:text-navy items-center gap-1.5">
+<button type="button" id="nav-admin" onclick="switchView('admin')" class="hidden nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-gold-dark hover:text-navy items-center gap-1.5">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
 <span data-i18n="nav_admin">Admin Panel</span>
 </button>
@@ -1276,7 +1276,7 @@ Admin Panel
 <button type="button" onclick="toggleMobileDrawer(); switchView('home')" class="w-full text-left px-4 py-2.5 rounded-xl bg-navy text-white text-sm font-semibold">Bosh sahifa</button>
 <button type="button" onclick="toggleMobileDrawer(); switchView('catalog')" class="w-full text-left px-4 py-2.5 rounded-xl text-navy hover:bg-slate-100 text-sm font-semibold">Katalog</button>
 <button type="button" onclick="toggleMobileDrawer(); handleCabinetNav()" class="w-full text-left px-4 py-2.5 rounded-xl text-navy hover:bg-slate-100 text-sm font-semibold">Mening kabinetim</button>
-<button type="button" id="mobile-admin-btn" onclick="toggleMobileDrawer(); switchView('admin')" class="w-full text-left px-4 py-2.5 rounded-xl bg-gold-pale text-gold-dark text-sm font-bold">Admin Panel</button>
+<button type="button" id="mobile-admin-btn" onclick="toggleMobileDrawer(); switchView('admin')" class="hidden w-full text-left px-4 py-2.5 rounded-xl bg-gold-pale text-gold-dark text-sm font-bold">Admin Panel</button>
 </div>
 </div>
 </div>
@@ -2343,12 +2343,16 @@ document.getElementById("dropdown-fullname").textContent = fullName;
 document.getElementById("dropdown-username").textContent = `@${state.user.username}`;
 heroAuth.textContent = translateLabel("nav_cabinet","Mening kabinetim");
 const isAdmin = role === "admin" || role === "super_admin";
+navAdmin.classList.toggle("hidden", !isAdmin);
+navAdmin.classList.toggle("inline-flex", isAdmin);
 dropAdmin.classList.toggle("hidden", !isAdmin);
 dropAdmin.classList.toggle("flex", isAdmin);
 mobAdmin.classList.toggle("hidden", !isAdmin);
 } else {
 loginBtn.classList.remove("hidden");
 menuWrap.classList.add("hidden");
+navAdmin.classList.add("hidden");
+navAdmin.classList.remove("inline-flex");
 mobAdmin.classList.add("hidden");
 heroAuth.textContent = translateLabel("btn_university","Universitet kirishi");
 }
