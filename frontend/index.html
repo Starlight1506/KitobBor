@@ -1215,7 +1215,7 @@ html:not([data-theme="dark"]) .book-card:hover {
 <button type="button" id="nav-catalog" onclick="switchView('catalog')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_catalog">Katalog</span></button>
 <button type="button" id="nav-cabinet" onclick="handleCabinetNav()" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_cabinet">Mening kabinetim</span></button>
 <button type="button" id="nav-3dzal" onclick="switchView('3dzal')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 hover:text-navy"><span data-i18n="nav_3dzal">Zal</span></button>
-<button type="button" id="nav-admin" onclick="switchView('admin')" class="hidden nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-gold-dark hover:text-navy items-center gap-1.5">
+<button type="button" id="nav-admin" onclick="switchView('admin')" class="nav-pill px-4 py-2 rounded-full text-sm font-semibold transition-all text-gold-dark hover:text-navy items-center gap-1.5">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
 <span data-i18n="nav_admin">Admin Panel</span>
 </button>
@@ -1276,7 +1276,7 @@ Admin Panel
 <button type="button" onclick="toggleMobileDrawer(); switchView('home')" class="w-full text-left px-4 py-2.5 rounded-xl bg-navy text-white text-sm font-semibold">Bosh sahifa</button>
 <button type="button" onclick="toggleMobileDrawer(); switchView('catalog')" class="w-full text-left px-4 py-2.5 rounded-xl text-navy hover:bg-slate-100 text-sm font-semibold">Katalog</button>
 <button type="button" onclick="toggleMobileDrawer(); handleCabinetNav()" class="w-full text-left px-4 py-2.5 rounded-xl text-navy hover:bg-slate-100 text-sm font-semibold">Mening kabinetim</button>
-<button type="button" id="mobile-admin-btn" onclick="toggleMobileDrawer(); switchView('admin')" class="hidden w-full text-left px-4 py-2.5 rounded-xl bg-gold-pale text-gold-dark text-sm font-bold">Admin Panel</button>
+<button type="button" id="mobile-admin-btn" onclick="toggleMobileDrawer(); switchView('admin')" class="w-full text-left px-4 py-2.5 rounded-xl bg-gold-pale text-gold-dark text-sm font-bold">Admin Panel</button>
 </div>
 </div>
 </div>
@@ -1411,6 +1411,20 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <label class="flex items-center gap-2.5 cursor-pointer group">
 <input type="checkbox" id="filter-top-rated" onchange="triggerFilteredRender()" class="custom-check"/>
 <span class="text-sm font-medium text-slate-600 group-hover:text-navy" data-i18n="filter_top_rated">Top reyting (4.8+)</span>
+</label>
+<label class="flex items-center gap-2.5 cursor-pointer group">
+<select id="filter-udk" onchange="triggerFilteredRender()" class="custom-check appearance-none bg-white border border-slate-200 rounded px-2 py-1 text-xs text-slate-600 focus:border-gold outline-none cursor-pointer">
+<option value="all" data-i18n="udk_all">Barcha UDK</option>
+<option value="0" data-i18n="udk_0">0 — Fan va bilum, axborot texnologiyalari</option>
+<option value="1" data-i18n="udk_1">1 — Falsafa, psixologiya</option>
+<option value="2" data-i18n="udk_2">2 — Din, ilohiyothat</option>
+<option value="3" data-i18n="udk_3">3 — Ijtimoiy fanlar</option>
+<option value="5" data-i18n="udk_5">5 — Matematika va tabiiy fanlar</option>
+<option value="6" data-i18n="udk_6">6 — Amaliy fanlar, tibbiyot, texnologiya</option>
+<option value="7" data-i18n="udk_7">7 — Sanʼat, sport, oʼyin</option>
+<option value="8" data-i18n="udk_8">8 — Til, tilshunoslik, adabiyot</option>
+<option value="9" data-i18n="udk_9">9 — Geografiya, biografiylari, tarikh</option>
+</select>
 </label>
 </div>
 <button type="button" onclick="resetFilters()" class="mt-4 text-xs font-bold text-gold-dark hover:text-navy underline underline-offset-4 transition-colors" data-i18n="clear_filters">Filtrlarni tozalash</button>
@@ -1557,10 +1571,36 @@ Universitet kutubxonasidagi minglab ilmiy va badiiy adabiyotlarni real vaqtda qi
 <div class="kb-kpi-card" data-filter="reserved" onclick="setAdminFilter('reserved')" style="--accent:#b89444;--tint:#f8f3e6"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><div class="kb-kpi-lb">Bron qilingan</div><div class="kb-kpi-vl" id="kpi-reserved">0</div><div class="kb-kpi-ft">Talabalar qo'lida</div></div>
 <div class="kb-kpi-card" data-filter="nfc" onclick="setAdminFilter('nfc')" style="--accent:#0ea5e9;--tint:#e0f2fe"><div class="kb-kpi-ic"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg></div><div class="kb-kpi-lb">NFC tasdiqlangan</div><div class="kb-kpi-vl" id="kpi-nfc">0</div><div class="kb-kpi-ft">Kontaktsiz topshirish</div></div>
 </div>
+
+<!-- Shaxsiy kabinet bo'limi (admin va kabinet birlashuvi) -->
 <div class="kb-panel">
-<div class="kb-panel-head flex items-center justify-between flex-wrap gap-3">So'nggi kitoblar va holat monitoringi
+<div class="kb-panel-head flex items-center justify-between flex-wrap gap-3">👤 Shaxsiy kabinet
+<span id="admin-personal-role" class="kb-pill info ml-2">Kutubxonachi</span>
+</div>
+<div class="p-5 space-y-4">
+<div class="grid md:grid-cols-2 gap-4">
+<div class="kb-panel"><div class="kb-panel-head">Profil ma'lumotlari</div><div class="p-4 space-y-3">
+<input type="text" id="admin-profile-fullname" placeholder="To'liq ism" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm outline-none focus:border-gold"/>
+<input type="email" id="admin-profile-email" placeholder="Email" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm outline-none focus:border-gold"/>
+<input type="text" id="admin-profile-username" disabled class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm text-slate-500 outline-none"/>
+<button type="button" onclick="saveProfile()" class="w-full py-2.5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-bold transition-colors">💾 Saqlash</button>
+</div></div>
+<div class="kb-panel"><div class="kb-panel-head">📡 NFC karta</div><div class="p-4 space-y-3">
+<input type="text" id="admin-profile-nfc-uid" placeholder="Masalan: 912F7716" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm font-mono outline-none focus:border-gold"/>
+<button type="button" onclick="bindNFC()" class="w-full py-2.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-sm font-bold transition-colors">🔗 Biriktirish</button>
+<span id="admin-nfc-status" class="text-xs text-slate-500"></span>
+</div></div>
+</div>
+<div class="kb-panel"><div class="kb-panel-head">Mening bron qilingan kitoblarim</div><div class="p-4 space-y-3" id="admin-my-res-list">
+<div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70 text-center text-sm text-slate-500">Hozircha faol bronlar yo'q</div>
+</div></div>
+</div>
+</div>
+
+<div class="kb-panel">
+<div class="kb-panel-head flex items-center justify-between flex-wrap gap-3">📚 So'nggi kitoblar va holat monitoringi
 <input type="text" id="admin-search-input" oninput="renderAdminTable()" placeholder="Qidirish..." class="px-4 py-2 rounded-xl border border-slate-200 text-sm text-navy focus:border-gold focus:outline-none w-full sm:w-56"/></div>
-<div class="overflow-x-auto"><table class="w-full text-left"><thead><tr><th>Kitob</th><th>Kategoriya</th><th>Joylashuv</th><th>Holat</th><th style="text-align:right">Mavjudlik</th></tr></thead><tbody id="admin-table-body"></tbody></table></div>
+<div class="overflow-x-auto"><table class="w-full text-left"><thead><tr><th>Kitob</th><th>Kategoriya</th><th>UDK</th><th>Joylashuv</th><th>Holat</th><th style="text-align:right">Mavjudlik</th></tr></thead><tbody id="admin-table-body"></tbody></table></div>
 </div>
 </div>
 <aside class="kb-sidebar">
@@ -1842,17 +1882,17 @@ const API_BASE = (window.location.hostname === "127.0.0.1" || window.location.ho
 ? "http://127.0.0.1:8000/api"
 : "https://kitobbor.onrender.com/api";
 const DEMO_BOOKS = [
-{ id: 1, title: "Python va Sunʼiy Intellekt Asoslari", author: "A. Karimov", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-9943-12-001-4", shelf: "1-A-04", pages: 342, is_available: true, reserved_by: null, description: "Zamonaviy Python dasturlash tili, maʼlumotlar tahlili va mashinali oʼqitish algoritmlari boʼyicha universitet qoʼllanmasi." },
-{ id: 2, title: "Ötkan Kunlar", author: "Abdulla Qodiriy", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-01-412-9", shelf: "2-BD-01", pages: 416, is_available: true, reserved_by: null, description: "Özbek romanchiligining ilk durdonasi." },
-{ id: 3, title: "Temur Tuzuklari", author: "Amir Temur", category: "Tarix", rating: 4.9, isbn: "978-9943-22-118-3", shelf: "3-TR-02", pages: 288, is_available: true, reserved_by: null, description: "Sohibqiron Amir Temurning bebaho asari." },
-{ id: 4, title: "Clean Code", author: "Robert C. Martin", category: "Axborot texnologiyalari", rating: 4.8, isbn: "978-0132-35-088-4", shelf: "1-IT-09", pages: 464, is_available: true, reserved_by: null, description: "Professional dasturchilar uchun qoʼllanma." },
-{ id: 5, title: "Algoritmlar va Maʼlumotlar Tuzilmasi", author: "T. Cormen", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-0262-03-384-8", shelf: "1-IL-12", pages: 540, is_available: false, reserved_by: "other_student", description: "Kompyuter fanlari boʼyicha darslik." },
-{ id: 6, title: "Yulduzli Tunlar", author: "Pirimqul Qodirov", category: "Tarix", rating: 4.9, isbn: "978-9943-08-774-1", shelf: "3-TR-07", pages: 492, is_available: true, reserved_by: null, description: "Bobur haqida tarixiy roman." },
-{ id: 7, title: "Kiberxavfsizlik", author: "S. Nurmatov", category: "Axborot texnologiyalari", rating: 4.7, isbn: "978-9943-55-204-6", shelf: "1-IT-15", pages: 310, is_available: true, reserved_by: null, description: "Zamonaviy tarmoqlar va kriptografiya." },
-{ id: 8, title: "Dunyoning Ishlari", author: "Ötkir Hoshimov", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-19-331-2", shelf: "2-BD-11", pages: 320, is_available: true, reserved_by: null, description: "Ona mehri haqida qissa." },
-{ id: 9, title: "Oliy Matematika", author: "M. Toshmatov", category: "Matematika", rating: 4.6, isbn: "978-9943-30-881-5", shelf: "4-MT-03", pages: 398, is_available: true, reserved_by: null, description: "Çiziqli algebra." },
-{ id: 10, title: "Kvant Fizikasi", author: "R. Feynman", category: "Fizika", rating: 4.8, isbn: "978-0465-02-414-8", shelf: "5-FZ-06", pages: 368, is_available: true, reserved_by: null, description: "Kvant mexanikasi." },
-{ id: 11, title: "IELTS Ingliz Tili", author: "D. Yusupova", category: "Ingliz tili", rating: 4.8, isbn: "978-9943-44-910-0", shelf: "6-EN-08", pages: 274, is_available: true, reserved_by: null, description: "Akademik yozuv." }
+{ id: 1, title: "Python va Sunʼiy Intellekt Asoslari", author: "A. Karimov", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-9943-12-001-4", shelf: "1-A-04", pages: 342, is_available: true, reserved_by: null, description: "Zamonaviy Python dasturlash tili, maʼlumotlar tahlili va mashinali oʼqitish algoritmlari boʼyicha universitet qoʼllanmasi.", udk: "004" },
+{ id: 2, title: "Ötkan Kunlar", author: "Abdulla Qodiriy", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-01-412-9", shelf: "2-BD-01", pages: 416, is_available: true, reserved_by: null, description: "Özbek romanchiligining ilk durdonasi.", udk: "8" },
+{ id: 3, title: "Temur Tuzuklari", author: "Amir Temur", category: "Tarix", rating: 4.9, isbn: "978-9943-22-118-3", shelf: "3-TR-02", pages: 288, is_available: true, reserved_by: null, description: "Sohibqiron Amir Temurning bebaho asari.", udk: "9" },
+{ id: 4, title: "Clean Code", author: "Robert C. Martin", category: "Axborot texnologiyalari", rating: 4.8, isbn: "978-0132-35-088-4", shelf: "1-IT-09", pages: 464, is_available: true, reserved_by: null, description: "Professional dasturchilar uchun qoʼllanma.", udk: "004" },
+{ id: 5, title: "Algoritmlar va Maʼlumotlar Tuzilmasi", author: "T. Cormen", category: "Axborot texnologiyalari", rating: 4.9, isbn: "978-0262-03-384-8", shelf: "1-IL-12", pages: 540, is_available: false, reserved_by: "other_student", description: "Kompyuter fanlari boʼyicha darslik.", udk: "004" },
+{ id: 6, title: "Yulduzli Tunlar", author: "Pirimqul Qodirov", category: "Tarix", rating: 4.9, isbn: "978-9943-08-774-1", shelf: "3-TR-07", pages: 492, is_available: true, reserved_by: null, description: "Bobur haqida tarixiy roman.", udk: "9" },
+{ id: 7, title: "Kiberxavfsizlik", author: "S. Nurmatov", category: "Axborot texnologiyalari", rating: 4.7, isbn: "978-9943-55-204-6", shelf: "1-IT-15", pages: 310, is_available: true, reserved_by: null, description: "Zamonaviy tarmoqlar va kriptografiya.", udk: "004" },
+{ id: 8, title: "Dunyoning Ishlari", author: "Ötkir Hoshimov", category: "Badiiy adabiyot", rating: 5.0, isbn: "978-9943-19-331-2", shelf: "2-BD-11", pages: 320, is_available: true, reserved_by: null, description: "Ona mehri haqida qissa.", udk: "8" },
+{ id: 9, title: "Oliy Matematika", author: "M. Toshmatov", category: "Matematika", rating: 4.6, isbn: "978-9943-30-881-5", shelf: "4-MT-03", pages: 398, is_available: true, reserved_by: null, description: "Çiziqli algebra.", udk: "5" },
+{ id: 10, title: "Kvant Fizikasi", author: "R. Feynman", category: "Fizika", rating: 4.8, isbn: "978-0465-02-414-8", shelf: "5-FZ-06", pages: 368, is_available: true, reserved_by: null, description: "Kvant mexanikasi.", udk: "53" },
+{ id: 11, title: "IELTS Ingliz Tili", author: "D. Yusupova", category: "Ingliz tili", rating: 4.8, isbn: "978-9943-44-910-0", shelf: "6-EN-08", pages: 274, is_available: true, reserved_by: null, description: "Akademik yozuv.", udk: "811.111" }
 ];
 const CATEGORIES = [
 { id: "all", label: "Barchasi", icon: "M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" },
@@ -1955,7 +1995,8 @@ return {
     active_loans: Number(raw.active_loans || 0),
     available_copies: raw.available_copies !== undefined 
         ? Number(raw.available_copies) 
-        : Math.max(0, Number(raw.copies || 1) - Number(raw.active_reservations || 0) - Number(raw.active_loans || 0))
+        : Math.max(0, Number(raw.copies || 1) - Number(raw.active_reservations || 0) - Number(raw.active_loans || 0)),
+    udk: raw.udk || null
 };
 }
 function applyOverrides(book) {
@@ -2041,7 +2082,7 @@ function selectCategory(id) { state.selectedCategory = id; renderCategories(); t
 function handleSearchInput(val) { state.searchQuery = val.trim().toLowerCase(); document.getElementById("search-clear-btn").classList.toggle("hidden", !val); renderBooks(); }
 function clearSearchInput() { document.getElementById("hero-search-input").value = ""; handleSearchInput(""); }
 function handleHeroSearchSubmit(e) { e.preventDefault(); scrollToCatalog(); renderBooks(); }
-function resetFilters() { state.selectedCategory = "all"; state.searchQuery = ""; document.getElementById("hero-search-input").value = ""; document.getElementById("search-clear-btn").classList.add("hidden"); document.getElementById("filter-available").checked = false; document.getElementById("filter-top-rated").checked = false; document.getElementById("sort-select").value = "popular"; renderCategories(); triggerFilteredRender(); }
+function resetFilters() { state.selectedCategory = "all"; state.searchQuery = ""; document.getElementById("hero-search-input").value = ""; document.getElementById("search-clear-btn").classList.add("hidden"); document.getElementById("filter-available").checked = false; document.getElementById("filter-top-rated").checked = false; document.getElementById("filter-udk").value = "all"; document.getElementById("sort-select").value = "popular"; renderCategories(); triggerFilteredRender(); }
 function setCatalogLayout(mode) {
 state.layout = mode;
 const grid = document.getElementById("books-grid");
@@ -2084,14 +2125,16 @@ const grid = document.getElementById("books-grid");
 const empty = document.getElementById("empty-state");
 const onlyAvail = document.getElementById("filter-available").checked;
 const topRated = document.getElementById("filter-top-rated").checked;
+const udkFilter = document.getElementById("filter-udk").value;
 const sortBy = document.getElementById("sort-select").value;
 let list = state.books.filter(b => {
 const mCat = state.selectedCategory === "all" || b.category === state.selectedCategory;
 const q = state.searchQuery;
-const mQ = !q || b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.isbn.toLowerCase().includes(q) || b.category.toLowerCase().includes(q);
+const mQ = !q || b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.isbn.toLowerCase().includes(q) || b.category.toLowerCase().includes(q) || (b.udk && b.udk.toString().toLowerCase().includes(q));
 const mAv = !onlyAvail || b.is_available;
 const mTop = !topRated || b.rating >= 4.8;
-return mCat && mQ && mAv && mTop;
+const mUdk = udkFilter === "all" || (b.udk && b.udk.toString().startsWith(udkFilter));
+return mCat && mQ && mAv && mTop && mUdk;
 });
 if (sortBy === "alpha") list.sort((a, b) => a.title.localeCompare(b.title));
 else if (sortBy === "available") list.sort((a, b) => Number(b.is_available) - Number(a.is_available));
@@ -2300,16 +2343,12 @@ document.getElementById("dropdown-fullname").textContent = fullName;
 document.getElementById("dropdown-username").textContent = `@${state.user.username}`;
 heroAuth.textContent = translateLabel("nav_cabinet","Mening kabinetim");
 const isAdmin = role === "admin" || role === "super_admin";
-navAdmin.classList.toggle("hidden", !isAdmin);
-navAdmin.classList.toggle("inline-flex", isAdmin);
 dropAdmin.classList.toggle("hidden", !isAdmin);
 dropAdmin.classList.toggle("flex", isAdmin);
 mobAdmin.classList.toggle("hidden", !isAdmin);
 } else {
 loginBtn.classList.remove("hidden");
 menuWrap.classList.add("hidden");
-navAdmin.classList.add("hidden");
-navAdmin.classList.remove("inline-flex");
 mobAdmin.classList.add("hidden");
 heroAuth.textContent = translateLabel("btn_university","Universitet kirishi");
 }
@@ -2440,16 +2479,47 @@ document.getElementById("kpi-total").textContent = total;
 document.getElementById("kpi-available").textContent = avail;
 document.getElementById("kpi-reserved").textContent = total - avail;
 document.getElementById("kpi-nfc").textContent = state.nfcConfirmedCount;
+
+// Shaxsiy kabinet ma'lumotlari
+if (state.user) {
+const fullName = state.user.full_name || state.user.username;
+document.getElementById("admin-welcome-name").textContent = fullName;
+document.getElementById("admin-profile-fullname").value = fullName;
+document.getElementById("admin-profile-email").value = state.user.email || "";
+document.getElementById("admin-profile-username").value = state.user.username || "";
+document.getElementById("admin-profile-nfc-uid").value = state.user.nfc_uid || "";
+document.getElementById("admin-personal-role").textContent = (state.user.role === "super_admin" ? "Super Admin" : "Kutubxonachi");
+const roleText = state.user.role === "super_admin" ? "Super Admin" : "Kutubxonachi";
+document.getElementById("admin-personal-role").textContent = roleText;
+document.getElementById("admin-nfc-status").textContent = state.user.nfc_uid ? "✅ Faollashtirilgan: " + state.user.nfc_uid : "⚠️ NFC karta biriktirilmagan";
+
+// Adminning o'zi bron qilgan kitoblar
+const myRes = state.books.filter(b => !b.is_available && b.reserved_by === state.user.username);
+const myResList = document.getElementById("admin-my-res-list");
+if (myRes.length === 0) {
+myResList.innerHTML = '<div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70 text-center text-sm text-slate-500">Sizda faol bronlar yo\'q</div>';
+} else {
+myResList.innerHTML = myRes.map(b => `
+<div class="p-3 rounded-xl border border-slate-200/80 flex items-center justify-between gap-3 hover:border-gold/50 transition-colors">
+<div class="flex-1 min-w-0">
+<h4 class="font-bold text-navy text-sm">${escapeHtml(b.title)}</h4>
+<p class="text-xs text-slate-500 mt-0.5">${escapeHtml(b.author)} · 📍 ${escapeHtml(b.location)}</p>
+</div>
+<button type="button" onclick="cancelReservation(${b.id})" class="px-3 py-1.5 rounded-full border border-rose-300 text-rose-600 hover:bg-rose-500 hover:text-white text-xs font-bold transition-colors shrink-0">Bekor qilish</button>
+</div>
+`).join("");
+}
+}
 renderAdminTable();
 }
 function renderAdminTable() {
 const q = (document.getElementById("admin-search-input").value || "").trim().toLowerCase();
-let rows = state.books.filter(b => !q || b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.shelf.toLowerCase().includes(q));
+let rows = state.books.filter(b => !q || b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.shelf.toLowerCase().includes(q) || (b.udk && b.udk.toString().toLowerCase().includes(q)));
 const af = state.adminFilter || "all";
 if (af === "available") rows = rows.filter(b => b.is_available);
 else if (af === "reserved") rows = rows.filter(b => !b.is_available);
 else if (af === "nfc") rows = rows.filter(b => b.pickup_status === "picked_up");
-document.getElementById("admin-table-body").innerHTML = rows.map(b => `<tr class="hover:bg-slate-50/80 transition-colors"><td class="py-3.5 px-4"><div class="font-bold text-navy">${escapeHtml(b.title)}</div><div class="text-xs text-slate-500">${escapeHtml(b.author)}</div></td><td class="py-3.5 px-4"><span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">${escapeHtml(b.category)}</span></td><td class="py-3.5 px-4 font-mono text-xs text-slate-600">📍 ${escapeHtml(b.location)}</td><td class="py-3.5 px-4">${b.is_available ? '<span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Mavjud</span>' : '<span class="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 text-xs font-bold">Band</span>'}</td><td class="py-3.5 px-4 text-right"><button type="button" onclick="toggleBookAvailability(${b.id})" aria-label="Holatni oʼzgartirish" class="toggle-switch inline-block align-middle ${b.is_available ? 'bg-emerald-500' : 'bg-slate-300'}"><span class="toggle-knob" style="transform: translateX(${b.is_available ? '18px' : '0px'});"></span></button></td></tr>`).join("");
+document.getElementById("admin-table-body").innerHTML = rows.map(b => `<tr class="hover:bg-slate-50/80 transition-colors"><td class="py-3.5 px-4"><div class="font-bold text-navy">${escapeHtml(b.title)}</div><div class="text-xs text-slate-500">${escapeHtml(b.author)}</div></td><td class="py-3.5 px-4"><span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">${escapeHtml(b.category)}</span></td><td class="py-3.5 px-4 font-mono text-xs text-slate-600">${b.udk ? escapeHtml(b.udk) : '-'}</td><td class="py-3.5 px-4 font-mono text-xs text-slate-600">📍 ${escapeHtml(b.location)}</td><td class="py-3.5 px-4">${b.is_available ? '<span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Mavjud</span>' : '<span class="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 text-xs font-bold">Band</span>'}</td><td class="py-3.5 px-4 text-right"><button type="button" onclick="toggleBookAvailability(${b.id})" aria-label="Holatni oʼzgartirish" class="toggle-switch inline-block align-middle ${b.is_available ? 'bg-emerald-500' : 'bg-slate-300'}"><span class="toggle-knob" style="transform: translateX(${b.is_available ? '18px' : '0px'});"></span></button></td></tr>`).join("");
 }
 async function toggleBookAvailability(bookId) {
 const book = state.books.find(b => b.id === bookId);
@@ -2970,6 +3040,7 @@ const translations = {
     sort_popular: "Ommabop", sort_alpha: "Alifbo bo'yicha", sort_available: "Mavjudlari oldin",
     categories_title: "KATEGORIYALAR", all: "Barchasi",
     filter_available: "Faqat mavjudlari", filter_top_rated: "Top reyting (4.8+)", clear_filters: "Filtrlarni tozalash",
+    udk_all: "Barcha UDK", udk_0: "0 — Fan va bilum, axborot texnologiyalari", udk_1: "1 — Falsafa, psixologiya", udk_2: "2 — Din, ilohiyothat", udk_3: "3 — Ijtimoiy fanlar", udk_5: "5 — Matematika va tabiiy fanlar", udk_6: "6 — Amaliy fanlar, tibbiyot, texnologiya", udk_7: "7 — Sanʼat, sport, oʼyin", udk_8: "8 — Til, tilshunoslik, adabiyot", udk_9: "9 — Geografiya, biografiylari, tarikh",
     status_available: "Mavjud", status_reserved: "Band",
     nfc_title: "Faol bron va NFC", nfc_feature: "NFC karta orqali kutubxonada 3 soniyada olib ketish",
     nfc_bind: "📡 NFC karta bog'lash",
@@ -2993,6 +3064,7 @@ const translations = {
     sort_popular: "Популярные", sort_alpha: "По алфавиту", sort_available: "Сначала доступные",
     categories_title: "КАТЕГОРИИ", all: "Все",
     filter_available: "Только доступные", filter_top_rated: "Топ рейтинг (4.8+)", clear_filters: "Сбросить фильтры",
+    udk_all: "Все УДК", udk_0: "0 — Наука и информация, информационные технологии", udk_1: "1 — Философия, психология", udk_2: "2 — Религия, богословие", udk_3: "3 — Общественные науки", udk_5: "5 — Математика и естественные науки", udk_6: "6 — Прикладные науки, медицина, технологии", udk_7: "7 — Искусство, спорт, развлечения", udk_8: "8 — Язык, языкознание, литература", udk_9: "9 — География, биографии, история",
     status_available: "Доступно", status_reserved: "Занято",
     nfc_title: "Активное бронирование и NFC", nfc_feature: "Забирайте книги через NFC карту за 3 секунды",
     nfc_bind: "📡 Привязать NFC карту",
@@ -3016,6 +3088,7 @@ const translations = {
     sort_popular: "Popular", sort_alpha: "Alphabetical", sort_available: "Available first",
     categories_title: "CATEGORIES", all: "All",
     filter_available: "Available only", filter_top_rated: "Top rated (4.8+)", clear_filters: "Clear filters",
+    udk_all: "All UDC", udk_0: "0 — Science and information, information technology", udk_1: "1 — Philosophy, psychology", udk_2: "2 — Religion, theology", udk_3: "3 — Social sciences", udk_5: "5 — Mathematics and natural sciences", udk_6: "6 — Applied sciences, medicine, technology", udk_7: "7 — Arts, sport, recreation", udk_8: "8 — Language, linguistics, literature", udk_9: "9 — Geography, biography, history",
     status_available: "Available", status_reserved: "Reserved",
     nfc_title: "Active Reservation & NFC", nfc_feature: "Pick up books via NFC card in 3 seconds",
     nfc_bind: "📡 Bind NFC card",
@@ -3439,7 +3512,14 @@ function getBookColor(i) {
 function render2DLab() {
   const canvas = document.getElementById("lab2d-canvas");
   if (!canvas) return;
-  const list = (typeof lab2dBooks !== "undefined" && lab2dBooks) ? lab2dBooks : [...state.books];
+  const list = ((typeof lab2dBooks !== "undefined" && lab2dBooks) ? lab2dBooks : [...state.books]).slice().sort((a, b) => {
+    const ua = a.udk ? String(a.udk) : "";
+    const ub = b.udk ? String(b.udk) : "";
+    if (!ua && !ub) return 0;
+    if (!ua) return 1;
+    if (!ub) return -1;
+    return ua.localeCompare(ub);
+  });
   if (!list.length) {
     canvas.innerHTML = '<div class="lab2d-empty"><div class="lab2d-empty-icon">📚</div><p>Kitob topilmadi</p></div>';
     return;
@@ -3484,7 +3564,8 @@ function filter2DBooks(q) {
     lab2dBooks = state.books.filter(b =>
       (b.title || "").toLowerCase().includes(val) ||
       (b.author || "").toLowerCase().includes(val) ||
-      (b.category || "").toLowerCase().includes(val)
+      (b.category || "").toLowerCase().includes(val) ||
+      (b.udk && b.udk.toString().toLowerCase().includes(val))
     );
   }
   render2DLab();
