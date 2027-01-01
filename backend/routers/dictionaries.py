@@ -7,10 +7,13 @@ try:
     from supabase import create_client, Client
     SUPABASE_URL = os.environ.get("SUPABASE_URL", "")
     SUPABASE_KEY = os.environ.get("SUPABASE_KEY", "")
+    print(f"[DICT] Supabase URL: {SUPABASE_URL[:30]}...")
+    print(f"[DICT] Supabase Key: {SUPABASE_KEY[:20]}...")
     supabase: Client = create_client(SUPABASE_URL, SUPABASE_KEY)
     USE_SUPABASE = True
+    print("[DICT] ✅ Supabase client yaratildi")
 except Exception as e:
-    print(f"Supabase error: {e}")
+    print(f"[DICT] ❌ Supabase error: {e}")
     USE_SUPABASE = False
 
 router = APIRouter(prefix="/api/dictionaries", tags=["dictionaries"])
@@ -34,7 +37,9 @@ class DictIn(BaseModel):
 @router.get("/counts")
 def get_counts():
     if not USE_SUPABASE:
+        print("[DICT] ⚠️ USE_SUPABASE=False, fallback qaytaryapman")
         return {"udk": 0, "faculties": 0, "directions": 0, "languages": 0, "nationalities": 0, "age_groups": 0}
+    
     tables = {
         "udk": "udk_codes",
         "faculties": "faculties",
@@ -46,9 +51,13 @@ def get_counts():
     result = {}
     for key, table in tables.items():
         try:
-            resp = supabase.table(table).select("id", count="exact").execute()
-            result[key] = resp.count
-        except:
+            # To'g'ri sintaksis: select("*") va count="exact"
+            resp = supabase.table(table).select("*", count="exact").execute()
+            count = resp.count if hasattr(resp, 'count') else len(resp.data)
+            result[key] = count
+            print(f"[DICT] ✅ {table}: {count}")
+        except Exception as e:
+            print(f"[DICT] ❌ {table} xato: {e}")
             result[key] = 0
     return result
 
@@ -56,15 +65,20 @@ def get_counts():
 def list_udk(search: str = "", parent: Optional[str] = None, table_type: Optional[str] = None):
     if not USE_SUPABASE:
         return []
-    query = supabase.table("udk_codes").select("*")
-    if parent is not None:
-        query = query.eq("parent_code", parent)
-    elif table_type:
-        query = query.eq("table_type", table_type)
-    if search:
-        query = query.or_(f"code.ilike.%{search}%,name_uz_cyrl.ilike.%{search}%,name_uz_latn.ilike.%{search}%")
-    resp = query.order("code").limit(500).execute()
-    return resp.data
+    try:
+        query = supabase.table("udk_codes").select("*")
+        if parent is not None:
+            query = query.eq("parent_code", parent)
+        elif table_type:
+            query = query.eq("table_type", table_type)
+        if search:
+            query = query.or_(f"code.ilike.%{search}%,name_uz_cyrl.ilike.%{search}%,name_uz_latn.ilike.%{search}%")
+        resp = query.order("code").limit(500).execute()
+        print(f"[DICT] UDK query: {len(resp.data)} natija")
+        return resp.data
+    except Exception as e:
+        print(f"[DICT] UDK xato: {e}")
+        return []
 
 @router.post("/udk")
 def add_udk(b: UdkIn):
@@ -104,11 +118,15 @@ def list_tab(tab: str, search: str = ""):
     if tab not in TABLES:
         raise HTTPException(404, "Topilmadi")
     if USE_SUPABASE:
-        query = supabase.table(TABLES[tab]).select("*")
-        if search:
-            query = query.or_(f"name.ilike.%{search}%,code.ilike.%{search}%")
-        resp = query.order("id").execute()
-        return resp.data
+        try:
+            query = supabase.table(TABLES[tab]).select("*")
+            if search:
+                query = query.or_(f"name.ilike.%{search}%,code.ilike.%{search}%")
+            resp = query.order("id").execute()
+            return resp.data
+        except Exception as e:
+            print(f"[DICT] {tab} xato: {e}")
+            return []
     return []
 
 @router.post("/{tab}")
